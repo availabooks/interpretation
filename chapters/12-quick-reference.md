@@ -10,7 +10,8 @@ From [Building a Persona from the Ground Up](building-the-persona){.book-link}.
 4. How they learned their trade or came to their current situation: ________________________________
 5. One conviction they hold strongly: ________________________________
 6. One thing they're anxious about *this week*: ________________________________
-7. Primary sources this is grounded in (letter, runaway notice, inventory, court record): ________________________________
+7. Primary sources this is grounded in (letter, runaway notice, inventory, court, parish, or tax record): ________________________________
+8. Documented facts vs. plausible extrapolation — mark each item above accordingly, so you know where more research would pay off first.
 
 ## Impression Sheet Template
 
@@ -22,6 +23,18 @@ From [Rehearsal, Feedback, and Building Your Impression](practice-and-performanc
 4. Today's task, and what it connects to: ________________________________
 5. Three prepared positions (politics; station/bondage; trade or region): ________________________________
 6. One opening question requiring no historical knowledge to answer: ________________________________
+
+## Reading the Guest, At a Glance
+
+From [In the Field](improvisation){.book-link}.
+
+| Guest type | Best opening move |
+|---|---|
+| Eager engager | Direct opening question, let it run |
+| Cautious observer | Passing comment or narrated task, not direct address |
+| Rushed guest | Short, self-contained, memorable line |
+| Tester | Confident, specific, on-the-merits answer |
+| Specialized/expert guest | Precise answer, or an honest redirect if you don't know |
 
 ## The Five-Step Opening
 
@@ -39,9 +52,21 @@ From [In the Field](improvisation){.book-link}. Vary these — don't default to 
 
 | Situation | Technique |
 |---|---|
-| Passing, low-stakes anachronistic question | Genuine in-character confusion ("I know not what strange thing you speak of") |
-| Question with a real underlying human need | Redirect through a related period concept |
+| Object anachronism (phone, car) | Genuine in-character confusion, or a redirect through a related period concept |
+| Future-knowledge question | Play real period uncertainty straight — your persona genuinely doesn't know how it turns out |
+| Meta-question about the performance itself | Brief, clean break in character, then re-anchor and resume |
 | Guest clearly wants a real historical answer | Brief, clean break in character, then re-anchor and resume |
+
+## Indentured Servitude vs. Chattel Slavery, At a Glance
+
+From [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link}. Never conflate the two.
+
+| | Indentured servitude | Chattel slavery |
+|---|---|---|
+| Duration | Fixed term (typically 4–7 years) | Lifelong |
+| Hereditary | No | Yes, through the mother |
+| Legal status | Contract, however coercive | Property |
+| End of term | Freedom, often with freedom dues | None |
 
 ## When to Break Character
 
@@ -57,6 +82,8 @@ Usually stay in character for:
 - Sharp disagreement with a period opinion, argued in good faith
 - A hard question your persona can genuinely answer from inside the frame
 - A guest testing whether you'll "crack"
+
+Try de-escalating in character first (slow down, acknowledge the guest's point, redirect, hand off to a colleague) before a full break.
 
 ## Clean Break-and-Return Method
 
@@ -74,6 +101,7 @@ From [Working a Crowd](crowds-and-hard-questions){.book-link}. Have a real, thou
 - Do you own slaves? What do you think about slavery?
 - What do you think of the King / of independence?
 - Aren't you hot/cold in that?
+- Didn't everyone just die young back then?
 - What's a phone / a car / the internet?
 - Is this real? Is this actually happening?
 
@@ -86,10 +114,12 @@ From [Rehearsal, Feedback, and Building Your Impression](practice-and-performanc
 - **Anachronism relay** — practice all three response techniques deliberately.
 - **Hard-question gauntlet** — rapid-fire, out of order.
 - **Group-scenario role-play** — one engaged, one quiet, one performative guest.
+- **Task-interruption drill** — answer mid-task, then resume convincingly.
+- Solo alternatives: recorded sentence conversion, mirror work, imagined-guest cards, in-character voice-memo journaling.
 
 ## Further Reading, At a Glance
 
-See [Finding Your Community and Going Further](community-and-further-reading){.book-link} for full context and links.
+See [Finding Your Community and Going Further](community-and-further-reading){.book-link} for full context, links, and training/certification pathways (NAI, IMTAL, AAM).
 
 | Source | Best for |
 |---|---|
@@ -101,4 +131,7 @@ See [Finding Your Community and Going Further](community-and-further-reading){.b
 | Journal of the American Revolution | Working-class and military primary sources |
 | Freeman Tilden, *Interpreting Our Heritage* | Interpretive theory, foundational |
 | Stacy F. Roth, *Past into Present* | First-person technique, in depth |
+| Ira Berlin, *Many Thousands Gone* | Slavery's history and variation |
+| Viola Spolin, *Improvisation for the Theater* | Improv training |
+| Arlie Hochschild, *The Managed Heart* | Emotional labor and interpreter wellbeing |
 | *18th Century English for History Interpreters* | Period voice, grammar, and register |
