@@ -21,7 +21,7 @@ A group of guests doesn't behave like a single guest scaled up. Attention is une
 
 ## Children Across Ages
 
-Children are not a single audience. What works for a curious six-year-old will bore or baffle a skeptical thirteen-year-old, and treating both the same way undersells one or the other.
+Children are not a single audience. What works for a curious six-year-old will bore or baffle a skeptical thirteen-year-old, and treating both the same way undersells one or the other.[^1]
 
 - **Young children (roughly under eight)** generally respond best to sensory and task-based engagement rather than dialogue-heavy interpretation — something to touch, smell, watch, or (with appropriate supervision) try. Simple, concrete questions work better than abstract ones: "what do you think this is for?" beats "what do you know about colonial trade?"
 - **Older children and early teens** are often capable of genuinely sophisticated engagement if you take them seriously rather than performing "kid-friendly" history at them. This age group frequently asks the sharpest, most direct questions about slavery, war, and inequality precisely because they haven't yet learned the adult habit of politely avoiding the subject — treat those questions with the same honesty you'd give an adult, adjusted in vocabulary and pacing rather than in substance.
@@ -33,7 +33,7 @@ Children are not a single audience. What works for a curious six-year-old will b
 
 ## The Questions You Will Be Asked Repeatedly
 
-A handful of questions recur across nearly every eighteenth-century American impression, often from guests who are testing, in good faith, whether you actually know your material or are just performing a costume. Having a real, prepared answer — not necessarily a scripted one, but a genuinely thought-through position — for each of these is worth the preparation time:
+A handful of questions recur across nearly every eighteenth-century American impression, often from guests who are testing, in good faith, whether you actually know your material or are just performing a costume. Having a real, prepared answer — not necessarily a scripted one, but a genuinely thought-through position — for each of these is worth the preparation time:[^2]
 
 - **"Do you own slaves?" / "What do you think about slavery?"** — addressed at length in [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link}. Know your specific persona's real, documented or plausible position, and be ready to hold it under real pushback without either flinching from the history or performing cruelty for shock value.
 - **"What do you think of the King / of independence?"** — your persona's political position should follow from their actual station, region, religion, and material interests, not from what you personally believe today. A persona with no real political reasoning behind their stated loyalty will fold the moment a guest asks *why*.
@@ -46,3 +46,7 @@ A handful of questions recur across nearly every eighteenth-century American imp
 :::
 
 With individual guests, groups, children, and the recurring hard questions all covered, the next chapter turns to how you actually build and maintain the skill to handle all of this reliably — through rehearsal, not just reading about it.
+
+[^1]: The American Alliance of Museums and its Committee on Education publish practitioner-oriented guidance on family and multigenerational learning that's worth consulting for age-specific engagement techniques well beyond what a chapter like this one can cover in depth.
+
+[^2]: [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link} covers the first and hardest of these questions at length; the further reading listed there and in [Finding Your Community and Going Further](community-and-further-reading){.book-link} is the right next stop for building a genuinely well-grounded answer rather than a rehearsed line.

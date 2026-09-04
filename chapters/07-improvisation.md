@@ -28,7 +28,7 @@ The blog's own worked example is instructive: a French officer persona opens not
 
 ## Consent Matters
 
-A related point, and one the same critics raised in [Why First Person, and Why It's Hard](introduction){.book-link} are right about: a guest dropped into a first-person exchange with zero warning can feel cornered rather than invited. Where your site's format allows it, signal clearly that an interaction is interactive and first-person before committing a guest to it — a posted sign, a verbal framing line, a moment where you make eye contact and let them choose to approach rather than approaching a browsing visitor mid-thought. An engaged guest who opted in is a fundamentally better teaching partner than a startled one who feels obligated to "perform back."
+A related point, and one the same critics raised in [Why First Person, and Why It's Hard](introduction){.book-link} are right about: a guest dropped into a first-person exchange with zero warning can feel cornered rather than invited. Where your site's format allows it, signal clearly that an interaction is interactive and first-person before committing a guest to it — a posted sign, a verbal framing line, a moment where you make eye contact and let them choose to approach rather than approaching a browsing visitor mid-thought. An engaged guest who opted in is a fundamentally better teaching partner than a startled one who feels obligated to "perform back."[^1]
 
 ## Handling the Anachronistic Question
 
@@ -46,7 +46,7 @@ The blogger behind *I'm Living History* frames this honestly: language and moder
 
 ## The "In-Between" Approach
 
-Strict, unbroken first person is not the only legitimate way to run an encounter, and treating it as an all-or-nothing commitment sets an unnecessarily high bar. *I'm Living History* describes groups that speak "in accent, in character, but acknowledging a few modern things" as a deliberate middle path — sustaining the voice and posture of first person while allowing brief, controlled acknowledgment of the present when it genuinely serves the moment. This is a legitimate technique, not a failure of discipline, and many highly regarded interpreters use it constantly without guests ever noticing the seams.
+Strict, unbroken first person is not the only legitimate way to run an encounter, and treating it as an all-or-nothing commitment sets an unnecessarily high bar.[^2] *I'm Living History* describes groups that speak "in accent, in character, but acknowledging a few modern things" as a deliberate middle path — sustaining the voice and posture of first person while allowing brief, controlled acknowledgment of the present when it genuinely serves the moment. This is a legitimate technique, not a failure of discipline, and many highly regarded interpreters use it constantly without guests ever noticing the seams.
 
 ::: {.note}
 > Prejudices your character holds "other than our own" — a phrase *I'm Living History* uses directly — deserve the same deliberate handling as anachronistic objects. A guest reacting strongly to a period attitude your character expresses in good faith is not a sign you've done something wrong; see [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link} and the next chapter for how to navigate exactly this kind of moment without either backing down from the history or letting a scene do real harm.
@@ -55,3 +55,7 @@ Strict, unbroken first person is not the only legitimate way to run an encounter
 ## Practicing This Under Pressure
 
 Improvisation skill comes from repetition, not from reading about it once. [Rehearsal, Feedback, and Building Your Impression](practice-and-performance){.book-link} includes specific drills — including a version of the sentence-conversion practice from the companion language book — built to put you under exactly this kind of unscripted pressure before you ever face it with a real guest.
+
+[^1]: John H. Falk and Lynn D. Dierking's *The Museum Experience* (Whalesback Books, 1992) remains a standard reference in museum studies for how visitors actually experience an institution's offerings — including the difference between an experience a visitor chooses and one imposed on them, which is precisely the distinction this section is drawing for first-person encounters specifically.
+
+[^2]: Catherine Hughes's *Museum Theatre: Communicating with Visitors through Drama* (Heinemann, 1998) is a standard reference in the museum-theater field for exactly this kind of deliberate, controlled movement between first-person, third-person, and direct-address modes within a single presentation.

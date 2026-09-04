@@ -24,7 +24,7 @@ Concretely, that means every voice decision you make should trace back to a spec
 - **Region** determines regional turns of phrase and, to the extent evidence supports it, some grammatical habits — a persona raised in the Virginia backcountry does not sound like one raised in a Tidewater port town or a Philadelphia counting house.
 - **Age** matters more than new interpreters expect: older speakers in any era retain forms that have started to sound old-fashioned even to their own contemporaries, which is a genuine, usable characterization tool.
 - **Trade and daily work** supply the vocabulary your character reaches for without thinking — a blacksmith's stock phrases and comparisons come from the forge; a midwife's come from the birthing room; a sailor's come from the ship.
-- **Free or unfree status** shapes not just vocabulary but what a character can safely say to whom, and how directly — a subject this book returns to with the seriousness it deserves in [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link}.
+- **Free or unfree status** shapes not just vocabulary but what a character can safely say to whom, and how directly — a subject this book returns to with the seriousness it deserves in [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link}.[^1]
 
 ## Building a Voice Profile From Your Biography
 
@@ -41,7 +41,7 @@ Take the one-page biography you wrote for your persona and translate it into voi
 
 ## When Voice and Research Disagree
 
-Sometimes the language evidence for a specific group or region is thin, contested, or simply doesn't exist in the depth you'd want. This is common, and honesty about it is part of doing this work well. The companion volume's chapter on the speech of enslaved and free Black Virginians models the right posture: acknowledge what the scholarship genuinely knows, acknowledge what's still debated, and ground any specific choice in your character's plausible individual biography rather than a generalized dialect applied uniformly. The same caution applies to any persona for whom the linguistic record is sparse — a recent immigrant, a member of a small regional or religious community, a child. When in doubt, prioritize documented usage over invented flavor, and say less rather than overreach.
+Sometimes the language evidence for a specific group or region is thin, contested, or simply doesn't exist in the depth you'd want. This is common, and honesty about it is part of doing this work well. The companion volume's chapter on the speech of enslaved and free Black Virginians models the right posture: acknowledge what the scholarship genuinely knows, acknowledge what's still debated, and ground any specific choice in your character's plausible individual biography rather than a generalized dialect applied uniformly. The same caution applies to any persona for whom the linguistic record is sparse — a recent immigrant, a member of a small regional or religious community, a child. When in doubt, prioritize documented usage over invented flavor, and say less rather than overreach.[^2]
 
 ::: {.caution}
 > Voice failures are rarely about using too little period language — new interpreters almost always err the other direction, packing every sentence with archaisms until the effect is closer to a costume party than a character. Revisit the companion book's "How Much Is Too Much" section whenever a scene starts to feel like a performance of "old-timey talk" rather than a conversation.
@@ -50,3 +50,7 @@ Sometimes the language evidence for a specific group or region is thin, conteste
 ## Where Voice Meets the Rest of the Persona
 
 Voice doesn't operate alone. A guest reads your persona's voice against everything else they can see and hear — clothing, posture, the tools in your hands, the work you're actually doing. The next two chapters build that surrounding context: [Material Culture](material-culture){.book-link} covers the visible, physical world your voice needs to match, and [Daily Rhythms and Domestic Tradecraft](daily-rhythms){.book-link} covers the work that gives your character something to be doing, and talking about, while a guest is present.
+
+[^1]: For the linguistic backdrop this whole discussion assumes — how English varied by region, class, and social situation across the period — Suzanne Romaine, ed., *The Cambridge History of the English Language, Volume IV: 1776–1997* (Cambridge University Press, 1998) is a standard scholarly reference, considerably more technical than the companion volume but useful if you want to go deeper on the linguistics itself.
+
+[^2]: John R. Rickford's *African American Vernacular English: Features, Evolution, Educational Implications* (Blackwell, 1999) is the standard linguistics reference behind the companion volume's discussion of this material, and a good next step for anyone who wants the fuller scholarly picture — including its extensive treatment of the Anglicist/creolist debate summarized there.

@@ -27,7 +27,7 @@ Consolidate everything from Chapters 2 through 6 into a single reference documen
 
 ## Drills
 
-Reading technique is not the same as being able to execute it under pressure. These drills, done regularly and ideally with a colleague, build that pressure deliberately:
+Reading technique is not the same as being able to execute it under pressure. These drills, done regularly and ideally with a colleague, build that pressure deliberately:[^1]
 
 **Sentence conversion.** Borrowed directly from the companion language book's own practice chapter: take an ordinary modern sentence and convert it on the spot into your character's voice. Push further here by adding a *situational* twist your colleague throws in mid-sentence — "now answer as if a guest just insulted your trade" — forcing you to combine voice with an improvised emotional reaction.
 
@@ -50,10 +50,14 @@ Self-assessment has real limits — you can't watch your own posture or hear you
 - **Ask a specific colleague to watch for one thing at a time** — voice consistency, modern filler words, whether your task genuinely invited conversation — rather than a vague "how'd I do?" A focused question gets a focused, actionable answer.
 - **Record yourself occasionally**, even just audio, and listen back specifically for modern fillers ("like," "okay," "you know") and for register drift — moments where your character's speech gets noticeably more or less formal without a story reason.
 - **Debrief a real difficult guest interaction with a colleague or supervisor**, not to relitigate whether you handled it perfectly, but to build a shared, ongoing sense of what works at your specific site with your specific audiences.
-- **Watch other interpreters, especially ones portraying different stations or trades than you.** Notice what specifically makes their voice, task, or group-handling read as effortless, and ask them directly how they built it — most experienced interpreters are generous with this kind of shop talk.
+- **Watch other interpreters, especially ones portraying different stations or trades than you.** Notice what specifically makes their voice, task, or group-handling read as effortless, and ask them directly how they built it — most experienced interpreters are generous with this kind of shop talk.[^2]
 
 ::: {.tip}
 > A five-minute warm-up before stepping into character — reviewing your impression sheet, saying your opening line aloud, converting two or three modern sentences on the spot — does more for a day's consistency than an hour of passive review the night before.
 :::
 
 You now have the full toolkit this book set out to build: research, voice, material culture, task, the hardest historical material handled honestly, technique for the unscripted moment, and a way to practice all of it deliberately. The next chapter points you toward the wider community doing this work and the reading that will take you further than any single book can.
+
+[^1]: Viola Spolin's *Improvisation for the Theater* (Northwestern University Press, 1963) is the foundational text for theatrical improvisation training generally, and its exercises for building spontaneous, in-the-moment response translate directly to first-person interpretation, even though it wasn't written with living history in mind.
+
+[^2]: Formal peer observation and feedback structures — one interpreter deliberately observing another with a specific focus, then debriefing afterward — are common practice at sites with established training programs; ask your site's training coordinator whether a structured version of this already exists before improvising your own.

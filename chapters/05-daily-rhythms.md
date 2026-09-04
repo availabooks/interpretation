@@ -22,7 +22,7 @@ Before a day of interpretation, ask: given my persona's station, trade, and the 
 
 ## Open-Hearth Cooking as a Model
 
-Domestic foodways are one of the richest, most guest-accessible categories of tradecraft, and they reward deep study. K. Walters, whose blog documents work with the Annapolis Living Historians portraying specific documented households of the 1760s–1780s, treats open-hearth cookery as inseparable from the broader project of representing a real family's domestic life — connecting food preparation to the material objects (cookware, tableware, the hearth itself) and social customs (who ate what, in what order, on what occasions) that surrounded it.
+Domestic foodways are one of the richest, most guest-accessible categories of tradecraft, and they reward deep study.[^1] K. Walters, whose blog documents work with the Annapolis Living Historians portraying specific documented households of the 1760s–1780s, treats open-hearth cookery as inseparable from the broader project of representing a real family's domestic life — connecting food preparation to the material objects (cookware, tableware, the hearth itself) and social customs (who ate what, in what order, on what occasions) that surrounded it.[^2]
 
 The lesson generalizes well beyond cooking specifically: any domestic tradecraft — spinning, laundering, candle-making, gardening, preserving — becomes a strong interpretive anchor when you connect it outward in three directions:
 
@@ -52,3 +52,7 @@ For your specific persona, sketch out a short task calendar tied to your site's 
 - What's one thing a guest could ask about this task that I should have a real, specific answer ready for?
 
 With voice, material culture, and task established, the next chapter turns to the hardest and most necessary part of this work: portraying the real hierarchies of station, race, and bondage that structured every one of those daily rhythms.
+
+[^1]: A book's-eye view of the agricultural calendar this section describes is Sandra L. Oliver, *Food in Colonial and Federal America* (Greenwood Press, 2005), part of Greenwood's "Food in American History" series — it walks through both the seasonal work of food production and how that food actually moved from field or hearth to table across the social spectrum, from laboring households to gentry ones.
+
+[^2]: Historic sites with active open-hearth cooking programs generally publish their own reading lists and recipe adaptations — worth seeking out directly for whichever region and decade your persona occupies, since hearth cookery practice and available ingredients varied considerably even within the eighteenth-century colonies.
