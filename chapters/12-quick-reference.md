@@ -1,0 +1,104 @@
+This appendix collects the templates, checklists, and quick decision aids from earlier chapters in one place. It isn't meant to teach anything new — see the chapters themselves for explanation and context.
+
+## Persona Biography Template
+
+From [Building a Persona from the Ground Up](building-the-persona){.book-link}.
+
+1. Name, age, birthplace: ________________________________
+2. Station, trade, free or unfree status: ________________________________
+3. Family (living, dead, nearby, far away): ________________________________
+4. How they learned their trade or came to their current situation: ________________________________
+5. One conviction they hold strongly: ________________________________
+6. One thing they're anxious about *this week*: ________________________________
+7. Primary sources this is grounded in (letter, runaway notice, inventory, court record): ________________________________
+
+## Impression Sheet Template
+
+From [Rehearsal, Feedback, and Building Your Impression](practice-and-performance){.book-link}. Keep this one on you.
+
+1. Persona summary (one line): ________________________________
+2. Voice feature sheet (4–5 habits — see the companion book's own template): ________________________________
+3. Two or three possessions you can discuss in depth: ________________________________
+4. Today's task, and what it connects to: ________________________________
+5. Three prepared positions (politics; station/bondage; trade or region): ________________________________
+6. One opening question requiring no historical knowledge to answer: ________________________________
+
+## The Five-Step Opening
+
+From [In the Field](improvisation){.book-link}.
+
+1. Identify a relatable human trait — pride, curiosity, fairness — not historical knowledge.
+2. Greet and supply context immediately; don't wait in silence.
+3. Ask an opinion-based question anyone can answer.
+4. Layer in more information gradually.
+5. Follow up based on what the guest showed interest in.
+
+## Anachronism Response Menu
+
+From [In the Field](improvisation){.book-link}. Vary these — don't default to only one.
+
+| Situation | Technique |
+|---|---|
+| Passing, low-stakes anachronistic question | Genuine in-character confusion ("I know not what strange thing you speak of") |
+| Question with a real underlying human need | Redirect through a related period concept |
+| Guest clearly wants a real historical answer | Brief, clean break in character, then re-anchor and resume |
+
+## When to Break Character
+
+From [Breaking Frame Responsibly](breaking-frame){.book-link}. Always, no exceptions:
+
+- Physical safety, medical need, or genuine distress
+- A guest who doesn't understand this is a performance and is being harmed by the confusion
+- A scene sliding from productive discomfort into real harm
+- Harassment or clear bad faith
+
+Usually stay in character for:
+
+- Sharp disagreement with a period opinion, argued in good faith
+- A hard question your persona can genuinely answer from inside the frame
+- A guest testing whether you'll "crack"
+
+## Clean Break-and-Return Method
+
+From [Breaking Frame Responsibly](breaking-frame){.book-link}.
+
+1. Signal the shift clearly (posture, tone, or a direct line).
+2. Say only what's needed to address the situation.
+3. Re-anchor with a short beat before returning.
+4. Re-enter by resuming your task or referencing the moment before the break.
+
+## Recurring Hard Questions Checklist
+
+From [Working a Crowd](crowds-and-hard-questions){.book-link}. Have a real, thought-through answer ready for each:
+
+- Do you own slaves? What do you think about slavery?
+- What do you think of the King / of independence?
+- Aren't you hot/cold in that?
+- What's a phone / a car / the internet?
+- Is this real? Is this actually happening?
+
+## Rehearsal Drills
+
+From [Rehearsal, Feedback, and Building Your Impression](practice-and-performance){.book-link}.
+
+- **Sentence conversion** — modern sentence to period voice, on the spot, with a situational twist.
+- **Cold-open drill** — an unbriefed colleague approaches with no warm-up.
+- **Anachronism relay** — practice all three response techniques deliberately.
+- **Hard-question gauntlet** — rapid-fire, out of order.
+- **Group-scenario role-play** — one engaged, one quiet, one performative guest.
+
+## Further Reading, At a Glance
+
+See [Finding Your Community and Going Further](community-and-further-reading){.book-link} for full context and links.
+
+| Source | Best for |
+|---|---|
+| Townsends' Living History Personas | First persona, civilian roles |
+| 18th Century Material Culture Resource Center | Dress and object research |
+| Passion for the Past | Seasonal, task-based interpretation |
+| K. Walters at the Sign of the Gray Horse | Open-hearth cookery, domestic life |
+| Two Nerdy History Girls | Object-and-document micro-history |
+| Journal of the American Revolution | Working-class and military primary sources |
+| Freeman Tilden, *Interpreting Our Heritage* | Interpretive theory, foundational |
+| Stacy F. Roth, *Past into Present* | First-person technique, in depth |
+| *18th Century English for History Interpreters* | Period voice, grammar, and register |

@@ -3,7 +3,74 @@
   "authors": [
     "Gove Allen"
   ],
+  "chapterLabel": "Chapter",
   "appSlug": "interpretation",
   "pagesProjectName": "book-interpretation",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "alpha": {
+      "chapters": [
+        {
+          "id": "introduction",
+          "title": "Why First Person, and Why It's Hard",
+          "filename": "1.html"
+        },
+        {
+          "id": "building-the-persona",
+          "title": "Building a Persona from the Ground Up",
+          "filename": "2.html"
+        },
+        {
+          "id": "finding-your-voice",
+          "title": "Finding Your Character's Voice",
+          "filename": "3.html"
+        },
+        {
+          "id": "material-culture",
+          "title": "Material Culture: Dressing and Furnishing the Person",
+          "filename": "4.html"
+        },
+        {
+          "id": "daily-rhythms",
+          "title": "Daily Rhythms and Domestic Tradecraft",
+          "filename": "5.html"
+        },
+        {
+          "id": "station-and-servitude",
+          "title": "Portraying Across Station, Race, and Bondage",
+          "filename": "6.html"
+        },
+        {
+          "id": "improvisation",
+          "title": "In the Field: Improvisation and the Unscripted Guest",
+          "filename": "7.html"
+        },
+        {
+          "id": "breaking-frame",
+          "title": "Breaking Frame Responsibly",
+          "filename": "8.html"
+        },
+        {
+          "id": "crowds-and-hard-questions",
+          "title": "Working a Crowd: Groups, Children, and Hard Questions",
+          "filename": "9.html"
+        },
+        {
+          "id": "practice-and-performance",
+          "title": "Rehearsal, Feedback, and Building Your Impression",
+          "filename": "10.html"
+        },
+        {
+          "id": "community-and-further-reading",
+          "title": "Finding Your Community and Going Further",
+          "filename": "11.html"
+        },
+        {
+          "id": "quick-reference",
+          "title": "Quick-Reference Appendix",
+          "filename": "12.html"
+        }
+      ]
+    }
+  }
 }

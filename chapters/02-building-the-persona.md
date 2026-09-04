@@ -1,0 +1,59 @@
+::: {.learning}
+Learning Objectives
+
+::: {.objectives}
+1. Apply a structured research process for building an eighteenth-century persona from primary and secondary sources.
+2. Distinguish between a persona's "outer person" (clothing, possessions, trade) and "inner person" (beliefs, values, worldview), and explain why both matter.
+3. Locate the kinds of primary sources — letters, runaway notices, court records, probate inventories — that make a persona specific rather than generic.
+:::
+:::
+
+A persona is not a costume with a name attached. It is a researched argument about a specific, plausible person who could have existed in a specific time and place — an argument you have to be able to defend, in character, against anything a guest asks. This chapter is about how to build that argument before you ever step in front of a visitor.
+
+## Start Simple, Then Specify
+
+The Townsends persona guide offers advice worth taking literally on day one: begin with "something simple and generic" rather than an ambitious, highly specific character. A generic 1770s Virginia tenant farmer, a sailor between voyages, or a camp follower attached to a militia company gives you room to learn the ropes of first-person interpretation itself before you've also taken on the burden of an unusually specific biography. Once the basic skills — voice, posture, handling questions — feel natural, you can specify further: a name, a hometown, a family, a trade learned from a particular master.
+
+::: {.tip}
+> Resist the urge to make your first character remarkable. An ordinary person living an ordinary eighteenth-century life is both more historically representative and, paradoxically, easier to defend under questioning than a persona built around one dramatic event. You can always add drama later; you can't easily walk back an implausible one.
+:::
+
+## Two Layers: Outer Person and Inner Person
+
+Building a persona means researching two distinct layers, and conflating them is the single most common way a character ends up feeling like a mannequin rather than a person.
+
+The **outer person** is everything visible and material: clothing appropriate to trade, station, and region (covered in depth in [Material Culture](material-culture){.book-link}); tools and possessions; the physical tasks your character would plausibly be doing at a given site and season ([Daily Rhythms and Domestic Tradecraft](daily-rhythms){.book-link}).
+
+The **inner person** is harder and more important: what your character believes about the world, what they value, what they're afraid of, what they'd fight for and what they'd rather not discuss. The social, religious, economic, and political currents of the 1760s and 1770s shaped ordinary people's inner lives as much as any king or Congress, and a persona who can describe their coat but not their convictions will collapse the moment a guest asks a real question. Understanding your character's place in these currents — a Church of England vestryman's assumptions are not a Baptist dissenter's, a Loyalist tenant's are not his Patriot landlord's — is what lets you improvise a plausible answer to a question you never anticipated, rather than freezing.
+
+::: {.note}
+> Neither layer is optional, and neither substitutes for the other. A beautifully dressed persona with no inner life produces a mannequin; a persona with rich convictions and no material grounding produces a lecture in a t-shirt. Guests notice both failures, even if they can't name what's missing.
+:::
+
+## Primary Sources That Make a Persona Specific
+
+Secondary sources — histories, textbooks, museum exhibit labels — are where you should start, because they give you the framework to understand what you're reading once you get to primary material. But primary sources are what turn a generic type ("a tenant farmer") into a defensible individual, and they're more accessible than most new interpreters realize:
+
+- **Letters and diaries.** Ordinary correspondence and journals — not just famous ones — show how real people actually talked about their own lives: what they worried about, complained about, and found funny. Blogs like *Two Nerdy History Girls* built a substantial readership specifically by mining letters, diaries, and material objects for exactly this kind of granular, individual detail — a petticoat's construction, a family's oral tradition about a wedding dress, a courtship conducted mostly by letter.
+- **Runaway and deserter notices.** Newspapers of the period are full of advertisements for runaway servants, apprentices, and enslaved people, and for army deserters — and these notices are an unusually rich, specific source precisely because the person writing them needed the *reader* to be able to recognize a real individual on sight. They routinely include age, height, complexion, scars, manner of speech, clothing worn at the time of escape, and known skills or trades. Historian Don N. Hagist's work for the *Journal of the American Revolution* draws heavily on exactly this kind of record — soldiers' own accounts, muster rolls, court-martial records, and deserter notices — to reconstruct the lives of common working people who left almost no other trace in the historical record. If your persona is a laborer, a soldier, a servant, or anyone else who wasn't wealthy enough to leave a personal archive, this is often the *only* kind of primary source that survives, and it's worth reading dozens of them just to see how much individual detail a good notice packs in.
+- **Probate inventories and wills.** When someone died, an inventory of their possessions (often room by room) was frequently recorded for the court. These lists are a direct window into what an ordinary household actually owned — down to the number of chairs, the value of a coat, or the presence (and appraised value) of an enslaved person, which is itself a grim but historically necessary fact for an honest persona to reckon with.
+- **Court records.** Depositions, minor criminal cases, and civil disputes over debts or property capture ordinary people's own words, transcribed by a clerk, often including details of daily conflict and behavior that no diary would think to mention.
+- **Portraiture and surviving objects.** Visual and material evidence — portraits, surviving garments, tools, furniture — grounds your persona's physical world. Resource centers cataloguing eighteenth-century material culture and portraiture are useful precisely because they let you cross-check a written description against what the object or image actually shows.
+
+::: {.caution}
+> A single vivid source is a lead, not a conclusion. One runaway notice describing a "sensible fellow, speaks good English" tells you about one specific man, not about how everyone in his position spoke or thought. Build your persona from a pattern across several sources of the same kind before you treat a detail as representative rather than anecdotal.
+:::
+
+## A Working Method
+
+1. **Pick your type.** Trade, station, region, rough age, free or unfree status.
+2. **Read secondary sources on that type** until you understand the surrounding social and economic context.
+3. **Find two or three primary sources** — a letter, a runaway notice, a probate inventory, a court record — that plausibly describe someone like your character, even if not your exact person.
+4. **Write a one-page biography**: name, age, birthplace, family, how they learned their trade or came to their situation, one or two convictions they hold strongly, one thing they're anxious about right now (this week, this season — not "the Revolution" in the abstract).
+5. **Cross-check against your site's timeline.** Whatever specific date or season your site interprets, make sure your persona's biography and current concerns are consistent with what an actual person would know and not know at that exact moment.
+
+::: {.tip}
+> Write your one-page biography down and keep it. You will not remember every detail under conversational pressure, but the act of writing it — deciding your character's mother's name, the reason they left home, the debt they're worried about — builds the kind of instinctive, load-bearing knowledge that lets you improvise consistently. See [Rehearsal, Feedback, and Building Your Impression](practice-and-performance){.book-link} for how to drill this material until it's automatic.
+:::
+
+Once you have a biography grounded in real sources, the next two chapters put flesh on it: [Finding Your Character's Voice](finding-your-voice){.book-link} for how your persona speaks, and [Material Culture](material-culture){.book-link} for how they look and what they own.
