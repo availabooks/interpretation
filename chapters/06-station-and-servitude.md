@@ -83,4 +83,4 @@ Treat every question of station, race, and bondage in your interpretation with t
 
 [^4]: Many major living-history sites publish their own guidelines for how they frame difficult first-person scenes to visitors before they begin; a site new to this work is generally better served studying and adapting an established program's framing language than writing its own from scratch.
 
-[^5]: The economic centrality of slavery to colonial life generally — not just to plantation agriculture — is well documented in Berlin's work above and in the broader literature on the colonial Atlantic economy; a persona's specific region and station will determine exactly how directly that economy touched their own life and livelihood.
+[^5]: The economic centrality of slavery to colonial life generally — not just to plantation agriculture — is well documented in Berlin's work above and in the broader literature on the colonial Atlantic economy; personas' specific regions and stations will determine exactly how directly that economy touched their own lives and livelihoods.

@@ -7,9 +7,9 @@ From [Building a Persona from the Ground Up](building-the-persona){.book-link}.
 1. Name, age, birthplace: ________________________________
 2. Station, trade, free or unfree status: ________________________________
 3. Family (living, dead, nearby, far away): ________________________________
-4. How they learned their trade or came to their current situation: ________________________________
-5. One conviction they hold strongly: ________________________________
-6. One thing they're anxious about *this week*: ________________________________
+4. How she learned her trade or came to her current situation: ________________________________
+5. One conviction she holds strongly: ________________________________
+6. One thing she's anxious about *this week*: ________________________________
 7. Primary sources this is grounded in (letter, runaway notice, inventory, court, parish, or tax record): ________________________________
 8. Documented facts vs. plausible extrapolation — mark each item above accordingly, so you know where more research would pay off first.
 

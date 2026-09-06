@@ -26,7 +26,7 @@ Several sources cited in earlier chapters are worth following directly rather th
 - [**Journal of the American Revolution**](https://allthingsliberty.com/) — a substantial ongoing archive of primary-source-grounded research, including Don N. Hagist's work on common soldiers and working-class life, cited throughout Chapters 2 and 6.
 
 ::: {.caution}
-> Treat blogs and community writing the way this book has treated every other source: useful, often excellent, but written by an individual with their own site's context, their own period focus, and their own opinions. A technique that works beautifully at one site's format may need real adaptation for yours. Cross-check anything load-bearing against the more rigorously sourced references below.
+> Treat blogs and community writing the way this book has treated every other source: useful, often excellent, but written by individuals with their own site's context, their own period focus, and their own opinions. A technique that works beautifully at one site's format may need real adaptation for yours. Cross-check anything load-bearing against the more rigorously sourced references below.
 :::
 
 ## Finding Other Interpreters

@@ -2,7 +2,7 @@
 Learning Objectives
 
 ::: {.objectives}
-1. Apply a structured opening technique for engaging an unprepared guest without demanding historical knowledge they don't have.
+1. Apply a structured opening technique for engaging unprepared guests without demanding historical knowledge they don't have.
 2. Read a guest's engagement level and adjust technique accordingly.
 3. Handle genuinely anachronistic questions and objects without breaking character or stonewalling the guest.
 4. Distinguish a persona's plausible in-world ignorance from the interpreter's own knowledge gap, and handle each differently.
@@ -10,15 +10,15 @@ Learning Objectives
 :::
 :::
 
-Every other chapter in this book happens before a guest arrives. This one is about what happens once they do — the unscripted, unpredictable, entirely real moment when a stranger walks up and says something you didn't prepare for. Improvisation is where all the research pays off, or doesn't.
+Every other chapter in this book happens before guests arrive. This one is about what happens once they do — the unscripted, unpredictable, entirely real moment when a stranger walks up and says something you didn't prepare for. Improvisation is where all the research pays off, or doesn't.
 
 ## Don't Wait for the Guest to Know the Rules
 
-The single most common way a first-person encounter goes wrong isn't a hard question — it's silence. A guest doesn't know whether they're supposed to play along, ask questions, or just watch, and an interpreter who waits expectantly for the guest to make the first move turns that uncertainty into visible discomfort. The *Modern Reenactor* blog's discussion of visitor engagement lays out a workable five-step opening for exactly this problem:
+The single most common way a first-person encounter goes wrong isn't a hard question — it's silence. Guests don't know whether they're supposed to play along, ask questions, or just watch, and an interpreter who waits expectantly for the guest to make the first move turns that uncertainty into visible discomfort. The *Modern Reenactor* blog's discussion of visitor engagement lays out a workable five-step opening for exactly this problem:
 
 1. **Identify a human trait the guest can relate to immediately** — pride, curiosity, a sense of fairness, honor — rather than assuming any historical background.
-2. **Greet the guest and supply context right away.** Don't wait in silence for them to guess what's happening.
-3. **Ask an opinion-based question that needs no historical knowledge to answer.** A guest can always tell you what *they* think, even about something they've never studied.
+2. **Greet guests and supply context right away.** Don't wait in silence for them to guess what's happening.
+3. **Ask an opinion-based question that needs no historical knowledge to answer.** Guests can always tell you what *they* think, even about something they've never studied.
 4. **Layer in more information gradually**, once the guest is engaged, rather than opening with a wall of facts.
 5. **Follow up with questions shaped by what the guest actually showed interest in**, rather than a fixed script.
 
@@ -37,15 +37,15 @@ Not every guest wants the same opening, and part of improvisation is reading whi
 - **The eager engager** makes eye contact, slows down, and often speaks first. Meet this guest with your prepared opening question and let the conversation run — this is the guest the five-step method was built for.
 - **The cautious observer** hangs back, watches, may not want direct address at all yet. A lighter touch works better here — a passing comment made to the group in general, or continuing your task audibly ("mind the smoke, it always catches this time of day") rather than direct address, gives this guest room to opt in without being put on the spot.
 - **The rushed guest**, often part of a family managing several children or on a tight schedule, doesn't have time for a long exchange. A short, self-contained, memorable line does more good here than an opening you'd need several follow-ups to land.
-- **The tester**, often a guest who knows some real history and wants to see if you actually do too, responds better to being met on the merits — a direct, confident, specific answer — than to being redirected away from their question.
+- **The tester**, often a guest who knows some real history and wants to see if you actually do too, responds better to being met on the merits — a direct, confident, specific answer — than to being redirected away from the question.
 
 ::: {.note}
-> Reading a guest wrong costs you little — worst case, you offer an opening they don't take, and you adjust. The point of this section isn't to get it right every time; it's to notice quickly enough to adjust when your first guess doesn't land.
+> Reading guests wrong costs you little — worst case, you offer an opening they don't take, and you adjust. The point of this section isn't to get it right every time; it's to notice quickly enough to adjust when your first guess doesn't land.
 :::
 
 ## Consent Matters
 
-A related point, and one the same critics raised in [Why First Person, and Why It's Hard](introduction){.book-link} are right about: a guest dropped into a first-person exchange with zero warning can feel cornered rather than invited. Where your site's format allows it, signal clearly that an interaction is interactive and first-person before committing a guest to it — a posted sign, a verbal framing line, a moment where you make eye contact and let them choose to approach rather than approaching a browsing visitor mid-thought. The *Modern Reenactor* blog's own suggested fix — museums explicitly advertising which encounters are interactive, and using a simple opt-in signal like a sticker a visitor can choose to wear — is a concrete, low-cost model worth adapting even at a smaller site: a sign at the entrance to a first-person area, a docent's brief framing line before guests enter, or simply a consistent, visible posture (facing outward, making eye contact, versus absorbed in a task with your back half-turned) that guests learn to read as "approach me" versus "observe quietly" over the course of a visit.[^2] An engaged guest who opted in is a fundamentally better teaching partner than a startled one who feels obligated to "perform back."
+A related point, and one the same critics raised in [Why First Person, and Why It's Hard](introduction){.book-link} are right about: guests dropped into a first-person exchange with zero warning can feel cornered rather than invited. Where your site's format allows it, signal clearly that an interaction is interactive and first-person before committing guests to it — a posted sign, a verbal framing line, a moment where you make eye contact and let them choose to approach rather than approaching a browsing visitor mid-thought. The *Modern Reenactor* blog's own suggested fix — museums explicitly advertising which encounters are interactive, and using a simple opt-in signal like a sticker a visitor can choose to wear — is a concrete, low-cost model worth adapting even at a smaller site: a sign at the entrance to a first-person area, a docent's brief framing line before guests enter, or simply a consistent, visible posture (facing outward, making eye contact, versus absorbed in a task with your back half-turned) that guests learn to read as "approach me" versus "observe quietly" over the course of a visit.[^2] An engaged guest who opted in is a fundamentally better teaching partner than a startled one who feels obligated to "perform back."
 
 ## Handling the Anachronistic Question
 
@@ -64,7 +64,7 @@ The blogger behind *I'm Living History* frames this honestly: language and moder
 Anachronistic questions come in more than one flavor, and it helps to tell them apart:
 
 - **Object anachronisms** (a phone, a car, a camera) are usually the easiest — your character genuinely wouldn't recognize the object, and honest confusion or a redirect both work well.
-- **Future-knowledge questions** ("do you know the Revolution will succeed?", "what happens to you eventually?") ask your persona to know things that haven't happened yet from their own vantage point. These deserve a firmly in-character answer built on real uncertainty — a persona in 1774 genuinely doesn't know how any of it turns out, and playing that uncertainty straight ("I know not, and any man who tells you he does is a liar or a fool") is both historically honest and often a stronger answer than a deflection.
+- **Future-knowledge questions** ("do you know the Revolution will succeed?", "what happens to you eventually?") ask your persona to know things that haven't happened yet from his own vantage point. These deserve a firmly in-character answer built on real uncertainty — a persona in 1774 genuinely doesn't know how any of it turns out, and playing that uncertainty straight ("I know not, and any man who tells you he does is a liar or a fool") is both historically honest and often a stronger answer than a deflection.
 - **Meta-questions about the performance itself** ("is this real?", "are you an actor?") are usually better served by a brief, honest break in character than by an in-character answer, since the guest is asking about the frame itself rather than something inside it — see [Breaking Frame Responsibly](breaking-frame){.book-link}.
 
 ## Your Persona's Ignorance vs. Your Own
@@ -85,6 +85,6 @@ Improvisation skill comes from repetition, not from reading about it once. [Rehe
 
 [^1]: [The Modern Reenactor, "The Role of First Person Interpretation"](http://modernreenactor.blogspot.com/2016/05/the-role-of-first-person-interpretation.html).
 
-[^2]: John H. Falk and Lynn D. Dierking's [*The Museum Experience*](https://en.wikipedia.org/wiki/The_Museum_Experience) (Whalesback Books, 1992) remains a standard reference in museum studies for how visitors actually experience an institution's offerings — including the difference between an experience a visitor chooses and one imposed on them, which is precisely the distinction this section is drawing for first-person encounters specifically.
+[^2]: John H. Falk and Lynn D. Dierking's [*The Museum Experience*](https://en.wikipedia.org/wiki/The_Museum_Experience) (Whalesback Books, 1992) remains a standard reference in museum studies for how visitors actually experience an institution's offerings — including the difference between an experience visitors choose and one imposed on them, which is precisely the distinction this section is drawing for first-person encounters specifically.
 
 [^3]: [I'm Living History, "Portraying a Historical Character (1st...)"](http://imlivinghistory.blogspot.com/2008/11/portraying-historical-character-1st.html). Catherine Hughes's [*Museum Theatre: Communicating with Visitors through Drama*](https://www.heinemann.com/products/e00056.aspx) (Heinemann, 1998) is a standard reference in the museum-theater field for exactly this kind of deliberate, controlled movement between first-person, third-person, and direct-address modes within a single presentation.

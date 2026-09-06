@@ -1,5 +1,5 @@
 {
-  "title": "Interpreting the American Founding",
+  "title": "An Introduction to First-Person History Interpretation",
   "authors": [
     "Gove Allen"
   ],
@@ -72,5 +72,6 @@
         }
       ]
     }
-  }
+  },
+  "system": "dev"
 }

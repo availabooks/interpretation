@@ -41,9 +41,9 @@ Notice that all three refuse to take a firm political position — a plausible, 
 
 Take the one-page biography you wrote for your persona and translate it into voice decisions using the companion book's chapters as your toolbox:
 
-1. **Forms of address.** Given your character's station and the people they interact with most, which greetings and titles from *Meetings, Partings, and Forms of Address* fit? A midwife addresses a laboring woman differently than she addresses that woman's husband, or the attending doctor.
+1. **Forms of address.** Given your character's station and the people she interacts with most, which greetings and titles from *Meetings, Partings, and Forms of Address* fit? A midwife addresses a laboring woman differently than she addresses that woman's husband, or the attending doctor.
 2. **Grammar habits.** Pick one or two recurring features from *Pronouns and the Everyday Verbs* and *Negatives, Contractions, and Questions* that suit your character's education and station — a schooled gentry character keeps standard verb forms; a plain-spoken laborer might consistently use "you was" or a double negative.
-3. **Vocabulary texture.** From *Adjectives, Adverbs, and Comparisons* and *Proverbs, Exclamations, and Genteel Profanity*, choose an intensifier, a filler word, and one or two proverbs your character would plausibly keep in reserve — ideally ones connected to their trade or region.
+3. **Vocabulary texture.** From *Adjectives, Adverbs, and Comparisons* and *Proverbs, Exclamations, and Genteel Profanity*, choose an intensifier, a filler word, and one or two proverbs your character would plausibly keep in reserve — ideally ones connected to her trade or region.
 4. **Register range.** Per *Speaking by Station*, how far does your character's register shift between, say, a casual moment with a friend and a formal encounter with someone of higher rank? A character with no register range at all — always exactly as formal, regardless of audience — reads as flat no matter how accurate the vocabulary is.
 
 ::: {.tip}
@@ -60,7 +60,7 @@ Region deserves a little more attention than a single bullet point can give it, 
 
 ## Voice for Non-Native and Second-Language Speakers
 
-Not every eighteenth-century Virginian spoke English as a first language, and a persona built around this fact — a recent German or Scots-Irish immigrant, an enslaved person born in West Africa or the Caribbean, an indentured servant from Ireland — needs its own careful, individualized treatment rather than a generic "broken English" performance. A first-generation immigrant's English typically reflects specific, documentable interference patterns from their native language (word order, particular sounds substituted for unfamiliar English ones, literal translation of native idioms) rather than a uniform simplification, and getting this right requires research specific to that first language and community, not improvisation. This is exactly the same caution the companion volume raises about the speech of enslaved and free Black Virginians, and [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link} treats that specific case with the depth it deserves.
+Not every eighteenth-century Virginian spoke English as a first language, and a persona built around this fact — a recent German or Scots-Irish immigrant, an enslaved person born in West Africa or the Caribbean, an indentured servant from Ireland — needs its own careful, individualized treatment rather than a generic "broken English" performance. A first-generation immigrant's English typically reflects specific, documentable interference patterns from her native language (word order, particular sounds substituted for unfamiliar English ones, literal translation of native idioms) rather than a uniform simplification, and getting this right requires research specific to that first language and community, not improvisation. This is exactly the same caution the companion volume raises about the speech of enslaved and free Black Virginians, and [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link} treats that specific case with the depth it deserves.
 
 ## When Voice and Research Disagree
 
@@ -74,7 +74,7 @@ A practical technique for exactly this situation is what might be called the **e
 
 ## Where Voice Meets the Rest of the Persona
 
-Voice doesn't operate alone. A guest reads your persona's voice against everything else they can see and hear — clothing, posture, the tools in your hands, the work you're actually doing. The next two chapters build that surrounding context: [Material Culture](material-culture){.book-link} covers the visible, physical world your voice needs to match, and [Daily Rhythms and Domestic Tradecraft](daily-rhythms){.book-link} covers the work that gives your character something to be doing, and talking about, while a guest is present.
+Voice doesn't operate alone. Guests read your persona's voice against everything else they can see and hear — clothing, posture, the tools in your hands, the work you're actually doing. The next two chapters build that surrounding context: [Material Culture](material-culture){.book-link} covers the visible, physical world your voice needs to match, and [Daily Rhythms and Domestic Tradecraft](daily-rhythms){.book-link} covers the work that gives your character something to be doing, and talking about, while a guest is present.
 
 [^1]: [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link} covers the interpretive stakes of this in full; the companion volume's own chapter on the speech of enslaved and free Black Virginians is the linguistic counterpart.
 

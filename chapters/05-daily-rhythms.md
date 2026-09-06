@@ -16,7 +16,7 @@ Ask any experienced first-person interpreter what separates a flat impression fr
 Ken Farrell's long-running *Passion for the Past* blog is built almost entirely around this principle — what its author calls "Daggett-izing" the past, after his own family research: grounding an impression not in abstract historical facts but in the actual, physical, seasonal work a specific household would have been doing at a specific time of year. His posts move systematically through the agricultural calendar — spring planting and the arrival of new livestock, summer haying and grain threshing under real summer heat, autumn harvest, apple-picking, and food preservation ahead of winter, winter's indoor handwork — because that calendar, not the news of the day, structured most ordinary eighteenth-century lives far more than any political event did. One representative post walks through wheat threshing in concrete physical detail: cut wheat gathered into bundles and tied into sheaves, then threshed and winnowed before it was ready to grind — the kind of sequence a guest can watch unfold step by step rather than simply be told about.[^1]
 
 ::: {.note}
-> This matters as much for a persona who has never touched a farm as for one who has. A merchant's clerk, a minister, or a town tradesman's day was still shaped by season — daylight hours, weather, market days, the agricultural rhythms of the countryside supplying the town — even if their own hands weren't in the soil.
+> This matters as much for a persona who has never touched a farm as for one who has. Merchants' clerks, ministers, and town tradesmen still had their days shaped by season — daylight hours, weather, market days, the agricultural rhythms of the countryside supplying the town — even if their own hands weren't in the soil.
 :::
 
 Before a day of interpretation, ask: given my persona's station, trade, and the specific week or month my site is portraying, what would I plausibly be doing with my hands and my time *right now*? A field hand in July is not idle; a house servant in December is not idle; a sailor's wife whose husband is at sea has an entire household's worth of decisions and labor that would otherwise have been his. Building your day around a real, period-appropriate task gives you something to talk about that isn't just facts recited on demand — it's work a guest can watch happen.
@@ -46,7 +46,7 @@ The same method extends directly to non-agricultural personas, once you identify
 - **An enslaved person's task calendar** was set largely by an enslaver's demands rather than by the enslaved person's own household needs, a distinction of real interpretive weight covered at length in [Portraying Across Station, Race, and Bondage](station-and-servitude){.book-link}.
 
 ::: {.tip}
-> Whatever your persona's trade, ask what the *equivalent* of harvest season is for them — the predictable, recurring crunch that shapes their whole year — and build your task calendar around that rhythm rather than assuming an agricultural calendar applies uniformly to everyone.
+> Whatever your persona's trade, ask what the *equivalent* of harvest season is for him — the predictable, recurring crunch that shapes his whole year — and build your task calendar around that rhythm rather than assuming an agricultural calendar applies uniformly to everyone.
 :::
 
 ## Open-Hearth Cooking as a Model
@@ -56,7 +56,7 @@ Domestic foodways are one of the richest, most guest-accessible categories of tr
 The lesson generalizes well beyond cooking specifically: any domestic tradecraft — spinning, laundering, candle-making, gardening, preserving — becomes a strong interpretive anchor when you connect it outward in three directions:
 
 1. **To the season and calendar.** What time of year is this task actually done, and why?
-2. **To the household's specific circumstances.** Who is doing this work, for whom, and what does it say about their station and relationships?
+2. **To the household's specific circumstances.** Who is doing this work, for whom, and what does it say about the worker's station and relationships?
 3. **To the object or process itself.** What tools does it use, what does it produce, and what does that finished product's value or use tell a guest about period daily life?
 
 ::: {.tip}
@@ -69,7 +69,7 @@ A visible task is only part of what makes work-based interpretation compelling �
 
 ## Task Invites Interaction
 
-A visible task does more than fill time — it gives guests a natural, low-pressure way into a conversation that doesn't require them to already know what to ask. "What are you making?" is a far easier opening question than "tell me about your life," and it's the question most guests will actually ask. This dovetails directly with the improvisation techniques in [In the Field](improvisation){.book-link}: the *Modern Reenactor* blog's suggested opening move — identifying a human trait or activity the guest can relate to before demanding any historical knowledge from them — works especially well when that opening is a task they can literally see you doing. A guest who asks what you're spinning, for instance, gives you a natural bridge: answer the literal question first ("wool, from our own sheep, for winter stockings"), then widen it toward your persona's actual concerns ("though at this rate I'll be lucky to have them finished before the frost — my mother always said I was slow at the wheel").
+A visible task does more than fill time — it gives guests a natural, low-pressure way into a conversation that doesn't require them to already know what to ask. "What are you making?" is a far easier opening question than "tell me about your life," and it's the question most guests will actually ask. This dovetails directly with the improvisation techniques in [In the Field](improvisation){.book-link}: the *Modern Reenactor* blog's suggested opening move — identifying a human trait or activity guests can relate to before demanding any historical knowledge from them — works especially well when that opening is a task they can literally see you doing. A guest who asks what you're spinning, for instance, gives you a natural bridge: answer the literal question first ("wool, from our own sheep, for winter stockings"), then widen it toward your persona's actual concerns ("though at this rate I'll be lucky to have them finished before the frost — my mother always said I was slow at the wheel").
 
 ::: {.caution}
 > Task should serve the interpretation, not substitute for it. An interpreter who retreats entirely into a chore to avoid engaging with guests has swung too far the other way. The goal is work that *invites* conversation, not work that provides an excuse to avoid it.
