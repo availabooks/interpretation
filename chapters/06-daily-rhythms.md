@@ -9,7 +9,7 @@ Learning Objectives
 :::
 :::
 
-Ask any experienced first-person interpreter what separates a flat impression from a compelling one, and most will say the same thing: task. A persona standing still, waiting to be asked questions, is working twice as hard for half the effect of a persona genuinely occupied with something a guest can watch, ask about, and sometimes join. This chapter is about building that ongoing task into your interpretation.
+Ask any experienced first-person interpreter what separates a flat impression from a compelling one, and most will say the same thing: task. A persona standing still, waiting to be asked questions, is working twice as hard for half the effect of a persona genuinely occupied with something a guest can watch, ask about, and sometimes join. This chapter is about building that ongoing task into your interpretation — much of it, as you'll see, tied directly to the credit, wages, and market days covered in [The Language of the Eighteenth-Century Economy](economy-and-commerce){.book-link}.
 
 ## Work as the Spine of a Day
 

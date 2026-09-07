@@ -13,7 +13,7 @@ Every chapter before this one handed you raw material — a persona, a voice, a 
 
 ## Build an Impression Sheet
 
-Consolidate everything from Chapters 2 through 6 into a single reference document — your **impression sheet** — short enough to review in the few minutes before you step into character:
+Consolidate everything from Chapters 2 through 7 into a single reference document — your **impression sheet** — short enough to review in the few minutes before you step into character:
 
 1. **Persona summary.** Name, age, station, trade, one sentence on family, one current worry appropriate to this week's portrayed date.
 2. **Voice feature sheet.** Four or five specific habits from [Finding Your Character's Voice](finding-your-voice){.book-link} — a greeting, a grammatical habit, a vocabulary tic, a proverb in reserve.

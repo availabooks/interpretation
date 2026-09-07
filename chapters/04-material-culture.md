@@ -70,7 +70,7 @@ The strongest material culture choices double as interpretive tools. An object y
 
 ## Fitting the Whole Picture Together
 
-Material culture is the visible half of the "outer person" introduced in [Building a Persona from the Ground Up](building-the-persona){.book-link}; it needs to agree with your voice ([Finding Your Character's Voice](finding-your-voice){.book-link}) and with the work you're actually doing when a guest arrives, which is the subject of the next chapter.
+Material culture is the visible half of the "outer person" introduced in [Building a Persona from the Ground Up](building-the-persona){.book-link}; it needs to agree with your voice ([Finding Your Character's Voice](finding-your-voice){.book-link}) and with the work you're actually doing when a guest arrives. It also raises a question this chapter has only gestured at: where did any of this actually come from, and what did it cost? [The Language of the Eighteenth-Century Economy](economy-and-commerce){.book-link} takes up that question directly, before the following chapter turns to the daily work itself.
 
 [^1]: Linda Baumgarten and John Watson's [*Costume Close-Up: Clothing Construction and Pattern, 1750–1790*](https://archive.org/details/costumecloseupcl0000baum) (Colonial Williamsburg Foundation, 1999) remains a standard reference for construction-level detail. Colonial Williamsburg's [DeWitt Wallace Decorative Arts Museum](https://www.colonialwilliamsburg.org/discover/historic-area/art-museums-of-colonial-williamsburg/) holds one of the largest single collections of period American and British decorative arts, much of it browsable through the Foundation's own [online collections search](https://emuseum.colonialwilliamsburg.org/groups).
 

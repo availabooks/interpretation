@@ -23,7 +23,7 @@ Several sources cited in earlier chapters are worth following directly rather th
 - [**Passion for the Past**](https://passionforthepast.blogspot.com/) — Ken Farrell's long-running documentation of seasonal, task-based living history, central to [Daily Rhythms and Domestic Tradecraft](daily-rhythms){.book-link}.
 - [**K. Walters at the Sign of the Gray Horse**](https://www.kwaltersatthesignofthegrayhorse.com/) — open-hearth cookery and domestic material culture tied to a specific, documented household, also cited in [Daily Rhythms and Domestic Tradecraft](daily-rhythms){.book-link}.
 - [**Two Nerdy History Girls**](https://twonerdyhistorygirls.blogspot.com/) — deep, object-and-document-level social history, cited in [Building a Persona from the Ground Up](building-the-persona){.book-link} and [Material Culture](material-culture){.book-link}.
-- [**Journal of the American Revolution**](https://allthingsliberty.com/) — a substantial ongoing archive of primary-source-grounded research, including Don N. Hagist's work on common soldiers and working-class life, cited throughout Chapters 2 and 6.
+- [**Journal of the American Revolution**](https://allthingsliberty.com/) — a substantial ongoing archive of primary-source-grounded research, including Don N. Hagist's work on common soldiers and working-class life, cited throughout Chapters 2 and 7.
 
 ::: {.caution}
 > Treat blogs and community writing the way this book has treated every other source: useful, often excellent, but written by individuals with their own site's context, their own period focus, and their own opinions. A technique that works beautifully at one site's format may need real adaptation for yours. Cross-check anything load-bearing against the more rigorously sourced references below.
