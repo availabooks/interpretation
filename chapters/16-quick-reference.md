@@ -128,6 +128,15 @@ From [Rehearsal, Feedback, and Building Your Impression](practice-and-performanc
 - **Task-interruption drill** — answer mid-task, then resume convincingly.
 - Solo alternatives: recorded sentence conversion, mirror work, imagined-guest cards, in-character voice-memo journaling.
 
+## Business Basics, At a Glance
+
+From [The Business of Living History](business-of-living-history){.book-link}.
+
+- **Three venue tiers:** the venues you'd expect (festivals, historical societies, libraries); the venues you develop (pitching your specific trade into an unexpected context); the venues you could never imagine (case by case — say yes or no on the merits).
+- **Rough pricing benchmarks** (venue-dependent, not fixed rules): regional interpreter, ~$500/day and up; nationally recognized traveling persona, ~$1,000/day and up; recurring local venue gig, ~$600–700/night; corporate events often much higher. Price travel and lodging separately from your fee.
+- **Terminology:** search terms people actually use ("historical impersonator") aren't always the terms you'd prefer ("historical interpreter") — meet people in their own vocabulary before correcting it.
+- **Value over discount:** add value (an autograph signing, a companion persona) rather than lowering your price when a client pushes back.
+
 ## Further Reading, At a Glance
 
 See [Finding Your Community and Going Further](community-and-further-reading){.book-link} for full context, links, and training/certification pathways (NAI, IMTAL, AAM).
