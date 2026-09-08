@@ -47,34 +47,39 @@
           "filename": "7.html"
         },
         {
+          "id": "hospitality-and-etiquette",
+          "title": "The Art of Hospitality: Invitation, Etiquette, and the Language of Welcome",
+          "filename": "8.html"
+        },
+        {
           "id": "improvisation",
           "title": "In the Field: Improvisation and the Unscripted Guest",
-          "filename": "8.html"
+          "filename": "9.html"
         },
         {
           "id": "breaking-frame",
           "title": "Breaking Frame Responsibly",
-          "filename": "9.html"
+          "filename": "10.html"
         },
         {
           "id": "crowds-and-hard-questions",
           "title": "Working a Crowd: Groups, Children, and Hard Questions",
-          "filename": "10.html"
+          "filename": "11.html"
         },
         {
           "id": "practice-and-performance",
           "title": "Rehearsal, Feedback, and Building Your Impression",
-          "filename": "11.html"
+          "filename": "12.html"
         },
         {
           "id": "community-and-further-reading",
           "title": "Finding Your Community and Going Further",
-          "filename": "12.html"
+          "filename": "13.html"
         },
         {
           "id": "quick-reference",
           "title": "Quick-Reference Appendix",
-          "filename": "13.html"
+          "filename": "14.html"
         }
       ]
     }

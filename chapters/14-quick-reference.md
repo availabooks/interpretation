@@ -68,6 +68,17 @@ From [Portraying Across Station, Race, and Bondage](station-and-servitude){.book
 | Legal status | Contract, however coercive | Property |
 | End of term | Freedom, often with freedom dues | None |
 
+## Hospitality Quick Lines
+
+From [The Art of Hospitality](hospitality-and-etiquette){.book-link}.
+
+- **Greeting a social superior:** "Madam, you're most welcome. I trust the day finds you in good health."
+- **Greeting from a lower station:** "I thank you, madam. The morning is vastly improved by your kind reception."
+- **Extending an invitation:** "Sir, if it pleases you, I would be honored by your company for tea this Thursday at four."
+- **Accepting an invitation:** "The honor is entirely mine. I accept with gratitude and shall attend at the appointed hour."
+- **Declining an invitation gracefully:** "I am deeply obliged by your kindness. Regrettably, a prior engagement prevents my attendance, though I remain your humble servant."
+- **Polite refusal of refreshment:** "You are most generous, but I must decline for the moment — yet I thank you sincerely for your courtesy."
+
 ## When to Break Character
 
 From [Breaking Frame Responsibly](breaking-frame){.book-link}. Always, no exceptions:
