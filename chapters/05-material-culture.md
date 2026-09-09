@@ -43,19 +43,31 @@ It helps to see the abstract advice above made concrete, garment by garment. Wha
 
 **Women's underlayers.** Closest to the skin is the shift: a loose linen garment with a wide, drawstring neckline that stays hidden beneath whatever outer bodice is worn over it, its sleeve ruffles — when present at all — signaling wealth through the fineness of the linen or cotton used ([@fig:shift]). Over the shift comes structure: a set of stays, boned with baleen, thin oak splints, or (in a modern reproduction) synthetic substitutes, laced either up the back or, for anyone with a mobility need, up the front ([@fig:stays]).
 
+![Shift, ca. 1780, American (New York, Ossining), white linen tabby with cotton sleeve ruffles and a linen drawstring neck. Gift of Mrs. Cora Ginsburg, 1990-7. The Colonial Williamsburg Foundation.](images/clothing-shift.jpg){#fig:shift}
+
 ::: {.note}
 > Stays are a support garment, not a confinement device — the popular image of the eighteenth century as an age of punishing tight-lacing comes almost entirely from *satirical* prints of the period, not from how stays were actually worn or fitted. Like a new pair of shoes, they're meant to mold to the wearer's body over a break-in period; a properly made and fitted set should let its wearer breathe, bend, and work all day.
 :::
+
+![Stays, ca. 1780, England, cotton and linen with baleen boning. Museum Purchase, 1986-45. The Colonial Williamsburg Foundation.](images/clothing-stays.jpg){#fig:stays}
 
 Women who needed less structure, or simply preferred it, could wear jumps instead — unboned or lightly boned, and often quilted, tied, or laced rather than fully rigid. Underneath the outer petticoat, an underpetticoat added a layer of trapped air that, somewhat counterintuitively, insulates in both directions: warmer in winter, and — because it's a natural fiber, breathable in a breeze — cooler in summer than going without it.
 
 **Men's underlayers.** The equivalent base layer for men is the shirt, whose construction changed little across the century beyond small variations in collar height and the placement of ruffles at the wrist and bosom slit ([@fig:shirt]). Fabric choice carried real social weight here: plain white linen was the general standard, while checked linen was strongly associated with sailors, farmers, indigenous wearers, and the enslaved — specific enough that one period supplier of goods to Indian trading posts complained about which regions of the colonies would and wouldn't buy checked shirts, purely as a matter of regional taste. A wool undershirt, tied or buttoned closed, could go under or over the linen shirt as an added warmth layer for cold weather — it wasn't a universal base layer the way the shirt itself was — and linen under-drawers rounded out a man's underlayers, particularly useful as a barrier against a scratchier wool layer worn over them.
 
+![Shirt, ca. 1750, England, linen with wood buttons and silk thread. Museum Purchase, The Friends of Colonial Williamsburg Collections Fund, 2023-103. The Colonial Williamsburg Foundation.](images/clothing-shirt.jpg){#fig:shirt}
+
 **Middle and outer garments.** For women, a petticoat, gown, or jacket could be worn as a coordinated set or mixed and matched freely — eighteenth-century fashion had no real concept of a deliberately matched head-to-toe outfit. An unfitted jacket, sometimes called a bedgown, was entirely acceptable to wear out in public and did double duty as practical work clothing and as a more comfortable option during a woman's monthly cycle; a fitted jacket or gown was reserved for occasions that called for looking one's best. For men, breeches closed either with a fly front (more common earlier in the century) or a fall front (which became standard as waistcoat hems rose), and could be made of nearly any fiber — leather breeches in particular were worn across the entire social hierarchy, from the enslaved to the colonial elite, chosen specifically for durability rather than fashion. A waistcoat came in a comparable range of fabrics and, by the 1770s and '80s, a widening range of cut, from long-skirted to square-cut at the waist ([@fig:coat] shows a wool broadcloth coat worn over such a waistcoat). "Suit culture" — coat, waistcoat, and breeches thought of as a coordinated unit — meant that removing a layer for the heat carried a social read: images of a man in his coat but no waistcoat are common, while a man in his waistcoat with no coat at all is comparatively rare, which is worth knowing before you decide how far your own persona would plausibly go to cool off.
+
+![Coat, ca. 1775-1785, England, wool broadcloth lined with silk, worsted, and linen. Museum Purchase, 1983-228. The Colonial Williamsburg Foundation.](images/clothing-coat.jpg){#fig:coat}
 
 **Outerwear.** Cloaks were worn by both sexes, but only women's cloaks are cut with a hood — men's headwear of the period (the cocked, or "tricorn," hat) simply doesn't accommodate one ([@fig:cloak]). Not all cloaks were red, though enough were that it's worth knowing why: red carried a folk association with protection in several European traditions of the period, the same association behind the color choice in "Little Red Riding Hood." Men had access to greatcoats and, for working-class wearers, blanket coats — both cut similarly to a cloak's shorter shoulder cape rather than the much longer capes seen on some later, nineteenth-century greatcoats.
 
+![Cloak, 1750-1800, America (New England) or England, red wool broadcloth with silk ribbon trim and ties. Museum Purchase, 1956-3. The Colonial Williamsburg Foundation.](images/clothing-cloak.jpg){#fig:cloak}
+
 **Accessories.** Women's pockets were separate tie-on bags, not sewn into a garment — worn between the underpetticoat and the outer petticoat, resting on the flare at the hip of a set of stays, and reached through slits in the petticoat's side seams ([@fig:pockets]). Their eighteenth-century cousins, the pocket hoop and the far more affordable bum roll, shaped the hips and skirts outward at very different price points and went in and out of fashion on their own, unpredictable cycle. (One caution: some scholars have connected pockets worn *outside* the petticoat with signaling among sex workers on the European continent — a genuinely open research question rather than settled fact, and reason enough to research the specific claim before adopting the look yourself.) Mitts and gloves covered hands and forearms left bare by elbow-length sleeves.
+
+![A pair of tie-on pockets, 1700-1750, probably Marseille, France, cotton corded and quilted with linen. Anonymous gift, 1971-1584,1. The Colonial Williamsburg Foundation.](images/clothing-pockets.jpg){#fig:pockets}
 
 ::: {.term}
 Women's caps are usually sorted by ear shape rather than by the modern (and non-period) label "mob cap": a **roundeared cap** has a short cap band that doesn't reach the chin, while a **longeared cap** has a longer band that ties or pins under it, and read as a somewhat more conservative, often older or married style. Both styles cycle in and out of fashion independently.
@@ -63,25 +75,15 @@ Women's caps are usually sorted by ear shape rather than by the modern (and non-
 
 Over the cap, women reached for a chip (straw) hat or a market bonnet for sun protection outdoors; a hat came off indoors, the way a cap did not. Men's hats ranged from a plain work cap to the standard cocked hat, whose brim could also be worn with one side, or "fantail," turned down. Neckwear for men followed one hard rule — a shirt with a ruffled bosom needs a neck stock, since the eighteenth century had no equivalent of wearing a modern necktie over ruffles — but otherwise ranged freely from a folded kerchief to a stock in linen, cotton, velvet, or (mostly in military contexts) leather. The single most expensive, most coveted, and most frequently pickpocketed accessory either sex might carry was a pocket watch, usually gold or sterling silver ([@fig:pocket-watch]).
 
+![Pocket watch with inner case, works ca. 1708 by Thomas Tompion, London, gold, steel, and enamel. Gift of Mrs. Martha W. Brandt, 1994-20,A. The Colonial Williamsburg Foundation.](images/clothing-pocket-watch.jpg){#fig:pocket-watch}
+
 ::: {.tip}
 > A practitioner's trick worth knowing even though it isn't itself a period practice: wool that's been worn and can't easily be laundered between wearings can be freshened with a 50/50 mix of vodka and water in a spray bottle, misted (not soaked) into the areas that pick up the most sweat. The alcohol kills the bacteria that produces odor without the chemical exposure of dry cleaning every layer you own.
 :::
 
 Portraits remain one of the best places to see all of this working together on a real, dressed person rather than as an isolated museum object — [@fig:peale-family] shows a printed cotton kerchief left on the table and several women wearing caps with matching ribbons, exactly the kind of small, coordinated detail this chapter has been building toward throughout.
 
-![Shift, ca. 1780, American (New York, Ossining), white linen tabby with cotton sleeve ruffles and a linen drawstring neck. Gift of Mrs. Cora Ginsburg, 1990-7. The Colonial Williamsburg Foundation.](images/clothing-shift.jpg){#fig:shift}
 
-![Stays, ca. 1780, England, cotton and linen with baleen boning. Museum Purchase, 1986-45. The Colonial Williamsburg Foundation.](images/clothing-stays.jpg){#fig:stays}
-
-![Shirt, ca. 1750, England, linen with wood buttons and silk thread. Museum Purchase, The Friends of Colonial Williamsburg Collections Fund, 2023-103. The Colonial Williamsburg Foundation.](images/clothing-shirt.jpg){#fig:shirt}
-
-![Coat, ca. 1775-1785, England, wool broadcloth lined with silk, worsted, and linen. Museum Purchase, 1983-228. The Colonial Williamsburg Foundation.](images/clothing-coat.jpg){#fig:coat}
-
-![Cloak, 1750-1800, America (New England) or England, red wool broadcloth with silk ribbon trim and ties. Museum Purchase, 1956-3. The Colonial Williamsburg Foundation.](images/clothing-cloak.jpg){#fig:cloak}
-
-![A pair of tie-on pockets, 1700-1750, probably Marseille, France, cotton corded and quilted with linen. Anonymous gift, 1971-1584,1. The Colonial Williamsburg Foundation.](images/clothing-pockets.jpg){#fig:pockets}
-
-![Pocket watch with inner case, works ca. 1708 by Thomas Tompion, London, gold, steel, and enamel. Gift of Mrs. Martha W. Brandt, 1994-20,A. The Colonial Williamsburg Foundation.](images/clothing-pocket-watch.jpg){#fig:pocket-watch}
 
 ![*The Peale Family*, Charles Willson Peale, ca. 1773-1809, oil on canvas. New York Historical Society, 1867.298 (image via Wikimedia Commons, public domain).](images/peale-family-portrait.jpg){#fig:peale-family}
 
@@ -147,3 +149,4 @@ Material culture is the visible half of the "outer person" introduced in [Buildi
 [^3]: Michael Ramsey, Colonial Williamsburg Department of Historical Clothing and Dress, "18th Century Clothing in America," workshop presentation. Object photographs in this section are reproduced from that presentation's slides, each a piece in the Colonial Williamsburg Foundation's own collection; *The Peale Family* is sourced on those slides from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Peale_Family.jpeg) and is in the public domain. Confirm reproduction rights with the Colonial Williamsburg Foundation before distributing this chapter beyond the workshop's own participants.
 
 [^4]: Katherine Pitman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in [Why First Person, and Why It's Hard](introduction){.book-link}; see [*Interpreting History*](https://interpreting-history.blogspot.com/) for session details.
+
