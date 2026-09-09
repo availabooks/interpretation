@@ -136,10 +136,6 @@ Economic detail earns its keep the same way the possessions in [Material Culture
 
 Money, in other words, is never really just about money. It's the thread connecting the tea in your persona's cup to a Chinese hillside two years and half a world away, and the same thread connecting her household's whole financial life to a ledger she may never have touched with her own pen. Once you can talk about that thread specifically, you're ready for the next piece of the daily picture: what your persona actually *did* with her days, which is where the next chapter picks up.
 
-![Halfpenny and Farthing](images/penny.png){#fig:k85j width=50%}
-
-
-
 ------------------------------------------------------------------------
 
 [^1]: This chapter draws on a guest lecture on the eighteenth-century economy given by Robert Weathers, who portrays George Wythe as part of Colonial Williamsburg's [Nation Builders](https://www.colonialwilliamsburg.org/explore/nation-builders/) program, delivered as part of *Interpreting the American Founding*, the ten-week workshop this book grew out of and described further in [Why First Person, and Why It's Hard](introduction){.book-link}; see [*Interpreting History*](https://interpreting-history.blogspot.com/) for session details.
