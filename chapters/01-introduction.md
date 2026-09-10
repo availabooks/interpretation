@@ -138,7 +138,7 @@ So I built one. I organized a ten-week workshop, *Interpreting the American Foun
 
 [^5]: For the underlying education-research concept behind this claim — that inhabiting a historical perspective from the inside builds understanding hindsight-driven narration can't reach — see Keith C. Barton and Linda S. Levstik, [*Teaching History for the Common Good*](https://www.routledge.com/Teaching-History-for-the-Common-Good/Barton-Levstik/p/book/9780805839319) (Routledge, 2004), a widely cited entry point on "historical empathy" written for classroom teachers but directly applicable to first-person interpretation's underlying claim.
 
-[^6]: See "How does the brain learn? And why don’t we teach that way?",  [https://www.timeshighereducation.com/campus/how-does-brain-learn-and-why-dont-we-teach-way](https://www.timeshighereducation.com/campus/how-does-brain-learn-and-why-dont-we-teach-way)
+[^6]: See ["How does the brain learn? And why don’t we teach that way?"](https://www.timeshighereducation.com/campus/how-does-brain-learn-and-why-dont-we-teach-way)
 
 [^7]: [History Preserved, "The Dilemma of First-Person Interpretation"](https://history-preserved.com/dilemma-of-first-person-interpretation/).
 
