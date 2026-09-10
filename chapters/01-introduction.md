@@ -156,7 +156,7 @@ So I built one. I organized a ten-week workshop, *Interpreting the American Foun
 
 [^14]: Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned above; see [*Interpreting History*](https://interpreting-history.blogspot.com/) for session details.
 
-[^15]: See [http://press.colonialheritage.org/ for details](http://press.colonialheritage.org/)
+[^15]: See the [Isaiah Thomas Press Reconstruction blog](http://press.colonialheritage.org/)  for details.
 
 [^16]: [Colonial Heritage Festival](https://festival.colonialheritage.org/) — a three-day living-history celebration of the American founding, held annually in Orem, Utah, timed to coincide with Independence Day.
 
