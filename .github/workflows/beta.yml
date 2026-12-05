@@ -1,0 +1,104 @@
+name: Beta on GitHub Pages
+
+# Builds the `beta` branch into this repo's GitHub Pages site, the book's public early-access
+# edition and the place to check changes before they reach availabooks.org (which publishes
+# `manuscript`; see publish.yml). Narration comes from the `audio` branch and is served from
+# the same site.
+#
+# Needs: Settings > Pages > Source "GitHub Actions". Nothing else: book-tools is public.
+on:
+  push:
+    branches: [beta]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; a queued run always ships the latest beta.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  PANDOC_VERSION: "3.14"
+  PANDOC_CROSSREF_VERSION: "v0.3.26b" # built with pandoc 3.14; keep the two in step
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: checkout
+          persist-credentials: false
+
+      # ci-build wants the book in books/<appSlug>, with the clip cache and system files
+      # beside it in local/ (tools/author/core/book.js outputRootFor).
+      - name: Lay out the book
+        run: |
+          slug=$(jq -r .appSlug checkout/config.json)
+          mkdir books && mv checkout "books/$slug"
+          echo "SLUG=$slug" >> "$GITHUB_ENV"
+
+      - name: Check out book-tools
+        uses: actions/checkout@v4
+        with:
+          repository: availabooks/book-tools
+          path: tools
+          persist-credentials: false
+
+      - name: Check out the narration clips
+        run: |
+          mkdir -p local/audio-cache
+          if git ls-remote --exit-code --heads "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" audio >/dev/null; then
+            git clone --quiet --depth 1 --branch audio "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "local/audio-cache/$SLUG"
+          else
+            echo "No audio branch; the beta has no narration."
+          fi
+          ln -s ../tools/system-files/dev local/dev
+          ln -s ../tools/system-files/stable local/stable
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: |
+            tools/author/core/package-lock.json
+            tools/author/cli/package-lock.json
+
+      - name: Install pandoc and pandoc-crossref
+        run: |
+          curl -sSfL -o pandoc.deb "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-1-amd64.deb"
+          sudo dpkg -i pandoc.deb
+          curl -sSfL "https://github.com/lierdakil/pandoc-crossref/releases/download/${PANDOC_CROSSREF_VERSION}/pandoc-crossref-Linux-X64.tar.xz" | sudo tar -xJ -C /usr/local/bin pandoc-crossref
+
+      - name: Install the author tools
+        run: |
+          npm ci --prefix tools/author/core
+          npm ci --prefix tools/author/cli
+
+      - name: Build
+        run: |
+          node tools/author/cli/bin/availabooks.js ci-build --book "books/$SLUG" --out dist --audio pages
+          rm -f dist/_redirects
+          touch dist/.nojekyll
+          size=$(du -sm dist | cut -f1)
+          echo "Site is ${size} MB"
+          if [ "$size" -gt 1000 ]; then echo "::error::GitHub Pages sites must stay under 1 GB"; exit 1; fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
