@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Quick-Reference Appendix</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="ffbdyx" data-audio-id="ffbdyx">Chapter 16: Quick-Reference Appendix</h1><p data-block-id="xv6svb" data-audio-id="xv6svb">This appendix collects the templates, checklists, and quick decision aids from earlier chapters in one place. It isn't meant to teach anything new — see the chapters themselves for explanation and context.</p>
+<h2 data-number="16.1" id="persona-biography-template" data-block-id="4pie2y" data-audio-id="4pie2y"><span class="header-section-number">16.1</span> Persona Biography Template</h2>
+<p data-block-id="4fnat5" data-audio-id="4fnat5">From <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a>.</p>
+<ol type="1">
+<li data-block-id="5l2tv1" data-audio-id="5l2tv1">Name, age, birthplace: ________________________________</li>
+<li data-block-id="mt9z7r" data-audio-id="mt9z7r">Station, trade, free or unfree status: ________________________________</li>
+<li data-block-id="xe1f2r" data-audio-id="xe1f2r">Family (living, dead, nearby, far away): ________________________________</li>
+<li data-block-id="9kbogk" data-audio-id="9kbogk">How she learned her trade or came to her current situation: ________________________________</li>
+<li data-block-id="wi73jt" data-audio-id="wi73jt">One conviction she holds strongly: ________________________________</li>
+<li data-block-id="o6ycdq" data-audio-id="o6ycdq">One thing she's anxious about <em>this week</em>: ________________________________</li>
+<li data-block-id="phxek1" data-audio-id="phxek1">Primary sources this is grounded in (letter, runaway notice, inventory, court, parish, or tax record): ________________________________</li>
+<li data-block-id="535vye" data-audio-id="535vye">Documented facts vs. plausible extrapolation — mark each item above accordingly, so you know where more research would pay off first.</li>
+</ol>
+<h2 data-number="16.2" id="impression-sheet-template" data-block-id="udu82d" data-audio-id="udu82d"><span class="header-section-number">16.2</span> Impression Sheet Template</h2>
+<p data-block-id="41yoqp" data-audio-id="41yoqp">From <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a>. Keep this one on you.</p>
+<ol type="1">
+<li data-block-id="yxgtzb" data-audio-id="yxgtzb">Persona summary (one line): ________________________________</li>
+<li data-block-id="hj5t2d" data-audio-id="hj5t2d">Voice feature sheet (4–5 habits — see the companion book's own template): ________________________________</li>
+<li data-block-id="lqmvg6" data-audio-id="lqmvg6">Two or three possessions you can discuss in depth: ________________________________</li>
+<li data-block-id="oh9mp6" data-audio-id="oh9mp6">Today's task, and what it connects to: ________________________________</li>
+<li data-block-id="rsog4d" data-audio-id="rsog4d">Three prepared positions (politics; station/bondage; trade or region): ________________________________</li>
+<li data-block-id="9vvpji" data-audio-id="9vvpji">One opening question requiring no historical knowledge to answer: ________________________________</li>
+</ol>
+<h2 data-number="16.3" id="reading-the-guest-at-a-glance" data-block-id="qffol4" data-audio-id="qffol4"><span class="header-section-number">16.3</span> Reading the Guest, At a Glance</h2>
+<p data-block-id="qcgljo" data-audio-id="qcgljo">From <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>.</p>
+<table data-block-id="2m9oww" data-audio-id="2m9oww">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Guest type</th>
+<th>Best opening move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eager engager</td>
+<td>Direct opening question, let it run</td>
+</tr>
+<tr>
+<td>Cautious observer</td>
+<td>Passing comment or narrated task, not direct address</td>
+</tr>
+<tr>
+<td>Rushed guest</td>
+<td>Short, self-contained, memorable line</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>Confident, specific, on-the-merits answer</td>
+</tr>
+<tr>
+<td>Specialized/expert guest</td>
+<td>Precise answer, or an honest redirect if you don't know</td>
+</tr>
+</tbody>
+</table>
+<h2 data-number="16.4" id="the-five-step-opening" data-block-id="cwpqlv" data-audio-id="cwpqlv"><span class="header-section-number">16.4</span> The Five-Step Opening</h2>
+<p data-block-id="qcgljo-2" data-audio-id="qcgljo-2">From <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>.</p>
+<ol type="1">
+<li data-block-id="nbg7r5" data-audio-id="nbg7r5">Identify a relatable human trait — pride, curiosity, fairness — not historical knowledge.</li>
+<li data-block-id="fjl8p0" data-audio-id="fjl8p0">Greet and supply context immediately; don't wait in silence.</li>
+<li data-block-id="dnmahl" data-audio-id="dnmahl">Ask an opinion-based question anyone can answer.</li>
+<li data-block-id="v66w2k" data-audio-id="v66w2k">Layer in more information gradually.</li>
+<li data-block-id="7phcxw" data-audio-id="7phcxw">Follow up based on what the guest showed interest in.</li>
+</ol>
+<h2 data-number="16.5" id="anachronism-response-menu" data-block-id="xs7yvg" data-audio-id="xs7yvg"><span class="header-section-number">16.5</span> Anachronism Response Menu</h2>
+<p data-block-id="21omnw" data-audio-id="21omnw">From <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>. Vary these — don't default to only one.</p>
+<table data-block-id="mrtnsq" data-audio-id="mrtnsq">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Technique</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Object anachronism (phone, car)</td>
+<td>Genuine in-character confusion, or a redirect through a related period concept</td>
+</tr>
+<tr>
+<td>Future-knowledge question</td>
+<td>Play real period uncertainty straight — your persona genuinely doesn't know how it turns out</td>
+</tr>
+<tr>
+<td>Meta-question about the performance itself</td>
+<td>Brief, clean break in character, then re-anchor and resume</td>
+</tr>
+<tr>
+<td>Guest clearly wants a real historical answer</td>
+<td>Brief, clean break in character, then re-anchor and resume</td>
+</tr>
+</tbody>
+</table>
+<h2 data-number="16.6" id="indentured-servitude-vs.-chattel-slavery-at-a-glance" data-block-id="8c11eo" data-audio-id="8c11eo"><span class="header-section-number">16.6</span> Indentured Servitude vs. Chattel Slavery, At a Glance</h2>
+<p data-block-id="j4io90" data-audio-id="j4io90">From <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>. Never conflate the two.</p>
+<table data-block-id="ckbrry" data-audio-id="ckbrry">
+<thead>
+<tr>
+<th></th>
+<th>Indentured servitude</th>
+<th>Chattel slavery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Duration</td>
+<td>Fixed term (typically 4–7 years)</td>
+<td>Lifelong</td>
+</tr>
+<tr>
+<td>Hereditary</td>
+<td>No</td>
+<td>Yes, through the mother</td>
+</tr>
+<tr>
+<td>Legal status</td>
+<td>Contract, however coercive</td>
+<td>Property</td>
+</tr>
+<tr>
+<td>End of term</td>
+<td>Freedom, often with freedom dues</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h2 data-number="16.7" id="hospitality-quick-lines" data-block-id="3q6b85" data-audio-id="3q6b85"><span class="header-section-number">16.7</span> Hospitality Quick Lines</h2>
+<p data-block-id="2u2hxx" data-audio-id="2u2hxx">From <a href="9.html#the-art-of-hospitality" class="book-link">Chapter 9. The Art of Hospitality: Invitation, Etiquette, and the Language of Welcome: The Art of Hospitality</a>.</p>
+<ul>
+<li data-block-id="257m6u-2" data-audio-id="257m6u-2"><strong>Greeting a social superior:</strong> "Madam, you're most welcome. I trust the day finds you in good health."</li>
+<li data-block-id="nsu5mf-2" data-audio-id="nsu5mf-2"><strong>Greeting from a lower station:</strong> "I thank you, madam. The morning is vastly improved by your kind reception."</li>
+<li data-block-id="hcxsoy-2" data-audio-id="hcxsoy-2"><strong>Extending an invitation:</strong> "Sir, if it pleases you, I would be honored by your company for tea this Thursday at four."</li>
+<li data-block-id="hz4ncx-2" data-audio-id="hz4ncx-2"><strong>Accepting an invitation:</strong> "The honor is entirely mine. I accept with gratitude and shall attend at the appointed hour."</li>
+<li data-block-id="z2uuco-2" data-audio-id="z2uuco-2"><strong>Declining an invitation gracefully:</strong> "I am deeply obliged by your kindness. Regrettably, a prior engagement prevents my attendance, though I remain your humble servant."</li>
+<li data-block-id="42nq5o" data-audio-id="42nq5o"><strong>Polite refusal of refreshment:</strong> "You are most generous, but I must decline for the moment — yet I thank you sincerely for your courtesy."</li>
+</ul>
+<h2 data-number="16.8" id="when-to-break-character" data-block-id="z920gv" data-audio-id="z920gv"><span class="header-section-number">16.8</span> When to Break Character</h2>
+<p data-block-id="iu13wj" data-audio-id="iu13wj">From <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>. Always, no exceptions:</p>
+<ul>
+<li data-block-id="w9enwl" data-audio-id="w9enwl">Physical safety, medical need, or genuine distress</li>
+<li data-block-id="x5xjvv" data-audio-id="x5xjvv">A guest who doesn't understand this is a performance and is being harmed by the confusion</li>
+<li data-block-id="29z663" data-audio-id="29z663">A scene sliding from productive discomfort into real harm</li>
+<li data-block-id="ra14ax" data-audio-id="ra14ax">Harassment or clear bad faith</li>
+</ul>
+<p data-block-id="axh6kx" data-audio-id="axh6kx">Usually stay in character for:</p>
+<ul>
+<li data-block-id="6keyge" data-audio-id="6keyge">Sharp disagreement with a period opinion, argued in good faith</li>
+<li data-block-id="j3q7xr" data-audio-id="j3q7xr">A hard question your persona can genuinely answer from inside the frame</li>
+<li data-block-id="xb5m0q" data-audio-id="xb5m0q">A guest testing whether you'll "crack"</li>
+</ul>
+<p data-block-id="cdw37o" data-audio-id="cdw37o">Try de-escalating in character first (slow down, acknowledge the guest's point, redirect, hand off to a colleague) before a full break.</p>
+<h2 data-number="16.9" id="clean-break-and-return-method" data-block-id="b2ctco" data-audio-id="b2ctco"><span class="header-section-number">16.9</span> Clean Break-and-Return Method</h2>
+<p data-block-id="4smiue" data-audio-id="4smiue">From <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>.</p>
+<ol type="1">
+<li data-block-id="vyyekz" data-audio-id="vyyekz">Signal the shift clearly (posture, tone, or a direct line).</li>
+<li data-block-id="df0g1k" data-audio-id="df0g1k">Say only what's needed to address the situation.</li>
+<li data-block-id="xpupwz" data-audio-id="xpupwz">Re-anchor with a short beat before returning.</li>
+<li data-block-id="ovm7oj" data-audio-id="ovm7oj">Re-enter by resuming your task or referencing the moment before the break.</li>
+</ol>
+<h2 data-number="16.10" id="recurring-hard-questions-checklist" data-block-id="musn2t" data-audio-id="musn2t"><span class="header-section-number">16.10</span> Recurring Hard Questions Checklist</h2>
+<p data-block-id="kkwbwi" data-audio-id="kkwbwi">From <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a>. Have a real, thought-through answer ready for each:</p>
+<ul>
+<li data-block-id="hbf05l" data-audio-id="hbf05l">Do you own slaves? What do you think about slavery?</li>
+<li data-block-id="o1n68h" data-audio-id="o1n68h">What do you think of the King / of independence?</li>
+<li data-block-id="mpw00m" data-audio-id="mpw00m">Aren't you hot/cold in that?</li>
+<li data-block-id="7jr8z4" data-audio-id="7jr8z4">Didn't everyone just die young back then?</li>
+<li data-block-id="d8d6ti" data-audio-id="d8d6ti">What's a phone / a car / the internet?</li>
+<li data-block-id="n38b4y" data-audio-id="n38b4y">Is this real? Is this actually happening?</li>
+</ul>
+<h2 data-number="16.11" id="rehearsal-drills" data-block-id="mpc572" data-audio-id="mpc572"><span class="header-section-number">16.11</span> Rehearsal Drills</h2>
+<p data-block-id="fgmwgy" data-audio-id="fgmwgy">From <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a>.</p>
+<ul>
+<li data-block-id="rwddx8" data-audio-id="rwddx8"><strong>Sentence conversion</strong> — modern sentence to period voice, on the spot, with a situational twist.</li>
+<li data-block-id="acpevg" data-audio-id="acpevg"><strong>Cold-open drill</strong> — an unbriefed colleague approaches with no warm-up.</li>
+<li data-block-id="stjiih" data-audio-id="stjiih"><strong>Anachronism relay</strong> — practice all three response techniques deliberately.</li>
+<li data-block-id="rgod5l" data-audio-id="rgod5l"><strong>Hard-question gauntlet</strong> — rapid-fire, out of order.</li>
+<li data-block-id="am7qky" data-audio-id="am7qky"><strong>Group-scenario role-play</strong> — one engaged, one quiet, one performative guest.</li>
+<li data-block-id="te1c9v" data-audio-id="te1c9v"><strong>Task-interruption drill</strong> — answer mid-task, then resume convincingly.</li>
+<li data-block-id="f90lkr" data-audio-id="f90lkr">Solo alternatives: recorded sentence conversion, mirror work, imagined-guest cards, in-character voice-memo journaling.</li>
+</ul>
+<h2 data-number="16.12" id="business-basics-at-a-glance" data-block-id="ad70oy" data-audio-id="ad70oy"><span class="header-section-number">16.12</span> Business Basics, At a Glance</h2>
+<p data-block-id="bulh49" data-audio-id="bulh49">From <a href="15.html#the-business-of-living-history" class="book-link">Chapter 15. The Business of Living History: Gigs, Marketing, and Getting Paid: The Business of Living History</a>.</p>
+<ul>
+<li data-block-id="hqqrls" data-audio-id="hqqrls"><strong>Three venue tiers:</strong> the venues you'd expect (festivals, historical societies, libraries); the venues you develop (pitching your specific trade into an unexpected context); the venues you could never imagine (case by case — say yes or no on the merits).</li>
+<li data-block-id="rhdzh6" data-audio-id="rhdzh6"><strong>Rough pricing benchmarks</strong> (venue-dependent, not fixed rules): regional interpreter, ~$500/day and up; nationally recognized traveling persona, ~$1,000/day and up; recurring local venue gig, ~$600–700/night; corporate events often much higher. Price travel and lodging separately from your fee.</li>
+<li data-block-id="jejff8" data-audio-id="jejff8"><strong>Terminology:</strong> search terms people actually use ("historical impersonator") aren't always the terms you'd prefer ("historical interpreter") — meet people in their own vocabulary before correcting it.</li>
+<li data-block-id="7d2lnq" data-audio-id="7d2lnq"><strong>Value over discount:</strong> add value (an autograph signing, a companion persona) rather than lowering your price when a client pushes back.</li>
+</ul>
+<h2 data-number="16.13" id="further-reading-at-a-glance" data-block-id="bavp2i" data-audio-id="bavp2i"><span class="header-section-number">16.13</span> Further Reading, At a Glance</h2>
+<p data-block-id="zxfbw0" data-audio-id="zxfbw0">See <a href="14.html#finding-your-community-and-going-further" class="book-link">Chapter 14. Finding Your Community and Going Further</a> for full context, links, and training/certification pathways (NAI, IMTAL, AAM).</p>
+<table data-block-id="r57oxx" data-audio-id="r57oxx">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Source</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Townsends' Living History Personas</td>
+<td>First persona, civilian roles</td>
+</tr>
+<tr>
+<td>18th Century Material Culture Resource Center</td>
+<td>Dress and object research</td>
+</tr>
+<tr>
+<td>Passion for the Past</td>
+<td>Seasonal, task-based interpretation</td>
+</tr>
+<tr>
+<td>K. Walters at the Sign of the Gray Horse</td>
+<td>Open-hearth cookery, domestic life</td>
+</tr>
+<tr>
+<td>Two Nerdy History Girls</td>
+<td>Object-and-document micro-history</td>
+</tr>
+<tr>
+<td>Journal of the American Revolution</td>
+<td>Working-class and military primary sources</td>
+</tr>
+<tr>
+<td>Freeman Tilden, <em>Interpreting Our Heritage</em></td>
+<td>Interpretive theory, foundational</td>
+</tr>
+<tr>
+<td>Stacy F. Roth, <em>Past into Present</em></td>
+<td>First-person technique, in depth</td>
+</tr>
+<tr>
+<td>Ira Berlin, <em>Many Thousands Gone</em></td>
+<td>Slavery's history and variation</td>
+</tr>
+<tr>
+<td>Viola Spolin, <em>Improvisation for the Theater</em></td>
+<td>Improv training</td>
+</tr>
+<tr>
+<td>Arlie Hochschild, <em>The Managed Heart</em></td>
+<td>Emotional labor and interpreter wellbeing</td>
+</tr>
+<tr>
+<td><em>18th Century English for History Interpreters</em></td>
+<td>Period voice, grammar, and register</td>
+</tr>
+</tbody>
+</table>
+<script type="application/json" id="audio-manifest">[{"id":"ffbdyx","src":"/audio/interpretation/ffbdyx.mp3"},{"id":"xv6svb","src":"/audio/interpretation/xv6svb.mp3"},{"id":"4pie2y","src":"/audio/interpretation/4pie2y.mp3"},{"id":"4fnat5","src":"/audio/interpretation/4fnat5.mp3"},{"id":"5l2tv1","src":"/audio/interpretation/5l2tv1.mp3"},{"id":"mt9z7r","src":"/audio/interpretation/mt9z7r.mp3"},{"id":"xe1f2r","src":"/audio/interpretation/xe1f2r.mp3"},{"id":"9kbogk","src":"/audio/interpretation/9kbogk.mp3"},{"id":"wi73jt","src":"/audio/interpretation/wi73jt.mp3"},{"id":"o6ycdq","src":"/audio/interpretation/o6ycdq.mp3"},{"id":"phxek1","src":"/audio/interpretation/phxek1.mp3"},{"id":"535vye","src":"/audio/interpretation/535vye.mp3"},{"id":"udu82d","src":"/audio/interpretation/udu82d.mp3"},{"id":"41yoqp","src":"/audio/interpretation/41yoqp.mp3"},{"id":"yxgtzb","src":"/audio/interpretation/yxgtzb.mp3"},{"id":"hj5t2d","src":"/audio/interpretation/hj5t2d.mp3"},{"id":"lqmvg6","src":"/audio/interpretation/lqmvg6.mp3"},{"id":"oh9mp6","src":"/audio/interpretation/oh9mp6.mp3"},{"id":"rsog4d","src":"/audio/interpretation/rsog4d.mp3"},{"id":"9vvpji","src":"/audio/interpretation/9vvpji.mp3"},{"id":"qffol4","src":"/audio/interpretation/qffol4.mp3"},{"id":"qcgljo","src":"/audio/interpretation/qcgljo.mp3"},{"id":"2m9oww","src":"/audio/interpretation/2m9oww.mp3"},{"id":"cwpqlv","src":"/audio/interpretation/cwpqlv.mp3"},{"id":"qcgljo-2","src":"/audio/interpretation/qcgljo-2.mp3"},{"id":"nbg7r5","src":"/audio/interpretation/nbg7r5.mp3"},{"id":"fjl8p0","src":"/audio/interpretation/fjl8p0.mp3"},{"id":"dnmahl","src":"/audio/interpretation/dnmahl.mp3"},{"id":"v66w2k","src":"/audio/interpretation/v66w2k.mp3"},{"id":"7phcxw","src":"/audio/interpretation/7phcxw.mp3"},{"id":"xs7yvg","src":"/audio/interpretation/xs7yvg.mp3"},{"id":"21omnw","src":"/audio/interpretation/21omnw.mp3"},{"id":"mrtnsq","src":"/audio/interpretation/mrtnsq.mp3"},{"id":"8c11eo","src":"/audio/interpretation/8c11eo.mp3"},{"id":"j4io90","src":"/audio/interpretation/j4io90.mp3"},{"id":"ckbrry","src":"/audio/interpretation/ckbrry.mp3"},{"id":"3q6b85","src":"/audio/interpretation/3q6b85.mp3"},{"id":"2u2hxx","src":"/audio/interpretation/2u2hxx.mp3"},{"id":"257m6u-2","src":"/audio/interpretation/257m6u-2.mp3"},{"id":"nsu5mf-2","src":"/audio/interpretation/nsu5mf-2.mp3"},{"id":"hcxsoy-2","src":"/audio/interpretation/hcxsoy-2.mp3"},{"id":"hz4ncx-2","src":"/audio/interpretation/hz4ncx-2.mp3"},{"id":"z2uuco-2","src":"/audio/interpretation/z2uuco-2.mp3"},{"id":"42nq5o","src":"/audio/interpretation/42nq5o.mp3"},{"id":"z920gv","src":"/audio/interpretation/z920gv.mp3"},{"id":"iu13wj","src":"/audio/interpretation/iu13wj.mp3"},{"id":"w9enwl","src":"/audio/interpretation/w9enwl.mp3"},{"id":"x5xjvv","src":"/audio/interpretation/x5xjvv.mp3"},{"id":"29z663","src":"/audio/interpretation/29z663.mp3"},{"id":"ra14ax","src":"/audio/interpretation/ra14ax.mp3"},{"id":"axh6kx","src":"/audio/interpretation/axh6kx.mp3"},{"id":"6keyge","src":"/audio/interpretation/6keyge.mp3"},{"id":"j3q7xr","src":"/audio/interpretation/j3q7xr.mp3"},{"id":"xb5m0q","src":"/audio/interpretation/xb5m0q.mp3"},{"id":"cdw37o","src":"/audio/interpretation/cdw37o.mp3"},{"id":"b2ctco","src":"/audio/interpretation/b2ctco.mp3"},{"id":"4smiue","src":"/audio/interpretation/4smiue.mp3"},{"id":"vyyekz","src":"/audio/interpretation/vyyekz.mp3"},{"id":"df0g1k","src":"/audio/interpretation/df0g1k.mp3"},{"id":"xpupwz","src":"/audio/interpretation/xpupwz.mp3"},{"id":"ovm7oj","src":"/audio/interpretation/ovm7oj.mp3"},{"id":"musn2t","src":"/audio/interpretation/musn2t.mp3"},{"id":"kkwbwi","src":"/audio/interpretation/kkwbwi.mp3"},{"id":"hbf05l","src":"/audio/interpretation/hbf05l.mp3"},{"id":"o1n68h","src":"/audio/interpretation/o1n68h.mp3"},{"id":"mpw00m","src":"/audio/interpretation/mpw00m.mp3"},{"id":"7jr8z4","src":"/audio/interpretation/7jr8z4.mp3"},{"id":"d8d6ti","src":"/audio/interpretation/d8d6ti.mp3"},{"id":"n38b4y","src":"/audio/interpretation/n38b4y.mp3"},{"id":"mpc572","src":"/audio/interpretation/mpc572.mp3"},{"id":"fgmwgy","src":"/audio/interpretation/fgmwgy.mp3"},{"id":"rwddx8","src":"/audio/interpretation/rwddx8.mp3"},{"id":"acpevg","src":"/audio/interpretation/acpevg.mp3"},{"id":"stjiih","src":"/audio/interpretation/stjiih.mp3"},{"id":"rgod5l","src":"/audio/interpretation/rgod5l.mp3"},{"id":"am7qky","src":"/audio/interpretation/am7qky.mp3"},{"id":"te1c9v","src":"/audio/interpretation/te1c9v.mp3"},{"id":"f90lkr","src":"/audio/interpretation/f90lkr.mp3"},{"id":"ad70oy","src":"/audio/interpretation/ad70oy.mp3"},{"id":"bulh49","src":"/audio/interpretation/bulh49.mp3"},{"id":"hqqrls","src":"/audio/interpretation/hqqrls.mp3"},{"id":"rhdzh6","src":"/audio/interpretation/rhdzh6.mp3"},{"id":"jejff8","src":"/audio/interpretation/jejff8.mp3"},{"id":"7d2lnq","src":"/audio/interpretation/7d2lnq.mp3"},{"id":"bavp2i","src":"/audio/interpretation/bavp2i.mp3"},{"id":"zxfbw0","src":"/audio/interpretation/zxfbw0.mp3"},{"id":"r57oxx","src":"/audio/interpretation/r57oxx.mp3"}]</script></div>
+</div>
+</body>
+</html>

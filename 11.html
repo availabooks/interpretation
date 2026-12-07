@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Breaking Frame Responsibly</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="2ldj9d" data-audio-id="2ldj9d">Chapter 11: Breaking Frame Responsibly</h1><div class="learning" data-block-id="ptfrb3" data-audio-id="ptfrb3">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Distinguish situations that call for stepping out of first person from situations that call for staying in it.</li>
+<li>Apply de-escalation techniques that stay inside the frame before resorting to a full break.</li>
+<li>Apply a simple, repeatable method for breaking and re-entering character without derailing the interaction.</li>
+<li>Recognize safety, medical, and distress situations that require an immediate, unconditional break in character.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="ipjlvx" data-audio-id="ipjlvx">Every experienced first-person interpreter breaks character sometimes. The skill isn't avoiding it — it's knowing exactly when to do it, doing it cleanly, and getting back into the scene without leaving guests more confused than when you started. This chapter treats "breaking frame" as a technique to master, not a failure to be ashamed of.</p>
+<h2 data-number="11.1" id="the-categories-that-require-a-break" data-block-id="6nqz4d" data-audio-id="6nqz4d"><span class="header-section-number">11.1</span> The Categories That Require a Break</h2>
+<p data-block-id="or4kbp" data-audio-id="or4kbp">Some situations require stepping fully out of first person, without hedging and without exception:</p>
+<ul>
+<li data-block-id="wu3ba9" data-audio-id="wu3ba9"><strong>Safety.</strong> Anyone in physical danger, distress, or medical need — a fall, a medical emergency, a lost child, a guest in genuine crisis. There is no version of first-person commitment that outweighs a person's safety, and any site's own emergency procedures always take precedence over interpretive technique.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></li>
+<li data-block-id="s74e8r" data-audio-id="s74e8r"><strong>Genuine confusion about the rules of engagement.</strong> Guests who clearly don't understand that this is an interpretive performance — who seem distressed, frightened, or are treating your character as literally, factually real in a way that's causing them harm rather than delight — need plain reassurance, not a deeper commitment to the bit. This is more common with very young children and with guests unfamiliar with living history as a format; see <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a> for age-specific handling.</li>
+<li data-block-id="dbg2yu" data-audio-id="dbg2yu"><strong>A scene heading toward real harm rather than productive discomfort.</strong> As discussed in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>, first person can and should sometimes make guests uncomfortable in service of real historical understanding. There's a line past that, where a scene stops teaching and starts simply hurting someone present — a guest whose own family history makes a scene about bondage or violence unbearable rather than instructive, for instance. Reading that line correctly is a judgment call, but the default when genuinely unsure should be to step back, not to push through.</li>
+<li data-block-id="9j3ttq" data-audio-id="9j3ttq"><strong>Harassment or a guest acting in bad faith.</strong> A guest trying to bait, humiliate, or genuinely harass an interpreter — as opposed to a guest asking a hard but good-faith question — does not deserve the protection of "staying in character no matter what." You are allowed to end an interaction on your own terms.</li>
+</ul>
+<div class="caution" data-block-id="lavx7y" data-audio-id="lavx7y">
+<blockquote>
+<p>No interpretive commitment, house style, or supervisor's preference for "staying in character" overrides your own judgment about your physical or emotional safety, or a guest's. If something feels wrong, step out. You can always explain the choice to a supervisor afterward; you cannot undo a scene that went too far.</p>
+</blockquote>
+</div>
+<h2 data-number="11.2" id="judgment-calls-when-staying-in-is-the-right-answer" data-block-id="sy0xyt" data-audio-id="sy0xyt"><span class="header-section-number">11.2</span> Judgment Calls: When Staying In Is the Right Answer</h2>
+<p data-block-id="26kbaw"><span class="audio-chunk" data-audio-id="2e1ken">Not every hard moment calls for a break, and reflexively bailing out of every uncomfortable exchange throws away first person's actual value. A guest who disagrees sharply with a period opinion your character holds, a guest asking a probing question about slavery or war or religion that your persona can genuinely answer from inside the frame, a guest testing whether you'll "crack" — these are usually moments to hold the line, not abandon it. </span><span class="audio-chunk" data-audio-id="2wqgme">The <em>History Preserved</em> essay's critique from <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a> is a useful check here in reverse: if you find yourself breaking character reflexively every time a conversation gets substantively difficult rather than merely uncomfortable, you may be avoiding the exact thing first person is supposed to accomplish.</span></p>
+<div class="tip" data-block-id="9oftoz" data-audio-id="9oftoz">
+<blockquote>
+<p>Ask yourself, in the moment: is this guest engaging with the history, even confrontationally, or is something outside the history itself — safety, distress, bad faith — actually driving this exchange? The former usually calls for staying in character and meeting the challenge; the latter calls for stepping out.</p>
+</blockquote>
+</div>
+<h2 data-number="11.3" id="de-escalating-without-breaking" data-block-id="ozt7a7" data-audio-id="ozt7a7"><span class="header-section-number">11.3</span> De-escalating Without Breaking</h2>
+<p data-block-id="l8dftc" data-audio-id="l8dftc">Before reaching for a full break, a few in-character techniques can defuse a tense moment while keeping the scene alive — the "in-between" register from <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> is often exactly the right tool here:</p>
+<ul>
+<li data-block-id="ysom3r" data-audio-id="ysom3r"><strong>Slow down and lower your energy.</strong> A heated exchange often escalates because both parties are matching each other's rising intensity. Deliberately dropping your own volume and pace, while staying in character, frequently pulls a guest down with you.</li>
+<li data-block-id="s02tcb" data-audio-id="s02tcb"><strong>Acknowledge the guest's point before answering it.</strong> "You put that plainly, and I'll not pretend it doesn't sting" concedes emotional ground without conceding the historical position, and often defuses a guest who mainly wants to feel heard.</li>
+<li data-block-id="32pg4w" data-audio-id="32pg4w"><strong>Redirect to a shared, lower-stakes thread.</strong> Returning briefly to your task, or to a lighter topic you know the guest responded to earlier, can reset the emotional temperature before returning to the harder subject if the guest wants to.</li>
+<li data-block-id="hnwlfx" data-audio-id="hnwlfx"><strong>Invite a colleague in.</strong> If another interpreter is nearby, a natural in-character line — "ask Goodman Hughes there, he's more patience for this than I" — can hand off a tense exchange without anyone breaking character at all.</li>
+</ul>
+<p data-block-id="uzjrmn" data-audio-id="uzjrmn">These techniques buy time and often resolve the moment on their own. When they don't, or when the situation falls into one of the unconditional categories above, move to a clean break rather than continuing to push through.</p>
+<h2 data-number="11.4" id="a-clean-method-for-breaking-and-re-entering" data-block-id="y1bop9" data-audio-id="y1bop9"><span class="header-section-number">11.4</span> A Clean Method for Breaking and Re-Entering</h2>
+<p data-block-id="3j1mfi" data-audio-id="3j1mfi">A break in character doesn't have to be jarring or embarrassing for anyone involved. A simple, repeatable structure keeps it smooth:</p>
+<ol type="1">
+<li data-block-id="v45lnx"><span class="audio-chunk" data-audio-id="3084zc"><strong>Signal the shift clearly</strong> — a change in posture, tone, or a direct verbal cue ("Let me step outside my character for a moment") so guests aren't left guessing whether you're still "in it." A visible physical cue works just as well as a verbal one, and can work better in a group setting: Bill Barker, Colonial Williamsburg's longtime Thomas Jefferson interpreter, marks a break by visibly removing his coat and stating plainly that he's set the character aside — a gesture unmistakable even to a guest not close enough to hear him clearly. </span><span class="audio-chunk" data-audio-id="movru4">Daniel Shippey, who portrays George Washington, adopted the same device for his own persona, removing his gloves and hat as his own version of the same signal, and credits Barker directly as the source. Pick a specific, repeatable physical action of your own rather than relying on tone alone, which is easy for a guest to miss entirely.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></span></li>
+<li data-block-id="u05yn7" data-audio-id="u05yn7"><strong>Say only what's needed.</strong> Answer the actual question, address the actual situation, briefly. This isn't the moment for an extended modern lecture.</li>
+<li data-block-id="fh4axp" data-audio-id="fh4axp"><strong>Re-anchor before returning.</strong> A short beat, a small physical reset (turning back to your task, resuming your posture), signals to guests that you're stepping back in.</li>
+<li data-block-id="y90m6t" data-audio-id="y90m6t"><strong>Re-enter with something concrete</strong> — resume the task you were doing, or reference something from just before the break — rather than an ambiguous return that leaves guests unsure whether the scene has actually resumed.</li>
+</ol>
+<p data-block-id="xscr74" data-audio-id="xscr74">A worked example: a guest, mid-conversation with a persona discussing the household's enslaved cook, becomes visibly upset and asks, "Wait, is this real? Did this actually happen to real people?" A clean break might sound like: <em>(posture shift, direct eye contact, plain modern voice)</em> "Let me step out for a moment — yes, this is a real history, and it's meant to be uncomfortable, because it was. I'm an interpreter portraying a documented household from this period; if you'd like to talk about what's real and what's constructed for the program, I'm glad to, or we can continue the scene if you'd rather." <em>(pause, return to task, resume posture)</em> "Now — where was I..." The whole exchange takes perhaps twenty seconds and leaves the guest with a real choice about how to proceed.</p>
+<div class="note" data-block-id="clvq3z" data-audio-id="clvq3z">
+<blockquote>
+<p>This is the same pattern <em>I'm Living History</em>'s "in-between" groups use constantly and deliberately, discussed in <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> — the difference between a jarring break and a smooth one is almost entirely in how clearly the shift is signaled, not in whether a break happens at all.</p>
+</blockquote>
+</div>
+<h2 data-number="11.5" id="debriefing-with-yourself-and-your-site" data-block-id="6ouo9b" data-audio-id="6ouo9b"><span class="header-section-number">11.5</span> Debriefing With Yourself and Your Site</h2>
+<p data-block-id="uiwdde" data-audio-id="uiwdde">After a difficult break — especially one involving distress, conflict, or a scene involving station, race, or bondage — take the time to actually process it rather than moving straight to the next guest as though nothing happened. Talk to a colleague or supervisor about what happened and why you made the call you did. Sites with mature interpretive programs build this kind of debriefing into the culture deliberately, precisely because the work covered in this book — especially the material in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> — carries a real cumulative weight that's easier to carry well when it isn't carried alone.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p data-block-id="b7wipw" data-audio-id="b7wipw">A brief, honest incident note — what happened, what you did, whether you'd handle it the same way again — is worth keeping even informally, both for your own reference and because patterns across many interpreters' notes are exactly what a well-run site uses to improve its training and framing over time. If your site doesn't already have a structure for this, proposing one is a reasonable and constructive thing to raise with a supervisor, not an overstep.</p>
+<p data-block-id="uprhle" data-audio-id="uprhle">The next chapter extends this same judgment — when to hold a line and when to adjust — to the specific challenges of groups, children, and the handful of questions nearly every interpreter eventually gets asked.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Your own site's emergency procedures, first-aid certification requirements, and incident-reporting protocols take precedence over anything in this book — treat this chapter as a reminder to know those procedures cold, not as a substitute for them.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Daniel Shippey, who portrays George Washington at Mount Vernon and nationally, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Arlie Russell Hochschild's <a href="https://en.wikipedia.org/wiki/The_Managed_Heart"><em>The Managed Heart: Commercialization of Human Feeling</em></a> (University of California Press, 1983) coined the term "emotional labor" and remains the foundational text for understanding the specific kind of fatigue that comes from managing one's outward emotional performance for an audience over a sustained shift — directly applicable to first-person interpretation generally, and especially to the demands discussed in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>. The <a href="https://www.nai-us.org/">National Association for Interpretation</a> publishes broader professional-development resources that also touch on sustainable practice for interpreters doing emotionally demanding work.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"2ldj9d","src":"/audio/interpretation/2ldj9d.mp3"},{"id":"ptfrb3","src":"/audio/interpretation/ptfrb3.mp3"},{"id":"ipjlvx","src":"/audio/interpretation/ipjlvx.mp3"},{"id":"6nqz4d","src":"/audio/interpretation/6nqz4d.mp3"},{"id":"or4kbp","src":"/audio/interpretation/or4kbp.mp3"},{"id":"wu3ba9","src":"/audio/interpretation/wu3ba9.mp3"},{"id":"s74e8r","src":"/audio/interpretation/s74e8r.mp3"},{"id":"dbg2yu","src":"/audio/interpretation/dbg2yu.mp3"},{"id":"9j3ttq","src":"/audio/interpretation/9j3ttq.mp3"},{"id":"lavx7y","src":"/audio/interpretation/lavx7y.mp3"},{"id":"sy0xyt","src":"/audio/interpretation/sy0xyt.mp3"},{"id":"2e1ken","src":"/audio/interpretation/2e1ken.mp3"},{"id":"2wqgme","src":"/audio/interpretation/2wqgme.mp3"},{"id":"9oftoz","src":"/audio/interpretation/9oftoz.mp3"},{"id":"ozt7a7","src":"/audio/interpretation/ozt7a7.mp3"},{"id":"l8dftc","src":"/audio/interpretation/l8dftc.mp3"},{"id":"ysom3r","src":"/audio/interpretation/ysom3r.mp3"},{"id":"s02tcb","src":"/audio/interpretation/s02tcb.mp3"},{"id":"32pg4w","src":"/audio/interpretation/32pg4w.mp3"},{"id":"hnwlfx","src":"/audio/interpretation/hnwlfx.mp3"},{"id":"uzjrmn","src":"/audio/interpretation/uzjrmn.mp3"},{"id":"y1bop9","src":"/audio/interpretation/y1bop9.mp3"},{"id":"3j1mfi","src":"/audio/interpretation/3j1mfi.mp3"},{"id":"3084zc","src":"/audio/interpretation/3084zc.mp3"},{"id":"movru4","src":"/audio/interpretation/movru4.mp3"},{"id":"u05yn7","src":"/audio/interpretation/u05yn7.mp3"},{"id":"fh4axp","src":"/audio/interpretation/fh4axp.mp3"},{"id":"y90m6t","src":"/audio/interpretation/y90m6t.mp3"},{"id":"xscr74","src":"/audio/interpretation/xscr74.mp3"},{"id":"clvq3z","src":"/audio/interpretation/clvq3z.mp3"},{"id":"6ouo9b","src":"/audio/interpretation/6ouo9b.mp3"},{"id":"uiwdde","src":"/audio/interpretation/uiwdde.mp3"},{"id":"b7wipw","src":"/audio/interpretation/b7wipw.mp3"},{"id":"uprhle","src":"/audio/interpretation/uprhle.mp3"}]</script></div>
+</div>
+</body>
+</html>

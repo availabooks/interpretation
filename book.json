@@ -1,0 +1,724 @@
+{
+  "title": "An Introduction to First-Person History Interpretation",
+  "authors": [
+    "Gove Allen"
+  ],
+  "chapterLabel": "Chapter",
+  "audioEnabled": true,
+  "appSlug": "interpretation",
+  "pagesProjectName": "book-interpretation",
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "alpha": {
+      "chapters": [
+        {
+          "id": "introduction",
+          "title": "Why First Person, and Why It's Hard",
+          "filename": "1.html"
+        },
+        {
+          "id": "building-the-persona",
+          "title": "Building a Persona from the Ground Up",
+          "filename": "2.html"
+        },
+        {
+          "id": "finding-and-evaluating-sources",
+          "title": "Finding and Evaluating Your Sources",
+          "filename": "3.html"
+        },
+        {
+          "id": "finding-your-voice",
+          "title": "Finding Your Character's Voice",
+          "filename": "4.html"
+        },
+        {
+          "id": "material-culture",
+          "title": "Material Culture: Dressing and Furnishing the Person",
+          "filename": "5.html"
+        },
+        {
+          "id": "economy-and-commerce",
+          "title": "The Language of the Eighteenth-Century Economy",
+          "filename": "6.html"
+        },
+        {
+          "id": "daily-rhythms",
+          "title": "Daily Rhythms and Domestic Tradecraft",
+          "filename": "7.html"
+        },
+        {
+          "id": "station-and-servitude",
+          "title": "Portraying Across Station, Race, and Bondage",
+          "filename": "8.html"
+        },
+        {
+          "id": "hospitality-and-etiquette",
+          "title": "The Art of Hospitality: Invitation, Etiquette, and the Language of Welcome",
+          "filename": "9.html"
+        },
+        {
+          "id": "improvisation",
+          "title": "In the Field: Improvisation and the Unscripted Guest",
+          "filename": "10.html"
+        },
+        {
+          "id": "breaking-frame",
+          "title": "Breaking Frame Responsibly",
+          "filename": "11.html"
+        },
+        {
+          "id": "crowds-and-hard-questions",
+          "title": "Working a Crowd: Groups, Children, and Hard Questions",
+          "filename": "12.html"
+        },
+        {
+          "id": "practice-and-performance",
+          "title": "Rehearsal, Feedback, and Building Your Impression",
+          "filename": "13.html"
+        },
+        {
+          "id": "community-and-further-reading",
+          "title": "Finding Your Community and Going Further",
+          "filename": "14.html"
+        },
+        {
+          "id": "business-of-living-history",
+          "title": "The Business of Living History: Gigs, Marketing, and Getting Paid",
+          "filename": "15.html"
+        },
+        {
+          "id": "quick-reference",
+          "title": "Quick-Reference Appendix",
+          "filename": "16.html"
+        }
+      ]
+    }
+  },
+  "system": "dev",
+  "chapters": [
+    {
+      "label": "Chapter 1",
+      "id": "introduction",
+      "href": "1.html",
+      "text": "Why First Person, and Why It's Hard",
+      "sections": [
+        {
+          "text": "1.1 What First Person Actually Is",
+          "id": "what-first-person-actually-is"
+        },
+        {
+          "text": "1.2 A Short History of the Method",
+          "id": "a-short-history-of-the-method"
+        },
+        {
+          "text": "1.3 The Case For It",
+          "id": "the-case-for-it"
+        },
+        {
+          "text": "1.4 The Case Against It",
+          "id": "the-case-against-it"
+        },
+        {
+          "text": "1.5 A Note on the Sources",
+          "id": "a-note-on-the-sources"
+        },
+        {
+          "text": "1.6 A Note on Scope: Why Eighteenth-Century America",
+          "id": "a-note-on-scope-why-eighteenth-century-america"
+        },
+        {
+          "text": "1.7 My Guiding Principle",
+          "id": "my-guiding-principle"
+        },
+        {
+          "text": "1.8 What's Ahead",
+          "id": "whats-ahead"
+        },
+        {
+          "text": "1.9 About Me",
+          "id": "about-me"
+        }
+      ],
+      "contentHash": "ad5bfa2a3ba8"
+    },
+    {
+      "label": "Chapter 2",
+      "id": "building-the-persona",
+      "href": "2.html",
+      "text": "Building a Persona from the Ground Up",
+      "sections": [
+        {
+          "text": "2.1 Start Simple, Then Specify",
+          "id": "start-simple-then-specify"
+        },
+        {
+          "text": "2.2 Two Layers: Outer Person and Inner Person",
+          "id": "two-layers-outer-person-and-inner-person"
+        },
+        {
+          "text": "2.3 Primary Sources That Make a Persona Specific",
+          "id": "primary-sources-that-make-a-persona-specific"
+        },
+        {
+          "text": "2.4 A Worked Example",
+          "id": "a-worked-example"
+        },
+        {
+          "text": "2.5 A Working Method",
+          "id": "a-working-method"
+        },
+        {
+          "text": "2.6 Living With Gaps in the Record",
+          "id": "living-with-gaps-in-the-record"
+        }
+      ],
+      "contentHash": "0f392887e3e4"
+    },
+    {
+      "label": "Chapter 3",
+      "id": "finding-and-evaluating-sources",
+      "href": "3.html",
+      "text": "Finding and Evaluating Your Sources",
+      "sections": [
+        {
+          "text": "3.1 Primary and Secondary Sources, and Why Both Matter",
+          "id": "primary-and-secondary-sources-and-why-both-matter"
+        },
+        {
+          "text": "3.2 Evaluating What You Find",
+          "id": "evaluating-what-you-find"
+        },
+        {
+          "text": "3.3 Do's and Don'ts for Using Source Material",
+          "id": "dos-and-donts-for-using-source-material"
+        },
+        {
+          "text": "3.4 Building a Research Toolkit",
+          "id": "building-a-research-toolkit"
+        },
+        {
+          "text": "3.5 Bringing Sources Into Your Interpretation",
+          "id": "bringing-sources-into-your-interpretation"
+        },
+        {
+          "text": "3.6 A Practice Exercise: Countering a Myth",
+          "id": "a-practice-exercise-countering-a-myth"
+        }
+      ],
+      "contentHash": "7af54bb7e0c0"
+    },
+    {
+      "label": "Chapter 4",
+      "id": "finding-your-voice",
+      "href": "4.html",
+      "text": "Finding Your Character's Voice",
+      "sections": [
+        {
+          "text": "4.1 Voice Is a Persona Decision, Not a Costume Accessory",
+          "id": "voice-is-a-persona-decision-not-a-costume-accessory"
+        },
+        {
+          "text": "4.2 A Worked Example: One Sentence, Three Voices",
+          "id": "a-worked-example-one-sentence-three-voices"
+        },
+        {
+          "text": "4.3 Building a Voice Profile From Your Biography",
+          "id": "building-a-voice-profile-from-your-biography"
+        },
+        {
+          "text": "4.4 Regional Voice, Briefly",
+          "id": "regional-voice-briefly"
+        },
+        {
+          "text": "4.5 Voice for Non-Native and Second-Language Speakers",
+          "id": "voice-for-non-native-and-second-language-speakers"
+        },
+        {
+          "text": "4.6 When Voice and Research Disagree",
+          "id": "when-voice-and-research-disagree"
+        },
+        {
+          "text": "4.7 Rehearsing a Voice Out Loud",
+          "id": "rehearsing-a-voice-out-loud"
+        },
+        {
+          "text": "4.8 Where Voice Meets the Rest of the Persona",
+          "id": "where-voice-meets-the-rest-of-the-persona"
+        }
+      ],
+      "contentHash": "79bcd50538de"
+    },
+    {
+      "label": "Chapter 5",
+      "id": "material-culture",
+      "href": "5.html",
+      "text": "Material Culture: Dressing and Furnishing the Person",
+      "sections": [
+        {
+          "text": "5.1 Research the Person, Then Dress the Person",
+          "id": "research-the-person-then-dress-the-person"
+        },
+        {
+          "text": "5.2 Returning to Ann: Dressing a Specific Persona",
+          "id": "returning-to-ann-dressing-a-specific-persona"
+        },
+        {
+          "text": "5.3 Sources for Getting It Right",
+          "id": "sources-for-getting-it-right"
+        },
+        {
+          "text": "5.4 Case Study: Walking Through the Layers with a Colonial Williamsburg Clothier",
+          "id": "case-study-walking-through-the-layers-with-a-colonial-williamsburg-clothier"
+        },
+        {
+          "text": "5.5 Suggested Vendors and Further Reading for Eighteenth-Century Dress",
+          "id": "suggested-vendors-and-further-reading-for-eighteenth-century-dress"
+        },
+        {
+          "text": "5.6 Building an Acquisition Plan",
+          "id": "building-an-acquisition-plan"
+        },
+        {
+          "text": "5.7 Reproduction Quality and Working With Makers",
+          "id": "reproduction-quality-and-working-with-makers"
+        },
+        {
+          "text": "5.8 Possessions as Conversation, Not Decoration",
+          "id": "possessions-as-conversation-not-decoration"
+        },
+        {
+          "text": "5.9 Costume as Deportment",
+          "id": "costume-as-deportment"
+        },
+        {
+          "text": "5.10 Fitting the Whole Picture Together",
+          "id": "fitting-the-whole-picture-together"
+        }
+      ],
+      "contentHash": "1432b2c763e8"
+    },
+    {
+      "label": "Chapter 6",
+      "id": "economy-and-commerce",
+      "href": "6.html",
+      "text": "The Language of the Eighteenth-Century Economy",
+      "sections": [
+        {
+          "text": "6.1 The Global Economy: How Things Actually Got Here",
+          "id": "the-global-economy-how-things-actually-got-here"
+        },
+        {
+          "text": "6.2 Pounds, Shillings, and the Coin That Didn't Exist",
+          "id": "pounds-shillings-and-the-coin-that-didnt-exist"
+        },
+        {
+          "text": "6.3 The Coin Colonists Actually Carried: Spanish Dollars and Pieces of Eight",
+          "id": "the-coin-colonists-actually-carried-spanish-dollars-and-pieces-of-eight"
+        },
+        {
+          "text": "6.4 The Pine Tree Shilling: Coining Money Without the King's Permission",
+          "id": "the-pine-tree-shilling-coining-money-without-the-kings-permission"
+        },
+        {
+          "text": "6.5 A Credit Society: Why Almost Nobody Paid Cash",
+          "id": "a-credit-society-why-almost-nobody-paid-cash"
+        },
+        {
+          "text": "6.6 Talking About Value Without Distorting It",
+          "id": "talking-about-value-without-distorting-it"
+        },
+        {
+          "text": "6.7 Putting This to Work",
+          "id": "putting-this-to-work"
+        }
+      ],
+      "contentHash": "d88fa49f5a42"
+    },
+    {
+      "label": "Chapter 7",
+      "id": "daily-rhythms",
+      "href": "7.html",
+      "text": "Daily Rhythms and Domestic Tradecraft",
+      "sections": [
+        {
+          "text": "7.1 Work as the Spine of a Day",
+          "id": "work-as-the-spine-of-a-day"
+        },
+        {
+          "text": "7.2 A Month-by-Month Calendar, Worked Through Ann",
+          "id": "a-month-by-month-calendar-worked-through-ann"
+        },
+        {
+          "text": "7.3 Beyond the Farm: Task Calendars for Other Personas",
+          "id": "beyond-the-farm-task-calendars-for-other-personas"
+        },
+        {
+          "text": "7.4 Open-Hearth Cooking as a Model",
+          "id": "open-hearth-cooking-as-a-model"
+        },
+        {
+          "text": "7.5 Task and the Senses",
+          "id": "task-and-the-senses"
+        },
+        {
+          "text": "7.6 Task Invites Interaction",
+          "id": "task-invites-interaction"
+        },
+        {
+          "text": "7.7 Building Your Own Task Calendar",
+          "id": "building-your-own-task-calendar"
+        }
+      ],
+      "contentHash": "81d569631e7f"
+    },
+    {
+      "label": "Chapter 8",
+      "id": "station-and-servitude",
+      "href": "8.html",
+      "text": "Portraying Across Station, Race, and Bondage",
+      "sections": [
+        {
+          "text": "8.1 Why Station Governed Speech and Behavior, Not Just Clothing",
+          "id": "why-station-governed-speech-and-behavior-not-just-clothing"
+        },
+        {
+          "text": "8.2 Indentured Servitude Is Not Slavery — and Portraying It Requires Its Own Care",
+          "id": "indentured-servitude-is-not-slavery-and-portraying-it-requires-its-own-care"
+        },
+        {
+          "text": "8.3 The Specific Risks of Portraying Bondage in First Person",
+          "id": "the-specific-risks-of-portraying-bondage-in-first-person"
+        },
+        {
+          "text": "8.4 How Experienced Sites Manage This",
+          "id": "how-experienced-sites-manage-this"
+        },
+        {
+          "text": "8.5 Interpreting Across Racial Lines",
+          "id": "interpreting-across-racial-lines"
+        },
+        {
+          "text": "8.6 For Every Other Persona: Don't Interpret Bondage Out of Existence",
+          "id": "for-every-other-persona-dont-interpret-bondage-out-of-existence"
+        },
+        {
+          "text": "8.7 What This Chapter Asks of You",
+          "id": "what-this-chapter-asks-of-you"
+        }
+      ],
+      "contentHash": "6d496c90767c"
+    },
+    {
+      "label": "Chapter 9",
+      "id": "hospitality-and-etiquette",
+      "href": "9.html",
+      "text": "The Art of Hospitality: Invitation, Etiquette, and the Language of Welcome",
+      "sections": [
+        {
+          "text": "9.1 Hospitality as Social Currency",
+          "id": "hospitality-as-social-currency"
+        },
+        {
+          "text": "9.2 Etiquette's Three Categories",
+          "id": "etiquettes-three-categories"
+        },
+        {
+          "text": "9.3 Hospitality by Station",
+          "id": "hospitality-by-station"
+        },
+        {
+          "text": "9.4 The Choreography of an Encounter",
+          "id": "the-choreography-of-an-encounter"
+        },
+        {
+          "text": "9.5 Conversation as Reciprocal Exchange, Not Interrogation",
+          "id": "conversation-as-reciprocal-exchange-not-interrogation"
+        },
+        {
+          "text": "9.6 Tavern and Salon: Hospitality as Political Influence",
+          "id": "tavern-and-salon-hospitality-as-political-influence"
+        },
+        {
+          "text": "9.7 Applying This in the Field",
+          "id": "applying-this-in-the-field"
+        }
+      ],
+      "contentHash": "6dbe6e7fc34b"
+    },
+    {
+      "label": "Chapter 10",
+      "id": "improvisation",
+      "href": "10.html",
+      "text": "In the Field: Improvisation and the Unscripted Guest",
+      "sections": [
+        {
+          "text": "10.1 Don't Wait for the Guest to Know the Rules",
+          "id": "dont-wait-for-the-guest-to-know-the-rules"
+        },
+        {
+          "text": "10.2 On-the-Spot Audience Casting",
+          "id": "on-the-spot-audience-casting"
+        },
+        {
+          "text": "10.3 Reading the Guest",
+          "id": "reading-the-guest"
+        },
+        {
+          "text": "10.4 Consent Matters",
+          "id": "consent-matters"
+        },
+        {
+          "text": "10.5 Handling the Anachronistic Question",
+          "id": "handling-the-anachronistic-question"
+        },
+        {
+          "text": "10.6 Your Persona's Ignorance vs. Your Own",
+          "id": "your-personas-ignorance-vs.-your-own"
+        },
+        {
+          "text": "10.7 The \"In-Between\" Approach",
+          "id": "the-in-between-approach"
+        },
+        {
+          "text": "10.8 Practicing This Under Pressure",
+          "id": "practicing-this-under-pressure"
+        }
+      ],
+      "contentHash": "cf6281202fa0"
+    },
+    {
+      "label": "Chapter 11",
+      "id": "breaking-frame",
+      "href": "11.html",
+      "text": "Breaking Frame Responsibly",
+      "sections": [
+        {
+          "text": "11.1 The Categories That Require a Break",
+          "id": "the-categories-that-require-a-break"
+        },
+        {
+          "text": "11.2 Judgment Calls: When Staying In Is the Right Answer",
+          "id": "judgment-calls-when-staying-in-is-the-right-answer"
+        },
+        {
+          "text": "11.3 De-escalating Without Breaking",
+          "id": "de-escalating-without-breaking"
+        },
+        {
+          "text": "11.4 A Clean Method for Breaking and Re-Entering",
+          "id": "a-clean-method-for-breaking-and-re-entering"
+        },
+        {
+          "text": "11.5 Debriefing With Yourself and Your Site",
+          "id": "debriefing-with-yourself-and-your-site"
+        }
+      ],
+      "contentHash": "4b20cd776334"
+    },
+    {
+      "label": "Chapter 12",
+      "id": "crowds-and-hard-questions",
+      "href": "12.html",
+      "text": "Working a Crowd: Groups, Children, and Hard Questions",
+      "sections": [
+        {
+          "text": "12.1 Groups Are Not One Big Individual Guest",
+          "id": "groups-are-not-one-big-individual-guest"
+        },
+        {
+          "text": "12.2 Reading the Room, and Knowing When to Change Course",
+          "id": "reading-the-room-and-knowing-when-to-change-course"
+        },
+        {
+          "text": "12.3 Children Across Ages",
+          "id": "children-across-ages"
+        },
+        {
+          "text": "12.4 Guests With Specialized Knowledge",
+          "id": "guests-with-specialized-knowledge"
+        },
+        {
+          "text": "12.5 Competing for Attention With an Obscure Persona",
+          "id": "competing-for-attention-with-an-obscure-persona"
+        },
+        {
+          "text": "12.6 The Guest Who Arrives With Claws Out",
+          "id": "the-guest-who-arrives-with-claws-out"
+        },
+        {
+          "text": "12.7 The Questions You Will Be Asked Repeatedly",
+          "id": "the-questions-you-will-be-asked-repeatedly"
+        }
+      ],
+      "contentHash": "69bf6663a7f4"
+    },
+    {
+      "label": "Chapter 13",
+      "id": "practice-and-performance",
+      "href": "13.html",
+      "text": "Rehearsal, Feedback, and Building Your Impression",
+      "sections": [
+        {
+          "text": "13.1 Build an Impression Sheet",
+          "id": "build-an-impression-sheet"
+        },
+        {
+          "text": "13.2 The Segments Method",
+          "id": "the-segments-method"
+        },
+        {
+          "text": "13.3 Drills",
+          "id": "drills"
+        },
+        {
+          "text": "13.4 Practicing Alone",
+          "id": "practicing-alone"
+        },
+        {
+          "text": "13.5 Getting Useful Feedback",
+          "id": "getting-useful-feedback"
+        },
+        {
+          "text": "13.6 On Professionalism",
+          "id": "on-professionalism"
+        },
+        {
+          "text": "13.7 Practice as an Ongoing Habit, Not a One-Time Preparation",
+          "id": "practice-as-an-ongoing-habit-not-a-one-time-preparation"
+        }
+      ],
+      "contentHash": "b02fb545c8bb"
+    },
+    {
+      "label": "Chapter 14",
+      "id": "community-and-further-reading",
+      "href": "14.html",
+      "text": "Finding Your Community and Going Further",
+      "sections": [
+        {
+          "text": "14.1 Blogs and Sites Referenced Throughout This Book",
+          "id": "blogs-and-sites-referenced-throughout-this-book"
+        },
+        {
+          "text": "14.2 Finding Other Interpreters",
+          "id": "finding-other-interpreters"
+        },
+        {
+          "text": "14.3 Breaking In: From Hobby to Vocation",
+          "id": "breaking-in-from-hobby-to-vocation"
+        },
+        {
+          "text": "14.4 Training, Certification, and Conferences",
+          "id": "training-certification-and-conferences"
+        },
+        {
+          "text": "14.5 Foundational Reading Beyond This Book",
+          "id": "foundational-reading-beyond-this-book"
+        }
+      ],
+      "contentHash": "bd3a32d16505"
+    },
+    {
+      "label": "Chapter 15",
+      "id": "business-of-living-history",
+      "href": "15.html",
+      "text": "The Business of Living History: Gigs, Marketing, and Getting Paid",
+      "sections": [
+        {
+          "text": "15.1 Start With Why",
+          "id": "start-with-why"
+        },
+        {
+          "text": "15.2 Where the Gigs Actually Come From: Three Tiers of Venues",
+          "id": "where-the-gigs-actually-come-from-three-tiers-of-venues"
+        },
+        {
+          "text": "15.3 Building Notoriety",
+          "id": "building-notoriety"
+        },
+        {
+          "text": "15.4 Marketing Yourself",
+          "id": "marketing-yourself"
+        },
+        {
+          "text": "15.5 Setting and Holding Your Price",
+          "id": "setting-and-holding-your-price"
+        },
+        {
+          "text": "15.6 Choosing a Business Structure",
+          "id": "choosing-a-business-structure"
+        },
+        {
+          "text": "15.7 Fundraising Ideas for Existing Groups",
+          "id": "fundraising-ideas-for-existing-groups"
+        },
+        {
+          "text": "15.8 A Closing Note on Scale",
+          "id": "a-closing-note-on-scale"
+        }
+      ],
+      "contentHash": "041d3f876424"
+    },
+    {
+      "label": "Chapter 16",
+      "id": "quick-reference",
+      "href": "16.html",
+      "text": "Quick-Reference Appendix",
+      "sections": [
+        {
+          "text": "16.1 Persona Biography Template",
+          "id": "persona-biography-template"
+        },
+        {
+          "text": "16.2 Impression Sheet Template",
+          "id": "impression-sheet-template"
+        },
+        {
+          "text": "16.3 Reading the Guest, At a Glance",
+          "id": "reading-the-guest-at-a-glance"
+        },
+        {
+          "text": "16.4 The Five-Step Opening",
+          "id": "the-five-step-opening"
+        },
+        {
+          "text": "16.5 Anachronism Response Menu",
+          "id": "anachronism-response-menu"
+        },
+        {
+          "text": "16.6 Indentured Servitude vs. Chattel Slavery, At a Glance",
+          "id": "indentured-servitude-vs.-chattel-slavery-at-a-glance"
+        },
+        {
+          "text": "16.7 Hospitality Quick Lines",
+          "id": "hospitality-quick-lines"
+        },
+        {
+          "text": "16.8 When to Break Character",
+          "id": "when-to-break-character"
+        },
+        {
+          "text": "16.9 Clean Break-and-Return Method",
+          "id": "clean-break-and-return-method"
+        },
+        {
+          "text": "16.10 Recurring Hard Questions Checklist",
+          "id": "recurring-hard-questions-checklist"
+        },
+        {
+          "text": "16.11 Rehearsal Drills",
+          "id": "rehearsal-drills"
+        },
+        {
+          "text": "16.12 Business Basics, At a Glance",
+          "id": "business-basics-at-a-glance"
+        },
+        {
+          "text": "16.13 Further Reading, At a Glance",
+          "id": "further-reading-at-a-glance"
+        }
+      ],
+      "contentHash": "4ced85390636"
+    }
+  ]
+}
