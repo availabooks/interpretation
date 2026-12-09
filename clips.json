@@ -186,8 +186,11 @@
   "role": "body"
  },
  "1ixynt": {
-  "bytes": 532800,
-  "added": "2026-12-05"
+  "bytes": 508301,
+  "ms": 31765,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "1jos0t": {
   "bytes": 286782,
@@ -1666,8 +1669,11 @@
   "added": "2026-12-05"
  },
  "bzfmti": {
-  "bytes": 1052928,
-  "added": "2026-12-05"
+  "bytes": 774541,
+  "ms": 48405,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "c0711t": {
   "bytes": 975161,
