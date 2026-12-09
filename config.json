@@ -95,5 +95,10 @@
       ]
     }
   },
-  "system": "dev"
+  "system": "dev",
+  "narration": {
+    "voices": {
+      "heading": "academic_philosopher_professor"
+    }
+  }
 }
