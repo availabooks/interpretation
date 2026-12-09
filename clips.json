@@ -2344,6 +2344,13 @@
   "voice": "academic_philosopher_professor",
   "role": "heading"
  },
+ "d8d6ti": {
+  "bytes": 46874,
+  "ms": 2926,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
+ },
  "d8jt98": {
   "bytes": 175605,
   "ms": 10971,
@@ -3891,6 +3898,13 @@
   "voice": "amiable_coffee_designer",
   "role": "body"
  },
+ "mpc572": {
+  "bytes": 51889,
+  "ms": 3239,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
+ },
  "mpw00m": {
   "bytes": 40186,
   "ms": 2508,
@@ -3964,6 +3978,13 @@
  "n2mymw": {
   "bytes": 756151,
   "ms": 47256,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
+ },
+ "n38b4y": {
+  "bytes": 53979,
+  "ms": 3370,
   "added": "2026-12-09",
   "voice": "amiable_coffee_designer",
   "role": "body"
