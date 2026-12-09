@@ -371,8 +371,11 @@
   "added": "2026-12-05"
  },
  "517jz6": {
-  "bytes": 304704,
-  "added": "2026-12-05"
+  "bytes": 222417,
+  "ms": 13897,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "52ldq1": {
   "bytes": 465984,
@@ -560,8 +563,11 @@
   "added": "2026-12-05"
  },
  "7e7baf": {
-  "bytes": 178560,
-  "added": "2026-12-05"
+  "bytes": 126704,
+  "ms": 7915,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "7hbb7t": {
   "bytes": 350730,
@@ -583,8 +589,11 @@
   "added": "2026-12-05"
  },
  "7q2t6m": {
-  "bytes": 245376,
-  "added": "2026-12-05"
+  "bytes": 180203,
+  "ms": 11259,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "7udmmw": {
   "bytes": 95040,
@@ -1019,8 +1028,11 @@
   "added": "2026-12-05"
  },
  "d0n3p7": {
-  "bytes": 70272,
-  "added": "2026-12-05"
+  "bytes": 42276,
+  "ms": 2638,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "d18bq5": {
   "bytes": 322560,
@@ -1964,8 +1976,11 @@
   "added": "2026-12-05"
  },
  "pf7yod": {
-  "bytes": 222336,
-  "added": "2026-12-05"
+  "bytes": 170172,
+  "ms": 10632,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "piwuwn": {
   "bytes": 85824,
@@ -2541,16 +2556,22 @@
   "added": "2026-12-05"
  },
  "xfc4xm": {
-  "bytes": 199296,
-  "added": "2026-12-05"
+  "bytes": 157633,
+  "ms": 9848,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "xgp7mf": {
   "bytes": 1071936,
   "added": "2026-12-05"
  },
  "xhdo79": {
-  "bytes": 203328,
-  "added": "2026-12-05"
+  "bytes": 146766,
+  "ms": 9169,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "xhvw6m": {
   "bytes": 960768,
@@ -2695,8 +2716,11 @@
   "added": "2026-12-05"
  },
  "yr09am": {
-  "bytes": 237888,
-  "added": "2026-12-05"
+  "bytes": 201101,
+  "ms": 12565,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "ysom3r": {
   "bytes": 347328,
@@ -2711,8 +2735,11 @@
   "added": "2026-12-05"
  },
  "yxugb3": {
-  "bytes": 247680,
-  "added": "2026-12-05"
+  "bytes": 181039,
+  "ms": 11311,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "yyohhs": {
   "bytes": 634176,
