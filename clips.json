@@ -82,8 +82,11 @@
   "added": "2026-12-05"
  },
  "19oerb": {
-  "bytes": 105408,
-  "added": "2026-12-05"
+  "bytes": 61920,
+  "ms": 3866,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "19rsoj": {
   "bytes": 82944,
@@ -3142,8 +3145,11 @@
   "role": "body"
  },
  "xgp7mf": {
-  "bytes": 1071936,
-  "added": "2026-12-05"
+  "bytes": 987700,
+  "ms": 61727,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "xhdo79": {
   "bytes": 146766,
