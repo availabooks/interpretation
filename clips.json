@@ -124,8 +124,11 @@
   "added": "2026-12-05"
  },
  "1vfrja": {
-  "bytes": 362304,
-  "added": "2026-12-05"
+  "bytes": 291798,
+  "ms": 18233,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "1xt1qi": {
   "bytes": 226944,
@@ -220,10 +223,10 @@
   "added": "2026-12-05"
  },
  "39uqji": {
-  "bytes": 422619,
-  "ms": 26410,
+  "bytes": 430560,
+  "ms": 26906,
   "added": "2026-12-09",
-  "voice": "adventurous_explorer_guide",
+  "voice": "amiable_coffee_designer",
   "role": "body"
  },
  "3etf2y": {
@@ -591,8 +594,11 @@
   "added": "2026-12-05"
  },
  "8oiidb": {
-  "bytes": 800640,
-  "added": "2026-12-05"
+  "bytes": 558874,
+  "ms": 34926,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "8pe03f": {
   "bytes": 665856,
@@ -819,8 +825,11 @@
   "added": "2026-12-05"
  },
  "brf0cs": {
-  "bytes": 96192,
-  "added": "2026-12-05"
+  "bytes": 58159,
+  "ms": 3631,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "bsamt0": {
   "bytes": 304704,
@@ -955,8 +964,11 @@
   "added": "2026-12-05"
  },
  "d7doh2": {
-  "bytes": 95616,
-  "added": "2026-12-05"
+  "bytes": 66936,
+  "ms": 4180,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "d7t883": {
   "bytes": 24192,
@@ -1139,8 +1151,11 @@
   "added": "2026-12-05"
  },
  "flbc3s": {
-  "bytes": 732672,
-  "added": "2026-12-05"
+  "bytes": 654169,
+  "ms": 40882,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "fp9lsb": {
   "bytes": 144576,
@@ -2203,8 +2218,11 @@
   "added": "2026-12-05"
  },
  "vp8m6y": {
-  "bytes": 230976,
-  "added": "2026-12-05"
+  "bytes": 207788,
+  "ms": 12983,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "vsyfyx": {
   "bytes": 492480,
@@ -2259,8 +2277,11 @@
   "added": "2026-12-05"
  },
  "wlt0t2": {
-  "bytes": 479808,
-  "added": "2026-12-05"
+  "bytes": 415096,
+  "ms": 25940,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "woxgbm": {
   "bytes": 698688,
@@ -2507,8 +2528,11 @@
   "added": "2026-12-05"
  },
  "zd7az0": {
-  "bytes": 394560,
-  "added": "2026-12-05"
+  "bytes": 384585,
+  "ms": 24033,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "zmjpc5": {
   "bytes": 330048,
