@@ -2064,8 +2064,11 @@
   "role": "body"
  },
  "fp9lsb": {
-  "bytes": 144576,
-  "added": "2026-12-05"
+  "bytes": 89924,
+  "ms": 5616,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "fxtrya": {
   "bytes": 348650,
@@ -4111,8 +4114,11 @@
   "role": "body"
  },
  "wd0ckd": {
-  "bytes": 871488,
-  "added": "2026-12-05"
+  "bytes": 825950,
+  "ms": 51618,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "wdj72b": {
   "bytes": 577264,
