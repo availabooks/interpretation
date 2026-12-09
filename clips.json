@@ -838,8 +838,11 @@
   "role": "heading"
  },
  "8qvx9y": {
-  "bytes": 702720,
-  "added": "2026-12-05"
+  "bytes": 625747,
+  "ms": 39105,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "8tfoph": {
   "bytes": 570816,
@@ -3057,8 +3060,11 @@
   "added": "2026-12-05"
  },
  "vh2y37": {
-  "bytes": 157248,
-  "added": "2026-12-05"
+  "bytes": 108314,
+  "ms": 6766,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "vhyrfy": {
   "bytes": 309352,
