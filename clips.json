@@ -220,8 +220,11 @@
   "added": "2026-12-05"
  },
  "39uqji": {
-  "bytes": 505152,
-  "added": "2026-12-05"
+  "bytes": 422619,
+  "ms": 26410,
+  "added": "2026-12-09",
+  "voice": "adventurous_explorer_guide",
+  "role": "body"
  },
  "3etf2y": {
   "bytes": 91584,
