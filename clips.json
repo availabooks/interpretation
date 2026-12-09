@@ -2382,8 +2382,11 @@
   "role": "body"
  },
  "fjh92w": {
-  "bytes": 405504,
-  "added": "2026-12-05"
+  "bytes": 369538,
+  "ms": 23092,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "fjnhxw": {
   "bytes": 321473,
@@ -4394,8 +4397,11 @@
   "added": "2026-12-05"
  },
  "tjyffq": {
-  "bytes": 346752,
-  "added": "2026-12-05"
+  "bytes": 287200,
+  "ms": 17946,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "tomgy3": {
   "bytes": 809856,
