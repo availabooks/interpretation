@@ -1296,8 +1296,11 @@
   "added": "2026-12-05"
  },
  "d8b7uw": {
-  "bytes": 119232,
-  "added": "2026-12-05"
+  "bytes": 89924,
+  "ms": 5616,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "d8jt98": {
   "bytes": 230976,
@@ -1911,8 +1914,11 @@
   "added": "2026-12-05"
  },
  "k4kp2b": {
-  "bytes": 777024,
-  "added": "2026-12-05"
+  "bytes": 695964,
+  "ms": 43494,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "k5iwiw": {
   "bytes": 564307,
