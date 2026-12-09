@@ -1082,8 +1082,11 @@
   "role": "body"
  },
  "6tr6t1": {
-  "bytes": 611712,
-  "added": "2026-12-05"
+  "bytes": 579772,
+  "ms": 36232,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "6vfgr8": {
   "bytes": 733172,
@@ -4297,8 +4300,11 @@
   "role": "body"
  },
  "r25l52": {
-  "bytes": 585216,
-  "added": "2026-12-05"
+  "bytes": 519586,
+  "ms": 32470,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "r3j6x8": {
   "bytes": 77385,
