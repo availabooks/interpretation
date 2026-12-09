@@ -921,8 +921,11 @@
   "added": "2026-12-05"
  },
  "a3t0yc": {
-  "bytes": 406656,
-  "added": "2026-12-05"
+  "bytes": 349476,
+  "ms": 21838,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "a4r6tk": {
   "bytes": 846144,
@@ -1025,8 +1028,11 @@
   "role": "body"
  },
  "bpmeo3": {
-  "bytes": 23616,
-  "added": "2026-12-05"
+  "bytes": 23468,
+  "ms": 1463,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "brf0cs": {
   "bytes": 58159,
@@ -1194,8 +1200,11 @@
   "role": "heading"
  },
  "d7t883": {
-  "bytes": 24192,
-  "added": "2026-12-05"
+  "bytes": 24722,
+  "ms": 1541,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "d7ziz1": {
   "bytes": 91584,
@@ -2086,8 +2095,11 @@
   "added": "2026-12-05"
  },
  "o2nvkb": {
-  "bytes": 113472,
-  "added": "2026-12-05"
+  "bytes": 92431,
+  "ms": 5773,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "o4kxua": {
   "bytes": 677376,
@@ -2365,8 +2377,11 @@
   "added": "2026-12-05"
  },
  "qxzpuz": {
-  "bytes": 1547136,
-  "added": "2026-12-05"
+  "bytes": 1247671,
+  "ms": 77976,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "qyxzej": {
   "bytes": 169344,
@@ -2758,8 +2773,11 @@
   "added": "2026-12-05"
  },
  "vhyrfy": {
-  "bytes": 335232,
-  "added": "2026-12-05"
+  "bytes": 309352,
+  "ms": 19331,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "vizbpw": {
   "bytes": 118656,
@@ -3049,8 +3067,11 @@
   "added": "2026-12-05"
  },
  "yf1zh4": {
-  "bytes": 110592,
-  "added": "2026-12-05"
+  "bytes": 69862,
+  "ms": 4362,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "yg6jss": {
   "bytes": 123264,
