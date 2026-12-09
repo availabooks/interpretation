@@ -2949,8 +2949,11 @@
   "role": "heading"
  },
  "o66hdl": {
-  "bytes": 631872,
-  "added": "2026-12-05"
+  "bytes": 639540,
+  "ms": 39967,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "o7k602": {
   "bytes": 320637,
@@ -4392,8 +4395,11 @@
   "role": "body"
  },
  "zrdgce": {
-  "bytes": 1047168,
-  "added": "2026-12-05"
+  "bytes": 891987,
+  "ms": 55745,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "zt48fr": {
   "bytes": 346560,
