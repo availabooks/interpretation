@@ -1404,8 +1404,11 @@
   "added": "2026-12-05"
  },
  "g8vhnr": {
-  "bytes": 144576,
-  "added": "2026-12-05"
+  "bytes": 119181,
+  "ms": 7445,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "g9gizf": {
   "bytes": 803520,
@@ -1444,8 +1447,11 @@
   "added": "2026-12-05"
  },
  "gxggus": {
-  "bytes": 367488,
-  "added": "2026-12-05"
+  "bytes": 291798,
+  "ms": 18233,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "gyksgz": {
   "bytes": 527616,
@@ -1542,8 +1548,11 @@
   "added": "2026-12-05"
  },
  "i85j5k": {
-  "bytes": 458496,
-  "added": "2026-12-05"
+  "bytes": 423037,
+  "ms": 26436,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "i8ok1v": {
   "bytes": 784512,
@@ -1773,9 +1782,19 @@
   "voice": "amiable_coffee_designer",
   "role": "body"
  },
+ "lidvtk": {
+  "bytes": 676330,
+  "ms": 42266,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
+ },
  "ljbcem": {
-  "bytes": 314496,
-  "added": "2026-12-05"
+  "bytes": 295142,
+  "ms": 18442,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "ljqeug": {
   "bytes": 241920,
@@ -2203,8 +2222,11 @@
   "added": "2026-12-05"
  },
  "qla4pw": {
-  "bytes": 165312,
-  "added": "2026-12-05"
+  "bytes": 88252,
+  "ms": 5512,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "qoia5l": {
   "bytes": 796608,
@@ -2673,8 +2695,11 @@
   "added": "2026-12-05"
  },
  "w9zl10": {
-  "bytes": 271296,
-  "added": "2026-12-05"
+  "bytes": 206116,
+  "ms": 12878,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "wd0ckd": {
   "bytes": 871488,
@@ -2833,8 +2858,11 @@
   "added": "2026-12-05"
  },
  "xplpi8": {
-  "bytes": 78912,
-  "added": "2026-12-05"
+  "bytes": 43948,
+  "ms": 2743,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "xr1ski": {
   "bytes": 603648,
