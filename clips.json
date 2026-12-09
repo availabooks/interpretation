@@ -1110,8 +1110,11 @@
   "role": "body"
  },
  "9apyts": {
-  "bytes": 105408,
-  "added": "2026-12-05"
+  "bytes": 63174,
+  "ms": 3944,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "9azuwd": {
   "bytes": 239616,
@@ -1480,8 +1483,11 @@
   "role": "heading"
  },
  "c92jm2": {
-  "bytes": 513216,
-  "added": "2026-12-05"
+  "bytes": 533796,
+  "ms": 33358,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "c9z4mj": {
   "bytes": 609408,
