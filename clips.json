@@ -2420,8 +2420,11 @@
   "role": "body"
  },
  "ocvbm9": {
-  "bytes": 1086912,
-  "added": "2026-12-05"
+  "bytes": 952173,
+  "ms": 59507,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "oegp5o": {
   "bytes": 887390,
@@ -3175,8 +3178,11 @@
   "role": "body"
  },
  "vsyfyx": {
-  "bytes": 492480,
-  "added": "2026-12-05"
+  "bytes": 447697,
+  "ms": 27977,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "vv1561": {
   "bytes": 437760,
