@@ -98,7 +98,8 @@
   "system": "dev",
   "narration": {
     "voices": {
-      "heading": "academic_philosopher_professor"
+      "heading": "academic_philosopher_professor",
+      "body": "adventurous_explorer_guide"
     }
   }
 }
