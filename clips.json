@@ -2995,8 +2995,11 @@
   "role": "body"
  },
  "nwegfp": {
-  "bytes": 1060992,
-  "added": "2026-12-05"
+  "bytes": 859804,
+  "ms": 53734,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "nx50q1": {
   "bytes": 84096,
@@ -3930,6 +3933,13 @@
  "uzrsdp": {
   "bytes": 366613,
   "ms": 22909,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
+ },
+ "v00a4l": {
+  "bytes": 583533,
+  "ms": 36467,
   "added": "2026-12-09",
   "voice": "amiable_coffee_designer",
   "role": "body"
