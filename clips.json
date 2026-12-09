@@ -1,7 +1,10 @@
 {
  "405204": {
-  "bytes": 381312,
-  "added": "2026-12-05"
+  "bytes": 303501,
+  "ms": 18965,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "003whe": {
   "bytes": 41858,
@@ -2671,8 +2674,11 @@
   "role": "body"
  },
  "kdwb9i": {
-  "bytes": 93312,
-  "added": "2026-12-05"
+  "bytes": 61502,
+  "ms": 3840,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "kfri99": {
   "bytes": 812575,
@@ -3129,8 +3135,11 @@
   "role": "body"
  },
  "nvnee1": {
-  "bytes": 996480,
-  "added": "2026-12-05"
+  "bytes": 959697,
+  "ms": 59977,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "nvz79v": {
   "bytes": 936719,
