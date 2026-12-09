@@ -1042,8 +1042,11 @@
   "added": "2026-12-05"
  },
  "amv4dd": {
-  "bytes": 604800,
-  "added": "2026-12-05"
+  "bytes": 552186,
+  "ms": 34508,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "anbafe": {
   "bytes": 790272,
@@ -3313,8 +3316,11 @@
   "role": "heading"
  },
  "xn442b": {
-  "bytes": 335232,
-  "added": "2026-12-05"
+  "bytes": 242897,
+  "ms": 15177,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "xplpi8": {
   "bytes": 43948,
