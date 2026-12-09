@@ -1341,8 +1341,11 @@
   "role": "heading"
  },
  "9oftoz": {
-  "bytes": 472320,
-  "added": "2026-12-05"
+  "bytes": 407155,
+  "ms": 25443,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "9osh39": {
   "bytes": 504000,
@@ -3443,8 +3446,11 @@
   "role": "body"
  },
  "ozt7a7": {
-  "bytes": 100800,
-  "added": "2026-12-05"
+  "bytes": 65264,
+  "ms": 4075,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "p25cdy": {
   "bytes": 119232,
