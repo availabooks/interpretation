@@ -2414,8 +2414,11 @@
   "added": "2026-12-05"
  },
  "g495yy": {
-  "bytes": 296064,
-  "added": "2026-12-05"
+  "bytes": 231612,
+  "ms": 14472,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "g4efyl": {
   "bytes": 591475,
@@ -4380,8 +4383,11 @@
   "added": "2026-12-05"
  },
  "u4yaty": {
-  "bytes": 234432,
-  "added": "2026-12-05"
+  "bytes": 148020,
+  "ms": 9247,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "u5fhwo": {
   "bytes": 364523,
@@ -4447,8 +4453,11 @@
   "role": "body"
  },
  "ugj3wl": {
-  "bytes": 236160,
-  "added": "2026-12-05"
+  "bytes": 208624,
+  "ms": 13035,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "ugy2gd": {
   "bytes": 191808,
