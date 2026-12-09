@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Daily Rhythms and Domestic Tradecraft</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="7udmmw" data-audio-id="7udmmw">Chapter 7: Daily Rhythms and Domestic Tradecraft</h1><div class="learning" data-block-id="8x5yjc" data-audio-id="8x5yjc">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Explain why giving a persona real, ongoing work improves interpretation more than static posing.</li>
+<li>Describe how seasonal agricultural and domestic cycles shaped what an eighteenth-century person of a given station would plausibly be doing on a given day.</li>
+<li>Apply open-hearth cooking and domestic tradecraft as a model for grounding any character's daily task in period practice.</li>
+<li>Build a month-by-month task calendar for a specific persona, and extend the same method to non-agricultural personas.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="xsng36" data-audio-id="xsng36">Ask any experienced first-person interpreter what separates a flat impression from a compelling one, and most will say the same thing: task. A persona standing still, waiting to be asked questions, is working twice as hard for half the effect of a persona genuinely occupied with something a guest can watch, ask about, and sometimes join. This chapter is about building that ongoing task into your interpretation — much of it, as you'll see, tied directly to the credit, wages, and market days covered in <a href="6.html#the-language-of-the-eighteenth-century-economy" class="book-link">Chapter 6. The Language of the Eighteenth-Century Economy</a>.</p>
+<h2 data-number="7.1" id="work-as-the-spine-of-a-day" data-block-id="5cf7m6" data-audio-id="5cf7m6"><span class="header-section-number">7.1</span> Work as the Spine of a Day</h2>
+<p data-block-id="v7t7v5"><span class="audio-chunk" data-audio-id="nvz79v">Ken Farrell's long-running <em>Passion for the Past</em> blog is built almost entirely around this principle — what its author calls "Daggett-izing" the past, after his own family research: grounding an impression not in abstract historical facts but in the actual, physical, seasonal work a specific household would have been doing at a specific time of year. His posts move systematically through the agricultural calendar — spring planting and the arrival of new livestock, summer haying and grain threshing under real summer heat, autumn harvest, apple-picking, and food preservation ahead of winter, winter's indoor handwork — because that calendar, not the news of the day, structured most ordinary eighteenth-century lives far more than any political event did. </span><span class="audio-chunk" data-audio-id="lxcn3b">One representative post walks through wheat threshing in concrete physical detail: cut wheat gathered into bundles and tied into sheaves, then threshed and winnowed before it was ready to grind — the kind of sequence a guest can watch unfold step by step rather than simply be told about.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></span></p>
+<div class="note" data-block-id="r7k11g" data-audio-id="r7k11g">
+<blockquote>
+<p>This matters as much for a persona who has never touched a farm as for one who has. Merchants' clerks, ministers, and town tradesmen still had their days shaped by season — daylight hours, weather, market days, the agricultural rhythms of the countryside supplying the town — even if their own hands weren't in the soil.</p>
+</blockquote>
+</div>
+<p data-block-id="xwfr7a" data-audio-id="xwfr7a">Before a day of interpretation, ask: given my persona's station, trade, and the specific week or month my site is portraying, what would I plausibly be doing with my hands and my time <em>right now</em>? A field hand in July is not idle; a house servant in December is not idle; a sailor's wife whose husband is at sea has an entire household's worth of decisions and labor that would otherwise have been his. Building your day around a real, period-appropriate task gives you something to talk about that isn't just facts recited on demand — it's work a guest can watch happen.</p>
+<h2 data-number="7.2" id="a-month-by-month-calendar-worked-through-ann" data-block-id="x0a2m9" data-audio-id="x0a2m9"><span class="header-section-number">7.2</span> A Month-by-Month Calendar, Worked Through Ann</h2>
+<p data-block-id="6pw529" data-audio-id="6pw529">Returning once more to Ann, the Piedmont Virginia tenant farmer's wife built in <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a>, a rough task calendar for her household might run:</p>
+<table data-block-id="c0711t" data-audio-id="c0711t">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr>
+<th>Season</th>
+<th>Ann's likely task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Late winter</td>
+<td>Spinning wool and flax by the fire; rendering and storing the last of the autumn's preserved meat; mending clothes worn through the fall's fieldwork</td>
+</tr>
+<tr>
+<td>Spring</td>
+<td>Kitchen garden preparation and planting; soap-making; tending new poultry and, if the household keeps one, a milk cow freshening with a spring calf</td>
+</tr>
+<tr>
+<td>Early summer</td>
+<td>Haying alongside the household's other hands if the planting is light that week; dairy work intensifies as milk production peaks</td>
+</tr>
+<tr>
+<td>Late summer</td>
+<td>Harvest support — cooking and provisioning for extra harvest labor, and fieldwork herself if the household is short-handed, as many tenant households were</td>
+</tr>
+<tr>
+<td>Early autumn</td>
+<td>Preserving the harvest — drying, pickling, and salting food for winter; flax and wool processing resumes as field labor eases</td>
+</tr>
+<tr>
+<td>Late autumn</td>
+<td>Slaughtering season, rendering fat, salting and smoking meat; the heaviest single stretch of food-preservation labor in the year</td>
+</tr>
+</tbody>
+</table>
+<p data-block-id="js0qmh" data-audio-id="js0qmh">This is, deliberately, a generic Virginia tenant-household calendar rather than a documented record of one specific woman — but it's built from the same kind of secondary-source agricultural pattern that George Washington's own well-documented shift from tobacco to wheat at Mount Vernon illustrates on a larger, better-recorded scale: Virginia's Tidewater and Piedmont agricultural calendar in this period revolved around a handful of predictable, season-locked tasks that any household, gentry or tenant, had to organize its year around.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> The value of writing out a calendar like this isn't historical trivia for its own sake — it's a ready answer, for any week your site portrays, to "what would Ann actually be doing right now," which is a far stronger foundation for a day of interpretation than deciding in the moment.</p>
+<h2 data-number="7.3" id="beyond-the-farm-task-calendars-for-other-personas" data-block-id="wj5k2k" data-audio-id="wj5k2k"><span class="header-section-number">7.3</span> Beyond the Farm: Task Calendars for Other Personas</h2>
+<p data-block-id="2d3x63" data-audio-id="2d3x63">The same method extends directly to non-agricultural personas, once you identify what structures <em>their</em> year or week instead of the planting calendar:</p>
+<ul>
+<li data-block-id="2bunj8" data-audio-id="2bunj8"><strong>A tradesman or artisan</strong> (blacksmith, cooper, printer, tailor) organizes work around orders, apprentice training obligations, and market or court days when customers and business concentrate in town. A blacksmith's slow season and busy season track the surrounding agricultural calendar closely — plow and wagon-wheel repairs cluster before planting and harvest — even though the smith himself isn't farming.</li>
+<li data-block-id="wgz4nk" data-audio-id="wgz4nk"><strong>A sailor or waterman</strong> organizes life around tides, winds, and a ship's watch schedule rather than the sun alone; a sailor's wife or widow organizes hers around a husband's absence, which could run months or years, and the specific economic and legal position that left her in.</li>
+<li data-block-id="1jos0t" data-audio-id="1jos0t"><strong>A minister or vestryman</strong> organizes the week around Sunday services and the vestry's periodic civil business (poor relief, parish boundary disputes), with the agricultural calendar shaping when parishioners could realistically attend anything on a weekday.</li>
+<li data-block-id="itmf1u" data-audio-id="itmf1u"><strong>An enslaved person's task calendar</strong> was set largely by an enslaver's demands rather than by the enslaved person's own household needs, a distinction of real interpretive weight covered at length in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>.</li>
+</ul>
+<div class="tip" data-block-id="o7k602" data-audio-id="o7k602">
+<blockquote>
+<p>Whatever your persona's trade, ask what the <em>equivalent</em> of harvest season is for him — the predictable, recurring crunch that shapes his whole year — and build your task calendar around that rhythm rather than assuming an agricultural calendar applies uniformly to everyone.</p>
+</blockquote>
+</div>
+<h2 data-number="7.4" id="open-hearth-cooking-as-a-model" data-block-id="en8kgv" data-audio-id="en8kgv"><span class="header-section-number">7.4</span> Open-Hearth Cooking as a Model</h2>
+<p data-block-id="if0blw" data-audio-id="if0blw">Domestic foodways are one of the richest, most guest-accessible categories of tradecraft, and they reward deep study. K. Walters, whose blog documents work with the Annapolis Living Historians portraying specific documented households of the 1760s–1780s — including cooking and serving meals in character at events held at the historic Paca House in Annapolis — treats open-hearth cookery as inseparable from the broader project of representing a real family's domestic life, connecting food preparation to the material objects (cookware, tableware, the hearth itself) and social customs (who ate what, in what order, on what occasions) that surrounded it.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p data-block-id="povh1y" data-audio-id="povh1y">The lesson generalizes well beyond cooking specifically: any domestic tradecraft — spinning, laundering, candle-making, gardening, preserving — becomes a strong interpretive anchor when you connect it outward in three directions:</p>
+<ol type="1">
+<li data-block-id="9ctctr" data-audio-id="9ctctr"><strong>To the season and calendar.</strong> What time of year is this task actually done, and why?</li>
+<li data-block-id="ra728u" data-audio-id="ra728u"><strong>To the household's specific circumstances.</strong> Who is doing this work, for whom, and what does it say about the worker's station and relationships?</li>
+<li data-block-id="xel9yt" data-audio-id="xel9yt"><strong>To the object or process itself.</strong> What tools does it use, what does it produce, and what does that finished product's value or use tell a guest about period daily life?</li>
+</ol>
+<div class="tip" data-block-id="i03bb4" data-audio-id="i03bb4">
+<blockquote>
+<p>A single well-understood task, connected outward this way, gives you more sustained, guest-engaging material than a shallow familiarity with a dozen different crafts. Depth beats breadth here just as it does with the possessions discussed in <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a>.</p>
+</blockquote>
+</div>
+<h2 data-number="7.5" id="task-and-the-senses" data-block-id="cehlhp" data-audio-id="cehlhp"><span class="header-section-number">7.5</span> Task and the Senses</h2>
+<p data-block-id="l8mps5"><span class="audio-chunk" data-audio-id="6vfgr8">A visible task is only part of what makes work-based interpretation compelling — the smell of woodsmoke and rendering fat, the sound of a spinning wheel's rhythm or a hammer's ring, the specific ache of a task held too long, all give a guest sensory access to the past that pure description can't match. Narrate these honestly as they come up rather than performing them for effect: if your hands are cold, if the smoke is stinging your eyes, if a repetitive task has genuinely made your shoulders ache by midafternoon, that's authentic material, not a distraction from the "real" interpretation. </span><span class="audio-chunk" data-audio-id="n8jj9f">Historic sites that lean into hands-on "experimental" interpretation — the alternative the <em>History Preserved</em> essay discussed in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a> prefers to strict first person — build entire programs around exactly this sensory, embodied register of understanding, and there's no reason a first-person interpreter can't borrow the same strength.</span></p>
+<h2 data-number="7.6" id="task-invites-interaction" data-block-id="sod7gt" data-audio-id="sod7gt"><span class="header-section-number">7.6</span> Task Invites Interaction</h2>
+<p data-block-id="op6xi7"><span class="audio-chunk" data-audio-id="tff8yx">A visible task does more than fill time — it gives guests a natural, low-pressure way into a conversation that doesn't require them to already know what to ask. "What are you making?" is a far easier opening question than "tell me about your life," and it's the question most guests will actually ask. This dovetails directly with the improvisation techniques in <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>: the <em>Modern Reenactor</em> blog's suggested opening move — identifying a human trait or activity guests can relate to before demanding any historical knowledge from them — works especially well when that opening is a task they can literally see you doing. </span><span class="audio-chunk" data-audio-id="8bdkaz">A guest who asks what you're spinning, for instance, gives you a natural bridge: answer the literal question first ("wool, from our own sheep, for winter stockings"), then widen it toward your persona's actual concerns ("though at this rate I'll be lucky to have them finished before the frost — my mother always said I was slow at the wheel").</span></p>
+<div class="caution" data-block-id="l15gzn" data-audio-id="l15gzn">
+<blockquote>
+<p>Task should serve the interpretation, not substitute for it. An interpreter who retreats entirely into a chore to avoid engaging with guests has swung too far the other way. The goal is work that <em>invites</em> conversation, not work that provides an excuse to avoid it.</p>
+</blockquote>
+</div>
+<h2 data-number="7.7" id="building-your-own-task-calendar" data-block-id="skx934" data-audio-id="skx934"><span class="header-section-number">7.7</span> Building Your Own Task Calendar</h2>
+<p data-block-id="3fs3jq" data-audio-id="3fs3jq">For your specific persona, sketch out a short task calendar tied to your site's portrayed date and season:</p>
+<ul>
+<li data-block-id="wpfajy" data-audio-id="wpfajy">What is the single most period-appropriate task for this week or month, given my station and trade?</li>
+<li data-block-id="twgf16" data-audio-id="twgf16">What tools or materials does it require, and do I have (or can I plausibly reference) them?</li>
+<li data-block-id="qyxzej" data-audio-id="qyxzej">What does the task produce, and what happens to that product afterward — used by the household, sold, given away?</li>
+<li data-block-id="fcaayp" data-audio-id="fcaayp">What's one thing a guest could ask about this task that I should have a real, specific answer ready for?</li>
+<li data-block-id="hc8tlo" data-audio-id="hc8tlo">What does this task feel, smell, or sound like, and how can I let that come through honestly rather than narrating it as a fact?</li>
+</ul>
+<p data-block-id="qwb0a6" data-audio-id="qwb0a6">With voice, material culture, and task established, the next chapter turns to the hardest and most necessary part of this work: portraying the real hierarchies of station, race, and bondage that structured every one of those daily rhythms.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><a href="https://passionforthepast.blogspot.com/">Passion for the Past</a> is worth following directly for its detailed, season-by-season posts — the wheat-threshing sequence referenced here is one representative example among many in the blog's archive.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Sandra L. Oliver's <a href="https://archive.org/details/foodincolonialfe0000oliv"><em>Food in Colonial and Federal America</em></a> (Greenwood Press, 2005) walks through both the seasonal work of food production and how that food moved from field or hearth to table across the social spectrum. George Washington's Mount Vernon documents its own well-recorded eighteenth-century agricultural operation, including its shift from tobacco to wheat and the resulting change in the plantation's yearly labor rhythm, on its <a href="https://www.mountvernon.org/the-estate-gardens/farm/18th-century-farming">18th-Century Farming</a> page; <a href="https://www.osv.org/building/freeman-farm/">Old Sturbridge Village's Freeman Farm</a> documents a comparable New England agricultural calendar a generation or two later, useful for contrast with Virginia's.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><a href="https://www.kwaltersatthesignofthegrayhorse.com/">K. Walters at the Sign of the Gray Horse</a> documents this work directly and is worth following for further, more specific detail than this chapter can cover. Historic sites with active open-hearth cooking programs generally publish their own reading lists and recipe adaptations as well — worth seeking out directly for whichever region and decade your persona occupies, since hearth cookery practice and available ingredients varied considerably even within the eighteenth-century colonies.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"7udmmw","src":"/audio/interpretation/7udmmw.mp3"},{"id":"8x5yjc","src":"/audio/interpretation/8x5yjc.mp3"},{"id":"xsng36","src":"/audio/interpretation/xsng36.mp3"},{"id":"5cf7m6","src":"/audio/interpretation/5cf7m6.mp3"},{"id":"nvz79v","src":"/audio/interpretation/nvz79v.mp3"},{"id":"lxcn3b","src":"/audio/interpretation/lxcn3b.mp3"},{"id":"r7k11g","src":"/audio/interpretation/r7k11g.mp3"},{"id":"xwfr7a","src":"/audio/interpretation/xwfr7a.mp3"},{"id":"x0a2m9","src":"/audio/interpretation/x0a2m9.mp3"},{"id":"6pw529","src":"/audio/interpretation/6pw529.mp3"},{"id":"c0711t","src":"/audio/interpretation/c0711t.mp3"},{"id":"js0qmh","src":"/audio/interpretation/js0qmh.mp3"},{"id":"wj5k2k","src":"/audio/interpretation/wj5k2k.mp3"},{"id":"2d3x63","src":"/audio/interpretation/2d3x63.mp3"},{"id":"2bunj8","src":"/audio/interpretation/2bunj8.mp3"},{"id":"wgz4nk","src":"/audio/interpretation/wgz4nk.mp3"},{"id":"1jos0t","src":"/audio/interpretation/1jos0t.mp3"},{"id":"itmf1u","src":"/audio/interpretation/itmf1u.mp3"},{"id":"o7k602","src":"/audio/interpretation/o7k602.mp3"},{"id":"en8kgv","src":"/audio/interpretation/en8kgv.mp3"},{"id":"if0blw","src":"/audio/interpretation/if0blw.mp3"},{"id":"povh1y","src":"/audio/interpretation/povh1y.mp3"},{"id":"9ctctr","src":"/audio/interpretation/9ctctr.mp3"},{"id":"ra728u","src":"/audio/interpretation/ra728u.mp3"},{"id":"xel9yt","src":"/audio/interpretation/xel9yt.mp3"},{"id":"i03bb4","src":"/audio/interpretation/i03bb4.mp3"},{"id":"cehlhp","src":"/audio/interpretation/cehlhp.mp3"},{"id":"6vfgr8","src":"/audio/interpretation/6vfgr8.mp3"},{"id":"n8jj9f","src":"/audio/interpretation/n8jj9f.mp3"},{"id":"sod7gt","src":"/audio/interpretation/sod7gt.mp3"},{"id":"tff8yx","src":"/audio/interpretation/tff8yx.mp3"},{"id":"8bdkaz","src":"/audio/interpretation/8bdkaz.mp3"},{"id":"l15gzn","src":"/audio/interpretation/l15gzn.mp3"},{"id":"skx934","src":"/audio/interpretation/skx934.mp3"},{"id":"3fs3jq","src":"/audio/interpretation/3fs3jq.mp3"},{"id":"wpfajy","src":"/audio/interpretation/wpfajy.mp3"},{"id":"twgf16","src":"/audio/interpretation/twgf16.mp3"},{"id":"qyxzej","src":"/audio/interpretation/qyxzej.mp3"},{"id":"fcaayp","src":"/audio/interpretation/fcaayp.mp3"},{"id":"hc8tlo","src":"/audio/interpretation/hc8tlo.mp3"},{"id":"qwb0a6","src":"/audio/interpretation/qwb0a6.mp3"}]</script></div>
+</div>
+</body>
+</html>

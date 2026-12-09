@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>The Art of Hospitality: Invitation, Etiquette, and the Language of Welcome</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="jtgw7w" data-audio-id="jtgw7w">Chapter 9: The Art of Hospitality: Invitation, Etiquette, and the Language of Welcome</h1><div class="learning" data-block-id="te0tlk" data-audio-id="te0tlk">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Explain why eighteenth-century hospitality functioned as a moral and political performance rather than simple friendliness.</li>
+<li>Distinguish how invitation, hosting, and etiquette customs differed across the lower, middling, and upper sort, and apply the right register to a given persona.</li>
+<li>Use the period's own model of conversation — reciprocal and indirect rather than a straightforward question-and-answer exchange — in guest interactions.</li>
+<li>Describe hospitality's function as a form of political influence, particularly for women barred from formal political participation, using Elizabeth Willing Powel as a case study.</li>
+<li>Build a short set of period-appropriate greeting, invitation, and refusal lines ready to use as guest-engagement tools.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="igt8od"><span class="audio-chunk" data-audio-id="nkga0s">A tavern keeper, a tenant farmer's wife, and a Philadelphia hostess have almost nothing in common by way of wealth or standing — but all three are operating inside the same underlying system every time a stranger crosses their threshold. Eighteenth-century hospitality was never simply a matter of being welcoming. It was a language, understood by everyone in the room even when no one stated its rules aloud, that communicated status, trust, and allegiance through nothing more than who was greeted how, seated where, and offered what. </span><span class="audio-chunk" data-audio-id="7cbj3w">Learning to speak that language is as important to a convincing persona as the voice work in <a href="4.html#finding-your-character's-voice" class="book-link">Chapter 4. Finding Your Character's Voice</a> or the station distinctions in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> — and it gives you some of the most guest-accessible material in this entire book.</span></p>
+<h2 data-number="9.1" id="hospitality-as-social-currency" data-block-id="ao8835" data-audio-id="ao8835"><span class="header-section-number">9.1</span> Hospitality as Social Currency</h2>
+<p data-block-id="o4kxua" data-audio-id="o4kxua">To a modern guest, "hospitality" mostly means being nice to visitors. To your persona, it meant something considerably heavier: a cup of tea, properly offered and properly received, could create a friendship, mend an offense, or help cement a political alliance. Hosting well demonstrated control, grace, and generosity all at once, which is exactly why it mattered so much — it was a visible, repeatable performance of exactly the qualities that determined a person's standing.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<div class="note" data-block-id="jpbbuw" data-audio-id="jpbbuw">
+<blockquote>
+<p>This is worth carrying into every guest interaction you have, not just a scene explicitly about hosting. Every time a guest approaches your persona, you have an in-world opportunity to <em>offer hospitality</em> — a greeting, an invitation to sit, an offer of refreshment — rather than simply answering questions. Treating the interaction that way is more period-accurate than treating it as an interview.</p>
+</blockquote>
+</div>
+<h2 data-number="9.2" id="etiquettes-three-categories" data-block-id="3etf2y" data-audio-id="3etf2y"><span class="header-section-number">9.2</span> Etiquette's Three Categories</h2>
+<p data-block-id="0ydibl"><span class="audio-chunk" data-audio-id="uf91sc">The specific rules a person of a given period, region, and station followed can seem bewilderingly particular, but nearly all of them sort into three broad categories: <strong>behavior</strong> (how you carried yourself), <strong>choices</strong> (what you did or declined to do), and <strong>actions</strong> (the specific gestures — a bow, a curtsy, a toast — that carried meaning of their own). </span><span class="audio-chunk" data-audio-id="v00a4l">Recurring themes cut across the whole social spectrum regardless of specific station: respect for others (never speaking ill of the absent, listening attentively, deferring appropriately to superiors and equals alike), table manners (pacing yourself to the table, keeping your hands off the surface, showing no greed), self-control (good humor even under provocation, no vanity or showing off), dignity and modesty (mindfulness of bodily conduct in public), and integrity (keeping promises, choosing honorable recreations).</span></p>
+<div class="term" data-block-id="nwegfp" data-audio-id="nwegfp">
+<blockquote>
+<p><strong>Rules of Civility and Decent Behaviour in Company and Conversation</strong> — A list of 110 maxims on courteous conduct, originally compiled by French Jesuits in the 1590s and translated into English around 1640, that a teenage George Washington copied out by hand, likely as a penmanship exercise. Washington internalized the <em>Rules</em> as something closer to a lifelong personal code than a schoolboy assignment, and historians point to them as a real influence on the deliberate, controlled public bearing that shaped his reputation as both gentleman and leader.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> It remains the single most useful primary-source text on this chapter's whole subject, and a short, freely available one — well worth reading in full rather than secondhand.</p>
+</blockquote>
+</div>
+<p data-block-id="e11pun" data-audio-id="e11pun">That lineage — French Jesuit conduct manuals, adapted into English and European aristocratic manners, then carried across the Atlantic into the colonies — matters because it tells you these values were not eccentric personal virtues invented on the spot. They were a shared, internationally recognized code that a persona of almost any free station would have absorbed to some degree, even if only through observing social superiors rather than owning a copy of the text itself.</p>
+<div class="tip" data-block-id="xjuegc" data-audio-id="xjuegc">
+<blockquote>
+<p>These values read as old-fashioned in their specifics, but their core — empathy, respect, self-discipline — is genuinely timeless, which is part of why they land so well with guests. An older visitor in particular often recognizes an echo of manners they were raised on, and responds to that recognition with real warmth. You are not performing a costume at that moment; you are handing a guest something they already understand.</p>
+</blockquote>
+</div>
+<h2 data-number="9.3" id="hospitality-by-station" data-block-id="9ppn4u" data-audio-id="9ppn4u"><span class="header-section-number">9.3</span> Hospitality by Station</h2>
+<p data-block-id="wijasj" data-audio-id="wijasj">Hospitality's specific expectations shifted sharply by station, and a persona's hosting behavior should follow the same logic covered in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> rather than a single generic "eighteenth-century manners" script.</p>
+<ul>
+<li data-block-id="nvcw3m" data-audio-id="nvcw3m"><strong>The lower sort</strong>, including indentured servants and the enslaved, lived a hospitality built on communal survival rather than display: shared meals, tavern gatherings, and church attendance created networks of mutual support in conditions of real material scarcity. An enslaved or indentured persona's own relationship to hospitality was itself constrained by dependence on someone else's household — a distinct and heavier reality than the other two sorts, and one that should be portrayed with the same care <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> asks of every aspect of bondage.</li>
+<li data-block-id="g9gizf" data-audio-id="g9gizf"><strong>The middling sort</strong> — tradesmen, artisans, smaller farmers — practiced hospitality as a mark of respectability and aspiration. A middling household's woman was expected to be an ever-ready, gracious hostess: offering immediate refreshment to any visitor, however modest the household's actual larder, because how well a family was "kept" mattered enormously to its standing in a rural or small-town community. A guest who was invited to stay the night, or even the week, and how generously that stay was provisioned, was the kind of detail contemporaries recorded approvingly in their own letters and diaries.</li>
+<li data-block-id="v9w2e4" data-audio-id="v9w2e4"><strong>The upper sort</strong> treated lavish, controlled entertaining as a direct demonstration of stability and authority. A gentleman's standing was measured by his estate, his library, his horses, his manners, his connections, and his businesses; a lady's by her grace and composure, her household management — itself a genuine, full-time managerial undertaking, not passive leisure — her own accomplishments and her children's, and her ability to host flawlessly.</li>
+</ul>
+<div class="caution" data-block-id="5npyj5" data-audio-id="5npyj5">
+<blockquote>
+<p>These are broad patterns, not scripts to apply uniformly. The same cautions from <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a> against generic personas apply here: a specific persona's actual household, region, and circumstances should always take priority over a general station-based rule when the two conflict.</p>
+</blockquote>
+</div>
+<h2 data-number="9.4" id="the-choreography-of-an-encounter" data-block-id="cpxbcq" data-audio-id="cpxbcq"><span class="header-section-number">9.4</span> The Choreography of an Encounter</h2>
+<p data-block-id="9xf7zf" data-audio-id="9xf7zf">Beneath the broad station-based patterns sits a set of specific, teachable mechanics — the actual sequence of moves that made up a polite eighteenth-century social encounter, worth rehearsing the same way you'd rehearse a period bow or a curtsy.</p>
+<p data-block-id="ymijfv"><span class="audio-chunk" data-audio-id="f1n3mh"><strong>Invitations</strong> were handwritten, formal, and steeped in hierarchy: a person of lower station did not initiate an invitation upward unless already invited to do so, and a delayed reply to any invitation was itself considered a discourtesy. <strong>Greetings</strong> reflected a person's entire upbringing in a single gesture — a deep bow or curtsy for a social superior, a slighter inclination toward an equal — and the words that followed a greeting were rarely just "hello": inquiries after a person's family, health, and even the weather (a genuinely practical concern in an agricultural society) were the expected content of an opening exchange, not filler. <strong>Farewells</strong></span><span class="audio-chunk" data-audio-id="1o4q5x"> were their own small ritual, too: one did not simply leave a gathering, but made compliments and offered thanks before departing, a deliberate close that mattered as much as the greeting that opened the visit.</span></p>
+<div class="note" data-block-id="y9e5qa" data-audio-id="y9e5qa">
+<blockquote>
+<p>A specific, easy-to-get-wrong detail: a handshake was not the general eighteenth-century greeting it is today. Regular hand-shaking among the free population was mainly a Quaker custom; documented instances of other Americans shaking hands were notable enough that contemporaries sometimes remarked on them in writing precisely because the gesture wasn't routine. Daniel Shippey, who has portrayed George Washington professionally for close to two decades, is candid that he shakes hands with guests far more than Washington actually would have — a deliberate departure from strict accuracy, made because unmodified eighteenth-century reserve reads to a modern guest as coldness rather than dignity. He's pointed in his criticism of interpreters who lean the other way and mistake that coldness for authenticity, up to and including making children cry: teaching nothing beyond the interpreter's own commitment to the bit isn't a mark of accuracy, it's a failure to reach the guest at all — the same test this book's introduction asks you to apply everywhere else.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+</blockquote>
+</div>
+<div class="tip" data-block-id="2c9br3" data-audio-id="2c9br3">
+<blockquote>
+<p>These three moves — invitation, greeting, farewell — are compact enough to rehearse as a set, the same way <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a> recommends drilling any other period skill. A persona who has genuinely practiced the physical bow or curtsy that belongs to her station, and has two or three ready lines for each of these three moments, will read as far more convincing than one relying on vocabulary alone.</p>
+</blockquote>
+</div>
+<h2 data-number="9.5" id="conversation-as-reciprocal-exchange-not-interrogation" data-block-id="fp9lsb" data-audio-id="fp9lsb"><span class="header-section-number">9.5</span> Conversation as Reciprocal Exchange, Not Interrogation</h2>
+<p data-block-id="wd0ckd" data-audio-id="wd0ckd">New interpreters sometimes treat guest conversation as a question-and-answer exchange — a guest asks, the persona answers — but this is closer to a modern interview format than to how educated eighteenth-century conversation actually worked. Genteel conversation was expected to be reciprocal: a remark invited a matching remark back, wit was prized, and a well-turned response to even a mild insult or complaint was expected to redirect the exchange gracefully rather than simply deflect or absorb it. A complaint delivered without any such grace — a flat refusal, a blunt correction — read as a real social failure regardless of how factually correct it was.</p>
+<p data-block-id="m7e8r3"><span class="audio-chunk" data-audio-id="ew0s17">A concrete, everyday example: told bluntly, "you've made a fine mess of that," a period speaker skilled in this kind of exchange might answer, "this is precisely why I have always taken such care to avoid your kind of success" — turning the jab back as a compliment rather than either accepting the insult meekly or firing one back in kind. The exchange ends with both parties amused rather than one party humiliated, which was very much the point. </span><span class="audio-chunk" data-audio-id="i2m87r">This same instinct — meeting a complaint or a demand with a graceful reframing rather than a flat response — extends to ordinary domestic moments too: asked to fix something at an inconvenient time, a period-minded response might run "ah, you are doing me a favor, relieving me from this present drudgery" rather than visible irritation.</span></p>
+<div class="tip" data-block-id="hkxl6j" data-audio-id="hkxl6j">
+<blockquote>
+<p>This technique connects directly to the register work in <a href="4.html#finding-your-character's-voice" class="book-link">Chapter 4. Finding Your Character's Voice</a>: the <em>content</em> of a graceful reframing matters less than the specific vocabulary and construction your persona's station gives her to make it. A gentry lady, a middling tradesman's wife, and a laborer would all reach for a very different specific phrasing to accomplish the same reframing move.</p>
+</blockquote>
+</div>
+<h2 data-number="9.6" id="tavern-and-salon-hospitality-as-political-influence" data-block-id="andian" data-audio-id="andian"><span class="header-section-number">9.6</span> Tavern and Salon: Hospitality as Political Influence</h2>
+<p data-block-id="ninw4r" data-audio-id="ninw4r">Two hospitality settings deserve special attention because they worked in almost opposite ways. In a <strong>tavern</strong>, hospitality was purchased outright, and taverns functioned as genuinely open social hubs — news, politics, and business circulated there across station lines in a way that was unusual for the period, since a farmer, a lawyer, and a tradesman might all find themselves at the same table. In a <strong>home</strong>, by contrast, hospitality was reciprocal rather than paid — returned through future visits, invitations, and small gifts — and access to a private parlor or salon was selective, curated by a host who controlled the guest list, the seating, and the flow of conversation.</p>
+<p data-block-id="vzohfn"><span class="audio-chunk" data-audio-id="nn2pbu">That second setting mattered enormously as a source of political influence for women who had no access to formal political power. <strong>Elizabeth Willing Powel</strong></span><span class="audio-chunk" data-audio-id="br75l1">, wife of Philadelphia mayor Samuel Powel, ran exactly this kind of salon out of their Philadelphia home, and George Washington was among its regular guests; she is remembered today as one of the era's sharpest political minds precisely because she exercised that mind through hospitality rather than through any office she could not legally hold.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> A man might debate loudly in a tavern or a legislative chamber, but the more candid version of the same conversation often continued afterward in a drawing room like Powel's — a setting where a hostess's presence changed both the tone of the conversation and who got to participate in it. </span><span class="audio-chunk" data-audio-id="mjsk3i">A raised eyebrow at an intemperate remark, a change of subject deliberately introduced, a compliment paid at exactly the right moment — all of it counted as real political action inside a system that denied women the vote or public office.</span></p>
+<div class="note" data-block-id="yu9xmn" data-audio-id="yu9xmn">
+<blockquote>
+<p>This is worth remembering for any female persona of standing, not just one explicitly modeled on a documented political hostess: an invitation extended or withheld, a seat offered or not offered, was itself a meaningful social statement your persona could make. Refusing hospitality — declining to receive a particular guest, or excluding them from an invitation — could carry as much weight as a spoken political opinion, especially in a period when families were frequently and visibly divided between patriot and loyalist sympathies.</p>
+</blockquote>
+</div>
+<p data-block-id="0hmzcr" data-audio-id="0hmzcr"><strong>Toasts</strong> were the ritual center of both settings, and they carried more social weight than a modern equivalent might suggest. Raising a glass to a toast was itself a form of assent — joining the speaker in a shared thought or allegiance — which is why formal celebratory dinners after the war commonly ran to thirteen separate toasts, one for each state, each followed by its own round of drinking.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a> A toast could be brief or lengthy, but it was expected to be witty or genuinely felt rather than perfunctory, and who gave a toast, to whom, and in what order was itself a small display of social standing.</p>
+<h2 data-number="9.7" id="applying-this-in-the-field" data-block-id="s7m8c3" data-audio-id="s7m8c3"><span class="header-section-number">9.7</span> Applying This in the Field</h2>
+<p data-block-id="i843xi"><span class="audio-chunk" data-audio-id="ykrdl9">All of this translates directly into technique you can use with a real guest. </span><span class="audio-chunk" data-audio-id="oalsec">Jen Tousey, whose lecture this chapter draws on, frames a first-person interaction as a "thirty-second commercial": most guests do not want an extended lecture, but they will engage further if your first thirty seconds makes them feel genuinely welcomed and gives them one clear, specific thing to react to.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a> Treating every guest interaction as an act of hospitality — a greeting first, an invitation to linger second, information only after that — puts the guest in the position of an invited visitor rather than a student being tested, which dovetails directly with the opening techniques in <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> and the group-engagement techniques in <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a>.</span></p>
+<p data-block-id="vizbpw" data-audio-id="vizbpw">A few worked examples, adaptable to your own persona's station and voice:</p>
+<ul>
+<li data-block-id="257m6u" data-audio-id="257m6u"><strong>Greeting a social superior:</strong> "Madam, you're most welcome. I trust the day finds you in good health."</li>
+<li data-block-id="nsu5mf" data-audio-id="nsu5mf"><strong>Greeting from a lower station:</strong> "I thank you, madam. The morning is vastly improved by your kind reception."</li>
+<li data-block-id="hcxsoy" data-audio-id="hcxsoy"><strong>Extending an invitation:</strong> "Sir, if it pleases you, I would be honored by your company for tea this Thursday at four."</li>
+<li data-block-id="hz4ncx" data-audio-id="hz4ncx"><strong>Accepting an invitation:</strong> "The honor is entirely mine. I accept with gratitude and shall attend at the appointed hour."</li>
+<li data-block-id="z2uuco" data-audio-id="z2uuco"><strong>Declining an invitation gracefully:</strong> "I am deeply obliged by your kindness. Regrettably, a prior engagement prevents my attendance, though I remain your humble servant."</li>
+<li data-block-id="2mbtkm" data-audio-id="2mbtkm"><strong>A polite refusal of an offered refreshment:</strong> "You are most generous, but I must decline for the moment — yet I thank you sincerely for your courtesy."</li>
+</ul>
+<div class="note" data-block-id="8jepky" data-audio-id="8jepky">
+<blockquote>
+<p>Notice how much longer each of these is than its modern equivalent — "sorry, can't make it" versus an entire sentence of obligation and gratitude. That length is not padding; it was doing real social work, reassuring the other party that a decline carried no offense. A guest doesn't need to memorize the vocabulary to feel the difference between a modern "no thanks" and a period refusal like this one — and that felt difference is exactly the kind of small, concrete detail that makes an interaction memorable.</p>
+</blockquote>
+</div>
+<p data-block-id="7yxr7t" data-audio-id="7yxr7t">Courtship etiquette deserves a brief mention here for the same reason: it followed the identical principle of subtlety over declaration that governs the rest of this chapter. A lingering glance, an indirect compliment on a person's conversation rather than their appearance, and a careful reading of exactly how far a friendly exchange could go before crossing into impropriety were all part of the same broader skill this chapter has been describing — reading and working within an unspoken social code — rather than a separate subject entirely.</p>
+<div class="caution" data-block-id="ypuzes" data-audio-id="ypuzes">
+<blockquote>
+<p>None of this hospitality vocabulary is meant to be delivered as memorized filler. Match it to your specific persona's station, voice work from <a href="4.html#finding-your-character's-voice" class="book-link">Chapter 4. Finding Your Character's Voice</a>, and the actual guest standing in front of you — an eager child and a skeptical adult expert, covered in <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a>, do not want the same thirty-second welcome.</p>
+</blockquote>
+</div>
+<p data-block-id="ira6a8" data-audio-id="ira6a8">With voice, station, daily task, and now the specific language of welcome and etiquette established, the next chapter turns to the moment all of this preparation is actually tested: the unscripted, unpredictable encounter with a real guest in front of you.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>This chapter draws on a guest lecture, "The Art of Hospitality," given by Jen Tousey as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>George Washington's Mount Vernon maintains a <a href="https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/the-rules-of-civility-and-decent-behaviour">Digital Encyclopedia article on the <em>Rules of Civility and Decent Behaviour</em></a>, including its French Jesuit origins and Washington's own copying of the text as a young man.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Daniel Shippey, who portrays George Washington at Mount Vernon and nationally, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>George Washington's Mount Vernon maintains a <a href="https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/elizabeth-willing-powel">Digital Encyclopedia article on Elizabeth Willing Powel</a>, including her Philadelphia salon and her documented friendship and correspondence with George Washington.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>George Washington's Mount Vernon's <a href="https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/toasting">Digital Encyclopedia article on toasting</a> covers the era's toasting customs, including the postwar tradition of thirteen toasts at formal celebratory dinners, one for each state.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>This chapter draws on a guest lecture, "The Art of Hospitality," given by Jen Tousey as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"jtgw7w","src":"/audio/interpretation/jtgw7w.mp3"},{"id":"te0tlk","src":"/audio/interpretation/te0tlk.mp3"},{"id":"nkga0s","src":"/audio/interpretation/nkga0s.mp3"},{"id":"7cbj3w","src":"/audio/interpretation/7cbj3w.mp3"},{"id":"ao8835","src":"/audio/interpretation/ao8835.mp3"},{"id":"o4kxua","src":"/audio/interpretation/o4kxua.mp3"},{"id":"jpbbuw","src":"/audio/interpretation/jpbbuw.mp3"},{"id":"3etf2y","src":"/audio/interpretation/3etf2y.mp3"},{"id":"uf91sc","src":"/audio/interpretation/uf91sc.mp3"},{"id":"v00a4l","src":"/audio/interpretation/v00a4l.mp3"},{"id":"nwegfp","src":"/audio/interpretation/nwegfp.mp3"},{"id":"e11pun","src":"/audio/interpretation/e11pun.mp3"},{"id":"xjuegc","src":"/audio/interpretation/xjuegc.mp3"},{"id":"9ppn4u","src":"/audio/interpretation/9ppn4u.mp3"},{"id":"wijasj","src":"/audio/interpretation/wijasj.mp3"},{"id":"nvcw3m","src":"/audio/interpretation/nvcw3m.mp3"},{"id":"g9gizf","src":"/audio/interpretation/g9gizf.mp3"},{"id":"v9w2e4","src":"/audio/interpretation/v9w2e4.mp3"},{"id":"5npyj5","src":"/audio/interpretation/5npyj5.mp3"},{"id":"cpxbcq","src":"/audio/interpretation/cpxbcq.mp3"},{"id":"9xf7zf","src":"/audio/interpretation/9xf7zf.mp3"},{"id":"f1n3mh","src":"/audio/interpretation/f1n3mh.mp3"},{"id":"1o4q5x","src":"/audio/interpretation/1o4q5x.mp3"},{"id":"y9e5qa","src":"/audio/interpretation/y9e5qa.mp3"},{"id":"2c9br3","src":"/audio/interpretation/2c9br3.mp3"},{"id":"fp9lsb","src":"/audio/interpretation/fp9lsb.mp3"},{"id":"wd0ckd","src":"/audio/interpretation/wd0ckd.mp3"},{"id":"ew0s17","src":"/audio/interpretation/ew0s17.mp3"},{"id":"i2m87r","src":"/audio/interpretation/i2m87r.mp3"},{"id":"hkxl6j","src":"/audio/interpretation/hkxl6j.mp3"},{"id":"andian","src":"/audio/interpretation/andian.mp3"},{"id":"ninw4r","src":"/audio/interpretation/ninw4r.mp3"},{"id":"nn2pbu","src":"/audio/interpretation/nn2pbu.mp3"},{"id":"br75l1","src":"/audio/interpretation/br75l1.mp3"},{"id":"mjsk3i","src":"/audio/interpretation/mjsk3i.mp3"},{"id":"yu9xmn","src":"/audio/interpretation/yu9xmn.mp3"},{"id":"0hmzcr","src":"/audio/interpretation/0hmzcr.mp3"},{"id":"s7m8c3","src":"/audio/interpretation/s7m8c3.mp3"},{"id":"ykrdl9","src":"/audio/interpretation/ykrdl9.mp3"},{"id":"oalsec","src":"/audio/interpretation/oalsec.mp3"},{"id":"vizbpw","src":"/audio/interpretation/vizbpw.mp3"},{"id":"257m6u","src":"/audio/interpretation/257m6u.mp3"},{"id":"nsu5mf","src":"/audio/interpretation/nsu5mf.mp3"},{"id":"hcxsoy","src":"/audio/interpretation/hcxsoy.mp3"},{"id":"hz4ncx","src":"/audio/interpretation/hz4ncx.mp3"},{"id":"z2uuco","src":"/audio/interpretation/z2uuco.mp3"},{"id":"2mbtkm","src":"/audio/interpretation/2mbtkm.mp3"},{"id":"8jepky","src":"/audio/interpretation/8jepky.mp3"},{"id":"7yxr7t","src":"/audio/interpretation/7yxr7t.mp3"},{"id":"ypuzes","src":"/audio/interpretation/ypuzes.mp3"},{"id":"ira6a8","src":"/audio/interpretation/ira6a8.mp3"}]</script></div>
+</div>
+</body>
+</html>

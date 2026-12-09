@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Finding and Evaluating Your Sources</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="hmrjzp" data-audio-id="hmrjzp">Chapter 3: Finding and Evaluating Your Sources</h1><div class="learning" data-block-id="f5ig8v" data-audio-id="f5ig8v">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Distinguish primary from secondary sources and explain why both matter to a credible interpretation.</li>
+<li>Evaluate the credibility of written and pictorial sources, including recognizing circular citation and the difference between satirical, documentary, and later allegorical imagery.</li>
+<li>Apply a set of do's and don'ts for using source material responsibly within a persona's specific time, place, and context.</li>
+<li>Build a personal toolkit of free and low-cost tools for finding primary and secondary material.</li>
+<li>Incorporate source material directly into an interpretation, and respond honestly when a guest's question outruns the documented record.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="f7ojn7" data-audio-id="f7ojn7">Chapter 2 already leaned on primary sources — a probate inventory here, a runaway notice there — to build Ann from a generic type into a specific, defensible person. This chapter steps back and makes that method explicit: what a primary source actually is, how it differs from a secondary one, how to tell a credible source from an unreliable one, where to find both without a research budget, and how to actually put them in front of a guest once you have them.</p>
+<h2 data-number="3.1" id="primary-and-secondary-sources-and-why-both-matter" data-block-id="h6vdgn" data-audio-id="h6vdgn"><span class="header-section-number">3.1</span> Primary and Secondary Sources, and Why Both Matter</h2>
+<p data-block-id="gq30lk" data-audio-id="gq30lk">A primary source is created by someone with direct experience of, or involvement in, a historical event: a diary, a letter, a court deposition, a period print or illustration — photographs obviously aren't available for the eighteenth century, but woodcuts, engravings, and paintings fill much of that role. A secondary source is predicated on primary sources and offers analysis, interpretation, or context built from them: a monograph built around a thesis, a peer-reviewed journal article, a museum's own exhibit research. Start with secondary sources for the framework, then use primary sources to make a persona, an object, or a claim specific rather than generic — the same order Chapter 2 already recommended for building a biography.</p>
+<p data-block-id="nol118" data-audio-id="nol118">This applies regardless of method. Most of this book is written for first-person interpretation specifically, but the guidance in this chapter comes from Alex Robb, a history interpretive specialist who works primarily in <em>third</em> person, in full period dress, at Washington Crossing Historic Park — and his point stands for either approach: good sourcing is what separates a real educator from someone coasting on the excuse that "the public doesn't know any better." That phrase gets used, consciously or not, to justify skipping the research a guest can't personally check. It's a comfortable excuse, and it's also a betrayal of the actual job.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<div class="note" data-block-id="cfpbb5" data-audio-id="cfpbb5">
+<blockquote>
+<p>Primary and secondary sources do more than provide facts to recite. They let you visualize a historical landscape that no longer exists, connect to real people through their own patterns of speech and complaint, and build the kind of durable trust with a guest that a vague, unsourced impression never earns — whether that guest ever checks a single citation or not.</p>
+</blockquote>
+</div>
+<h2 data-number="3.2" id="evaluating-what-you-find" data-block-id="0fu2yk" data-audio-id="0fu2yk"><span class="header-section-number">3.2</span> Evaluating What You Find</h2>
+<p data-block-id="uj5mty" data-audio-id="uj5mty">Not every source that looks credible is. A few specific failure modes are worth learning to spot:</p>
+<ul>
+<li data-block-id="y7tz85"><span class="audio-chunk" data-audio-id="g0e2f1"><strong>Circular citation.</strong> A secondary source's bibliography is one of the fastest ways to judge it — but only if you actually check where its citations lead. Nineteenth-century popular histories in particular are full of citations that look legitimate but, traced far enough, refer only to <em>other</em> nineteenth-century secondary accounts, never bottoming out in an actual primary source. A forthcoming reassessment of the crossing of the Delaware has reportedly found exactly this pattern in a large share of the received popular narrative — citations chasing each other in a circle rather than grounding in anything a reader could independently verify. </span><span class="audio-chunk" data-audio-id="aoo2ho">The fix is simple but has no shortcut: follow the citation trail all the way down, and be suspicious of any claim that keeps citing other people's retellings rather than an original document.</span></li>
+<li data-block-id="6ybik8" data-audio-id="6ybik8"><strong>Modern secondary scholarship</strong> is comparatively easy to vet: check whether it's peer-reviewed, and lean on museum- and institution-run recommended-reading lists and book reviews — the Museum of the American Revolution and the <em>Journal of the American Revolution</em> both maintain exactly this kind of vetted, regularly updated guidance, not just for the Revolution specifically but for eighteenth-century social history generally.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></li>
+<li data-block-id="mmbm0h"><span class="audio-chunk" data-audio-id="3kshre"><strong>Pictorial sources are harder to evaluate than written ones</strong>, because they usually arrive with none of the context a title page or byline gives you for free. It helps to sort period images into two rough categories. Some are satirical or caricature — full of exaggeration and symbolism, meant to convey an opinion about a type of person rather than document an actual moment. A junior naval officer posed daintily, sword drawn, pointing at nothing in particular, is telling you what the artist thought of junior officers, not depicting something that plausibly happened on a real ship. </span><span class="audio-chunk" data-audio-id="817pqt">Others are closer to genre painting — an ordinary sailor going about an ordinary task — plausibly sketched from something the artist actually observed, without any larger point to make beyond documenting daily life. Both kinds have real value for material culture (if an artist painted it, it existed and someone was at least somewhat familiar with it), but only the second kind should be read as anything close to a literal snapshot.</span></li>
+</ul>
+<div class="caution" data-block-id="qxzpuz" data-audio-id="qxzpuz">
+<blockquote>
+<p>Watch for two further pictorial traps. First, later allegorical reinterpretation: Emanuel Leutze's famous 1851 <em>Washington Crossing the Delaware</em> was painted seventy-five years after the event it depicts, and gets a long list of physical details wrong — boat size, weather, the men's posture — while still getting the essential <em>story</em> right: an ice-choked river, men straining against it, an uncertain destination. Don't discard a source's value over inaccuracies before asking whether it's even trying to be documentary in the first place; a painting can be simultaneously wrong in its particulars and legitimate as a gateway into the real narrative.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> Second, staged "studio" art — a real but genuine risk in, for instance, nineteenth-century Western and fur-trade painting — where artists gathered authentic artifacts, brought them back to a studio, and arranged them for visual effect. The objects themselves may be real, but their pairing and attribution (which culture or nation a given item actually belonged to) often isn't trustworthy just because it appears in the painting.</p>
+</blockquote>
+</div>
+<h2 data-number="3.3" id="dos-and-donts-for-using-source-material" data-block-id="yf1zh4" data-audio-id="yf1zh4"><span class="header-section-number">3.3</span> Do's and Don'ts for Using Source Material</h2>
+<p data-block-id="bpmeo3" data-audio-id="bpmeo3"><strong>Do:</strong></p>
+<ul>
+<li data-block-id="o2nvkb" data-audio-id="o2nvkb">Use a variety of written <em>and</em> visual material rather than leaning on one type.</li>
+<li data-block-id="vhyrfy" data-audio-id="vhyrfy">Make sources accessible: let a guest actually see or handle a source (or a clear reproduction of one), rather than only paraphrasing it in speech. It's a subtle, effective way to reinforce that what you're saying is grounded in something real.</li>
+<li data-block-id="a3t0yc" data-audio-id="a3t0yc">Corroborate across multiple sources before treating a detail as representative. Chapter 2's own caution about a single runaway notice — a lead, not a conclusion — applies just as much here: don't rely on just one thing, primary or secondary, if you can find a second and a third.</li>
+</ul>
+<p data-block-id="d7t883" data-audio-id="d7t883"><strong>Don't:</strong></p>
+<ul>
+<li data-block-id="unog8r" data-audio-id="unog8r">Don't reach for sources outside your persona's actual context. If you're researching Philadelphia's maritime trades, a source about mariners in France or the Chesapeake doesn't help you, however well documented it is — the eighteenth century was genuinely global, but it was also intensely regional, and people a hundred miles apart could dress, speak, and work differently enough to matter.</li>
+<li data-block-id="jbdt2e" data-audio-id="jbdt2e">Don't resist new scholarship just because it contradicts what you already believed, unless the claim itself is genuinely outlandish. Good new research correcting old, poorly sourced assumptions is a gift to your interpretation, not a threat to it.</li>
+<li data-block-id="uerc2v" data-audio-id="uerc2v">Don't let an exception in the record become the norm in your portrayal. If something is well documented as <em>rare</em>, keep it rare in how you present it — interpreters are drawn to unusual, flashy details precisely because they're memorable, but that instinct can quietly misrepresent an entire period if indulged too often.</li>
+<li data-block-id="bh5nww" data-audio-id="bh5nww">Don't discredit a primary source over a factual error. A period letter confidently predicting an attack that never came isn't a bad source — it's direct evidence of what people actually believed in the moment, without the benefit of hindsight you have and they didn't. That's historical empathy: understanding why someone believed what they believed, not judging them by what you know now that they couldn't have.</li>
+<li data-block-id="n5v3a6" data-audio-id="n5v3a6">Don't lose your own interpretive style trying to become someone else. It's fine, even valuable, to admire another historian's or interpreter's work closely — but you'll reach guests better as a comfortable version of yourself than as an uneasy imitation of somebody you're not.</li>
+</ul>
+<h2 data-number="3.4" id="building-a-research-toolkit" data-block-id="myuhp5" data-audio-id="myuhp5"><span class="header-section-number">3.4</span> Building a Research Toolkit</h2>
+<p data-block-id="56l07b" data-audio-id="56l07b">Good sourcing doesn't require an academic's access to archives. In roughly the order worth trying:</p>
+<ul>
+<li data-block-id="6bstj0" data-audio-id="6bstj0"><strong>Networking</strong>, first and always. Fellow interpreters, local and state historical societies, and site staff at other institutions are a free, renewable source of material you'd never find searching alone — everyone doing this work has assembled their own personal library of sources around their own interests, and most are glad to share.</li>
+<li data-block-id="n0u1xa" data-audio-id="n0u1xa"><strong>Libraries and bookstores.</strong> A library points you toward older secondary scholarship; a new bookstore keeps you current with what's just been published; a used bookstore gets you both for less.</li>
+<li data-block-id="qoia5l" data-audio-id="qoia5l"><strong>Free full-text archives.</strong> <a href="https://books.google.com/">Google Books</a>, <a href="https://www.hathitrust.org/">HathiTrust</a>, <a href="https://www.gutenberg.org/">Project Gutenberg</a>, and <a href="https://archive.org/">Archive.org</a> between them host an enormous volume of out-of-print and public-domain material as scanned originals or plain text, searchable and almost always downloadable. <a href="https://founders.archives.gov/">Founders Online</a>, the National Archives' free full-text database of the Founders' papers, is powerful enough to answer oddly specific questions in seconds — a search for "chocolate" alone turns up well over a hundred mentions across the Founders' correspondence, which is a faster and more reliable start than paging through a single diary hoping to get lucky.</li>
+<li data-block-id="djz47b" data-audio-id="djz47b"><strong>Digitized period newspapers</strong>, most comprehensively through the Library of Congress's <a href="https://www.loc.gov/collections/chronicling-america">Chronicling America</a> collection — free, full-text searchable, and the fastest way to find runaway notices, shop advertisements, and shipping news for a specific place and year without leaving your desk.</li>
+<li data-block-id="914mla" data-audio-id="914mla"><strong>Low-cost used-book marketplaces</strong>, like AbeBooks and Alibris, for out-of-print monographs at a fraction of their original price, usually with free or cheap shipping.</li>
+<li data-block-id="i6h2j0" data-audio-id="i6h2j0"><strong>Scholarly search.</strong> <a href="https://www.jstor.org/">JSTOR</a>'s free tier allows up to a hundred article reads a month with nothing more than an email address — not comprehensive, but a strong first stop for peer-reviewed treatment of a specific trade, topic, or region. <a href="https://scholar.google.com/">Google Scholar</a> is a faster, if less curated, way to see what's been published on a topic at all before deciding what's worth chasing down through JSTOR or a library.</li>
+<li data-block-id="5sbqc8" data-audio-id="5sbqc8"><strong>Subject-specific specialized archives.</strong> Almost any narrow enough subject has one: interpreters working naval or maritime personas, for instance, have a dedicated home in ibiblio's <a href="https://ibiblio.org/anrs/ndar.html">Naval Documents of the American Revolution</a> collection. Finding the specialized archive for your own persona's trade or region is usually a matter of asking around (see networking, above) rather than guessing at a search engine.</li>
+<li data-block-id="42w06r" data-audio-id="42w06r"><strong>Museum online collections</strong>, many of which pair a searchable object database with an art historian's own contextualizing notes and close-up images — genuinely useful for material culture research without ever leaving your desk (see <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a> for more on reading objects this way).</li>
+<li data-block-id="a4r6tk" data-audio-id="a4r6tk"><strong>Social media, used deliberately.</strong> Museum- and site-run Pinterest boards are a fast way to find close-up images of clothing, objects, and art organized by topic or artist. Long-form YouTube channels can go deeper than a blog post — <a href="https://www.youtube.com/@townsends">Townsends</a>' Friday deep-dives are a good example, walking through a single topic with period paintings and objects at some length, with the same caveat Chapter 14 already applies to Townsends generally: useful and often excellent, but one channel's take, not a vetted consensus. A handful of podcasts focused on the Revolution and eighteenth-century life round this out well.</li>
+</ul>
+<div class="note" data-block-id="8qqpk5" data-audio-id="8qqpk5">
+<blockquote>
+<p>A single secondary source rarely closes a research question; more often it opens several more. Robb describes preparing a program on Philadelphia's Revolutionary-era artificers — the contractors who assembled musket cartridges — starting from Robert F. Smith's <em>Manufacturing Independence</em>.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> That book explained the assembly process but not how period gunpowder was actually made, which sent him looking for sources on gunpowder specifically, which in turn raised the question of where the cartridge paper came from, and so on. Expect this. A reading list that only ever gets shorter usually means the questions have stopped, not that the research is finished.</p>
+</blockquote>
+</div>
+<div class="tip" data-block-id="m87u75" data-audio-id="m87u75">
+<blockquote>
+<p>None of this requires spare money. Interpreters are not, as a rule, a well-paid profession, and every tool on this list — networking, library cards, free-tier databases, museum sites — is free or nearly so. <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a> applies this same budget-consciousness to building a kit; it applies just as well to building a library.</p>
+</blockquote>
+</div>
+<p data-block-id="at3wkn"><span class="audio-chunk" data-audio-id="ulz2hc">One workflow habit is worth adopting before you've gathered your second source, not after your fiftieth: keep a single running document for each persona or program, with the organizing question or theme at the top, and dump every source into it as you find it — a quote, a citation, a link, a half-formed idea about how it connects. <strong>Cite as you go.</strong> Note where a quote or fact came from the moment you write it down, even if it's only an author's last name and a page number, or just the hyperlink. </span><span class="audio-chunk" data-audio-id="j1u1r5">The alternative — a genuinely great find with no record of where it came from — is a completely avoidable failure, and it is far more common than it should be; as Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, puts it, going back later to relocate a source you know you read somewhere is one of the most reliably wasted hours in this kind of research.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></span></p>
+<h2 data-number="3.5" id="bringing-sources-into-your-interpretation" data-block-id="fjs0w4" data-audio-id="fjs0w4"><span class="header-section-number">3.5</span> Bringing Sources Into Your Interpretation</h2>
+<p data-block-id="t4u511" data-audio-id="t4u511">Finding and evaluating a source is only half the job; the other half is actually putting it to work in front of a guest.</p>
+<ul>
+<li data-block-id="8eot39" data-audio-id="8eot39"><strong>Show it, don't just say it.</strong> Portraits, direct quotes, maps, period ephemera, and technical charts and tables all make a source tangible in a way that paraphrasing alone doesn't. As <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a>'s discussion of possessions as conversation already argues for objects, letting a guest look at, read, or handle the source itself does more work than describing it well.</li>
+<li data-block-id="ccsxik" data-audio-id="ccsxik"><strong>Know your audience and lead with the salient points.</strong> As an interpreter, you are — in a phrase worth keeping — an ocean of knowledge; don't drown the person standing in front of you in it. <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a> covers reading a guest's engagement level and adjusting depth accordingly in more detail; the discipline this chapter adds is specifically about source material: pick the two or three most salient points from what you know, lead with those, and let genuine curiosity pull you further rather than delivering everything you've found regardless of interest.</li>
+<li data-block-id="ospyn7" data-audio-id="ospyn7"><strong>Admit honestly what you don't know.</strong> This is different from the deflection techniques <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a> covers for a guest trying to catch you out — this is about genuine gaps in the documented record, the kind <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a>'s section on living with gaps in the record already describes. There is no shame in telling a guest that the record simply doesn't say, especially where a fire, a lost archive, or a poorly documented population has left real, permanent holes. Saying so honestly shows guests that research is ongoing and imperfect, which is itself true and worth teaching.</li>
+<li data-block-id="c4tkg9" data-audio-id="c4tkg9"><strong>Work on retention deliberately.</strong> A short, vivid source is easy to remember; a long memoir or an unfamiliar trade's technical detail takes repeated exposure before it becomes something you can produce on demand. Reread a favorite primary source periodically — each pass tends to surface something you missed or had let slip. And the single most reliable trick: build the source material directly into your kit rather than trying to hold all of it in memory. A quote on a card, a period image in a folder, an object with a documented history sitting on your table — once it's physically there with you, you no longer have to worry about remembering to bring it up.</li>
+</ul>
+<h2 data-number="3.6" id="a-practice-exercise-countering-a-myth" data-block-id="8i0jun" data-audio-id="8i0jun"><span class="header-section-number">3.6</span> A Practice Exercise: Countering a Myth</h2>
+<p data-block-id="ybo4i6" data-audio-id="ybo4i6">A good way to drill all of this at once, alone or with a colleague: pick a popular misconception about the eighteenth century — broad ("everyone died young") or specific to your own persona or site. Find a combination of primary and secondary sources that actually refutes it. Then practice delivering a gentle, non-condescending correction, in character or in third person, using what you found. The goal isn't to make a guest feel foolish for holding a common misconception; it's to replace it with something more accurate without squashing the curiosity that got them talking to you in the first place.</p>
+<p data-block-id="e31n8a" data-audio-id="e31n8a">With a working method for finding and trusting your sources in hand, the next chapter turns to what you do with them once you open your mouth: <a href="4.html#finding-your-character's-voice" class="book-link">Chapter 4. Finding Your Character's Voice</a>.</p>
+<hr>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Alex Robb, history interpretive specialist at Washington Crossing Historic Park (Bucks County, PA), <a href="https://docs.google.com/presentation/d/1vswMCiU7iKQI5jhx0oW5e0Zyx8OpwV_LhmUH00IFfdY/edit?usp=sharing">"Primary and Secondary Sources" workshop presentation</a>, given as part of the same workshop series described in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>The <a href="https://allthingsliberty.com/">Journal of the American Revolution</a>, also cited in <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a> and <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>, and the <a href="https://www.amrevmuseum.org/">Museum of the American Revolution</a>, both publish ongoing book reviews and recommended reading well beyond military history specifically.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Emanuel Leutze's <a href="https://www.metmuseum.org/art/collection/search/11417"><em>Washington Crossing the Delaware</em></a> (1851) is in the Metropolitan Museum of Art's collection, whose own catalog entry discusses the painting's well-documented inaccuracies alongside its status as an enduring, allegorical image of the event.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Robert F. Smith, <a href="https://www.westholmepublishing.com/book/manufacturing-independence-robert-f-smith/"><em>Manufacturing Independence: Industrial Innovation in the Quartermaster's Department during the American Revolution</em></a> (Westholme Publishing, 2016).<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"hmrjzp","src":"/audio/interpretation/hmrjzp.mp3"},{"id":"f5ig8v","src":"/audio/interpretation/f5ig8v.mp3"},{"id":"f7ojn7","src":"/audio/interpretation/f7ojn7.mp3"},{"id":"h6vdgn","src":"/audio/interpretation/h6vdgn.mp3"},{"id":"gq30lk","src":"/audio/interpretation/gq30lk.mp3"},{"id":"nol118","src":"/audio/interpretation/nol118.mp3"},{"id":"cfpbb5","src":"/audio/interpretation/cfpbb5.mp3"},{"id":"0fu2yk","src":"/audio/interpretation/0fu2yk.mp3"},{"id":"uj5mty","src":"/audio/interpretation/uj5mty.mp3"},{"id":"g0e2f1","src":"/audio/interpretation/g0e2f1.mp3"},{"id":"aoo2ho","src":"/audio/interpretation/aoo2ho.mp3"},{"id":"6ybik8","src":"/audio/interpretation/6ybik8.mp3"},{"id":"3kshre","src":"/audio/interpretation/3kshre.mp3"},{"id":"817pqt","src":"/audio/interpretation/817pqt.mp3"},{"id":"qxzpuz","src":"/audio/interpretation/qxzpuz.mp3"},{"id":"yf1zh4","src":"/audio/interpretation/yf1zh4.mp3"},{"id":"bpmeo3","src":"/audio/interpretation/bpmeo3.mp3"},{"id":"o2nvkb","src":"/audio/interpretation/o2nvkb.mp3"},{"id":"vhyrfy","src":"/audio/interpretation/vhyrfy.mp3"},{"id":"a3t0yc","src":"/audio/interpretation/a3t0yc.mp3"},{"id":"d7t883","src":"/audio/interpretation/d7t883.mp3"},{"id":"unog8r","src":"/audio/interpretation/unog8r.mp3"},{"id":"jbdt2e","src":"/audio/interpretation/jbdt2e.mp3"},{"id":"uerc2v","src":"/audio/interpretation/uerc2v.mp3"},{"id":"bh5nww","src":"/audio/interpretation/bh5nww.mp3"},{"id":"n5v3a6","src":"/audio/interpretation/n5v3a6.mp3"},{"id":"myuhp5","src":"/audio/interpretation/myuhp5.mp3"},{"id":"56l07b","src":"/audio/interpretation/56l07b.mp3"},{"id":"6bstj0","src":"/audio/interpretation/6bstj0.mp3"},{"id":"n0u1xa","src":"/audio/interpretation/n0u1xa.mp3"},{"id":"qoia5l","src":"/audio/interpretation/qoia5l.mp3"},{"id":"djz47b","src":"/audio/interpretation/djz47b.mp3"},{"id":"914mla","src":"/audio/interpretation/914mla.mp3"},{"id":"i6h2j0","src":"/audio/interpretation/i6h2j0.mp3"},{"id":"5sbqc8","src":"/audio/interpretation/5sbqc8.mp3"},{"id":"42w06r","src":"/audio/interpretation/42w06r.mp3"},{"id":"a4r6tk","src":"/audio/interpretation/a4r6tk.mp3"},{"id":"8qqpk5","src":"/audio/interpretation/8qqpk5.mp3"},{"id":"m87u75","src":"/audio/interpretation/m87u75.mp3"},{"id":"ulz2hc","src":"/audio/interpretation/ulz2hc.mp3"},{"id":"j1u1r5","src":"/audio/interpretation/j1u1r5.mp3"},{"id":"fjs0w4","src":"/audio/interpretation/fjs0w4.mp3"},{"id":"t4u511","src":"/audio/interpretation/t4u511.mp3"},{"id":"8eot39","src":"/audio/interpretation/8eot39.mp3"},{"id":"ccsxik","src":"/audio/interpretation/ccsxik.mp3"},{"id":"ospyn7","src":"/audio/interpretation/ospyn7.mp3"},{"id":"c4tkg9","src":"/audio/interpretation/c4tkg9.mp3"},{"id":"8i0jun","src":"/audio/interpretation/8i0jun.mp3"},{"id":"ybo4i6","src":"/audio/interpretation/ybo4i6.mp3"},{"id":"e31n8a","src":"/audio/interpretation/e31n8a.mp3"}]</script></div>
+</div>
+</body>
+</html>

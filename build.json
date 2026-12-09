@@ -1,0 +1,16 @@
+{
+  "build": "1.0.0",
+  "pandoc": "3.14",
+  "builtAt": "2026-12-09T00:04:23.745Z",
+  "slug": "interpretation",
+  "target": "availabooks",
+  "repository": "availabooks/interpretation",
+  "commit": "35f265264b12e328d1418f7455a3cb5835d1415e",
+  "catalog": {
+    "title": "An Introduction to First-Person History Interpretation",
+    "authors": [
+      "Gove Allen"
+    ],
+    "chapters": 16
+  }
+}

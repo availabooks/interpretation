@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Rehearsal, Feedback, and Building Your Impression</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="3u0gsn" data-audio-id="3u0gsn">Chapter 13: Rehearsal, Feedback, and Building Your Impression</h1><div class="learning" data-block-id="4824t0" data-audio-id="4824t0">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Consolidate persona, voice, material culture, and task into one rehearsable reference.</li>
+<li>Run structured practice drills — solo and with colleagues — that build improvisation fluency under realistic pressure.</li>
+<li>Use feedback from colleagues, mentors, and self-review to identify and correct specific weaknesses in a portrayal.</li>
+<li>Build a sustainable long-term practice for developing a persona well beyond its first outing.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="52ldq1" data-audio-id="52ldq1">Every chapter before this one handed you raw material — a persona, a voice, a wardrobe, a task, and a set of techniques for the moments you can't script. This chapter is about turning all of it into something you can actually perform, reliably, on a day when you're tired, the weather is bad, and a guest asks the one question you didn't expect.</p>
+<h2 data-number="13.1" id="build-an-impression-sheet" data-block-id="hqg7tf" data-audio-id="hqg7tf"><span class="header-section-number">13.1</span> Build an Impression Sheet</h2>
+<p data-block-id="ugj3wl" data-audio-id="ugj3wl">Consolidate everything from Chapters 2 through 8 into a single reference document — your <strong>impression sheet</strong> — short enough to review in the few minutes before you step into character:</p>
+<ol type="1">
+<li data-block-id="u4yaty" data-audio-id="u4yaty"><strong>Persona summary.</strong> Name, age, station, trade, one sentence on family, one current worry appropriate to this week's portrayed date.</li>
+<li data-block-id="g495yy" data-audio-id="g495yy"><strong>Voice feature sheet.</strong> Four or five specific habits from <a href="4.html#finding-your-character's-voice" class="book-link">Chapter 4. Finding Your Character's Voice</a> — a greeting, a grammatical habit, a vocabulary tic, a proverb in reserve.</li>
+<li data-block-id="tqtkem" data-audio-id="tqtkem"><strong>Material anchor.</strong> Two or three possessions you can discuss in real depth, per <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a>.</li>
+<li data-block-id="qr78zx" data-audio-id="qr78zx"><strong>Task for the day.</strong> What you're doing with your hands, per <a href="7.html#daily-rhythms-and-domestic-tradecraft" class="book-link">Chapter 7. Daily Rhythms and Domestic Tradecraft</a>, and what it connects to.</li>
+<li data-block-id="8mdfsz" data-audio-id="8mdfsz"><strong>Three prepared positions.</strong> Your persona's real, defensible stance on politics, on station and bondage (see <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>), and on one topic specific to his trade or region.</li>
+<li data-block-id="iqdo80" data-audio-id="iqdo80"><strong>One opening question.</strong> From <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> — something guests can answer with an opinion, no historical knowledge required.</li>
+</ol>
+<p data-block-id="7dsx8q" data-audio-id="7dsx8q">For Ann, the Piedmont tenant farmer's wife built across earlier chapters, a filled-in impression sheet might read: <em>Ann, 29, tenant farmer's wife, three living children; anxious this week about the corn and the rent. Voice: greets with "well met," says "you was," uses "mighty" as an intensifier, keeps one proverb about hard work in reserve. Material anchor: her spinning wheel, a mended petticoat she can describe the dye and repair history of. Task today: carding wool ahead of the evening's spinning. Positions: cautiously Anglican but curious about the new Baptist preacher; no opinion worth stating on independence beyond weariness at the talk of it; strong opinion that a tenant who doesn't pay his debts shames the whole neighborhood. Opening question: "Tell me true, do you think a hard year excuses a man his debts, or does a debt owed stay owed regardless?"</em></p>
+<div class="tip" data-block-id="7okm9m" data-audio-id="7okm9m">
+<blockquote>
+<p>Write this down and actually keep it with you — in a pocket, taped inside a toolbox, wherever you'll genuinely glance at it. The value isn't in memorizing it perfectly; it's in the fact that writing it forces the same specificity this whole book has argued for from the first chapter.</p>
+</blockquote>
+</div>
+<h2 data-number="13.2" id="the-segments-method" data-block-id="za6qmx" data-audio-id="za6qmx"><span class="header-section-number">13.2</span> The Segments Method</h2>
+<p data-block-id="e9g2w6"><span class="audio-chunk" data-audio-id="dy0fb6">An impression sheet organizes <em>what</em> you know; the segments method, described by Noah Lewis, organizes it for a problem the sheet alone doesn't solve — being asked, with no warning, to fill five minutes or forty-five. Rather than a single fixed-length script, Lewis builds his presentation as a set of small, self-contained pieces — a segment on the musket, one on period manners and why his character bows, one on how often his character bathes — each usable on its own or in combination with any of the others. </span><span class="audio-chunk" data-audio-id="h7mlkw">Presenting to a school group for ten minutes and a workshop audience for an hour draws from the same set of segments; only how many he uses, and in what order, changes.</span></p>
+<p data-block-id="wzwcex"><span class="audio-chunk" data-audio-id="xwlpzo">This works because each segment is genuinely self-contained: it doesn't depend on what came immediately before it, so dropping one, adding one, or reordering them on the fly doesn't leave a visible seam. It also gives you somewhere to go when you're reading an audience mid-presentation — a segment that isn't landing can be set aside for a different one, using exactly the same instinct as the "off-ramps" described in <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a>, except built from your own prepared material rather than improvised in the moment. </span><span class="audio-chunk" data-audio-id="vrgvtj">Building this kind of repertoire is a long-term project rather than a one-time task: treat every new piece of research, every successful ad-lib, and every guest's unexpected question as a candidate for a new segment to add to the set.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></span></p>
+<p data-block-id="dtt2dm"><span class="audio-chunk" data-audio-id="3ev5tl">Which segments to actually build, out of everything your research has turned up, is its own decision, and it's worth naming the filter directly. After gathering sources for a given program — an anniversary event, a themed month, an assigned ribbon-cutting — look deliberately for the specific, human throughline in your persona's documented experience that will land with a modern guest regardless of how different the surrounding language, clothes, or politics are: a grief, a spouse's long absence, a child lost, the particular jitters of a first day in a new home. </span><span class="audio-chunk" data-audio-id="x8lr0h">Call it <strong>Relevancy</strong> — a term Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, uses for exactly this — with the capital R doing real work — it's the difference between a program that dutifully recites everything your research uncovered and one that keeps guests because it found the one thread in that research that guests can actually feel from the inside. It's also the discipline that tells you what to leave out: not everything you found belongs in this segment set, and material that doesn't serve this program's Relevancy is usually better saved for a different one than forced in because it's interesting on its own.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></span></p>
+<p data-block-id="q3yrsl" data-audio-id="q3yrsl">Everything in this chapter assumes you're drilling on your own or with colleagues, but it's worth knowing that formal acting and improv training exists and pays off, rather than treating this book's drills as the whole of the craft. Nat Lasley regrets not seeking that training until years into his own career, and specifically recommends two starting points: Sanford Meisner's foundational text (written with Dennis Longwell), <em>Sanford Meisner on Acting</em>, for discipline and genuine moment-to-moment truthfulness rather than an intellectualized "method"; and Jeff Wirth's <em>Interactive Acting</em>, aimed specifically at the audience-participatory techniques this kind of work actually demands. Neither replaces the drills below — think of formal training as sharpening the same instincts these drills build, not a substitute for building them.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<h2 data-number="13.3" id="drills" data-block-id="2pzues" data-audio-id="2pzues"><span class="header-section-number">13.3</span> Drills</h2>
+<p data-block-id="edtwlj" data-audio-id="edtwlj">Reading technique is not the same as being able to execute it under pressure. These drills, done regularly and ideally with a colleague, build that pressure deliberately:</p>
+<p data-block-id="n4rbeq" data-audio-id="n4rbeq"><strong>Sentence conversion.</strong> Borrowed directly from the companion language book's own practice chapter: take an ordinary modern sentence and convert it on the spot into your character's voice. Push further here by adding a <em>situational</em> twist your colleague throws in mid-sentence — "now answer as if a guest just insulted your trade" — forcing you to combine voice with an improvised emotional reaction.</p>
+<p data-block-id="3ku3rh" data-audio-id="3ku3rh"><strong>Cold-open drill.</strong> Have a colleague walk up as an unbriefed guest and ask you anything at all, with no warm-up. Practice the five-step opening from <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> from a standing start, repeatedly, until it stops feeling mechanical.</p>
+<p data-block-id="7daod9" data-audio-id="7daod9"><strong>Anachronism relay.</strong> A colleague names an anachronistic object or concept (a phone, a car, an airplane, the internet) and you respond in character, using a different technique each time — genuine confusion, a redirect through a related period concept, and a clean break-and-return per <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>. Practicing all three deliberately keeps you from defaulting to only one, which the earlier chapter warned starts to feel evasive.</p>
+<p data-block-id="byi94j" data-audio-id="byi94j"><strong>Hard-question gauntlet.</strong> Have a colleague fire the recurring hard questions from <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a> at you rapid-fire, out of order, so you practice retrieving your prepared positions under time pressure rather than only when you're expecting the question.</p>
+<p data-block-id="n71dxe" data-audio-id="n71dxe"><strong>Group-scenario role-play.</strong> Recruit two or three colleagues to act as a mixed group — one engaged, one quiet, one mildly performative — and practice the group-address and guest-reading techniques from <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a> and <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>.</p>
+<p data-block-id="rfss2p" data-audio-id="rfss2p"><strong>Task-interruption drill.</strong> Have a colleague interrupt your task mid-motion with an unrelated, difficult question, forcing you to pause, answer, and resume the physical task convincingly — practicing exactly the re-anchoring step from <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>'s clean-break method, but for an in-character interruption rather than a full break.</p>
+<div class="note" data-block-id="p94b5j" data-audio-id="p94b5j">
+<blockquote>
+<p>None of these drills require a costume or a historic site — a break room, a kitchen table, or a video call works. The value is in the repetition and the surprise, not the setting.</p>
+</blockquote>
+</div>
+<h2 data-number="13.4" id="practicing-alone" data-block-id="46vn97" data-audio-id="46vn97"><span class="header-section-number">13.4</span> Practicing Alone</h2>
+<p data-block-id="xjih2l" data-audio-id="xjih2l">A colleague sharpens these drills considerably, but a lack of one shouldn't stop you from practicing. Several of the above adapt well to solo work:</p>
+<ul>
+<li data-block-id="rhi0cs" data-audio-id="rhi0cs"><strong>Record yourself</strong> doing the sentence-conversion drill using a list of sentences you wrote down in advance but haven't looked at in a day or two, so your own response still feels genuinely improvised rather than rehearsed.</li>
+<li data-block-id="9azuwd" data-audio-id="9azuwd"><strong>Mirror work</strong> — delivering your opening question and a few feature-sheet lines aloud in front of a mirror — builds awareness of posture and facial expression that audio alone won't catch.</li>
+<li data-block-id="67vpdl" data-audio-id="67vpdl"><strong>Imagined-guest variation</strong> — write out three or four distinct guest "types" (the eager engager, the tester, the rushed parent, the specialist, all from <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> and <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a>) on cards, draw one at random, and improvise an opening adjusted to that type.</li>
+<li data-block-id="iy4ixe" data-audio-id="iy4ixe"><strong>Voice-memo journaling in character</strong> — recording a short, in-character "diary entry" for your persona reacting to something that actually happened that week builds the same instinctive voice fluency as conversation practice, without needing a scene partner at all.</li>
+<li data-block-id="zhsbdn"><span class="audio-chunk" data-audio-id="tu5zvl"><strong>Build a personal quote compendium instead of memorizing full speeches.</strong> Daniel Shippey, who portrays George Washington, doesn't work from a memorized script even after close to two decades — he works from a written outline of the ideas he wants to hit, backed by a personal, well-thumbed compendium of his persona's own documented quotes and sayings, organized so he can find a line for almost any occasion and build outward from it extemporaneously. </span><span class="audio-chunk" data-audio-id="e1unk4">This is a fuller, dedicated version of the "quote on a card" habit already recommended in <a href="3.html#finding-and-evaluating-your-sources" class="book-link">Chapter 3. Finding and Evaluating Your Sources</a>: instead of a single card, an actual small book or binder of your persona's own words, worth assembling gradually as you find them and worth actually carrying.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></span></li>
+</ul>
+<h2 data-number="13.5" id="getting-useful-feedback" data-block-id="2tdkx7" data-audio-id="2tdkx7"><span class="header-section-number">13.5</span> Getting Useful Feedback</h2>
+<p data-block-id="xkow9c" data-audio-id="xkow9c">Self-assessment has real limits — you can't watch your own posture or hear your own filler words the way an observer can. Build feedback into your practice deliberately:</p>
+<ul>
+<li data-block-id="4wdjlj" data-audio-id="4wdjlj"><strong>Ask a specific colleague to watch for one thing at a time</strong> — voice consistency, modern filler words, whether your task genuinely invited conversation — rather than a vague "how'd I do?" A focused question gets a focused, actionable answer.</li>
+<li data-block-id="zmjpc5" data-audio-id="zmjpc5"><strong>Record yourself occasionally</strong>, even just audio, and listen back specifically for modern fillers ("like," "okay," "you know") and for register drift — moments where your character's speech gets noticeably more or less formal without a story reason.</li>
+<li data-block-id="hze25o" data-audio-id="hze25o"><strong>Debrief a real difficult guest interaction with a colleague or supervisor</strong>, not to relitigate whether you handled it perfectly, but to build a shared, ongoing sense of what works at your specific site with your specific audiences. This kind of structured, after-the-fact reflection on your own practice is well studied outside living history too — Donald Schön's <em>The Reflective Practitioner</em> is the standard reference for how skilled professionals in any field improve by consciously reflecting on specific episodes of their own work, rather than by accumulating experience passively.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></li>
+<li data-block-id="fjh92w" data-audio-id="fjh92w"><strong>Watch other interpreters, especially ones portraying different stations or trades than you.</strong> Notice what specifically makes their voice, task, or group-handling read as effortless, and ask them directly how they built it — most experienced interpreters are generous with this kind of shop talk.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></li>
+</ul>
+<div class="tip" data-block-id="tjyffq" data-audio-id="tjyffq">
+<blockquote>
+<p>A five-minute warm-up before stepping into character — reviewing your impression sheet, saying your opening line aloud, converting two or three modern sentences on the spot — does more for a day's consistency than an hour of passive review the night before.</p>
+</blockquote>
+</div>
+<h2 data-number="13.6" id="on-professionalism" data-block-id="d7ziz1" data-audio-id="d7ziz1"><span class="header-section-number">13.6</span> On Professionalism</h2>
+<p data-block-id="ne5wyo"><span class="audio-chunk" data-audio-id="iwv3nz">Everything else in this book is about the craft itself — research, voice, technique. It's worth saying plainly that a separate, more general skill matters just as much day to day: ordinary professional conduct. Punctuality, accountability for your own mistakes, and simple courtesy toward colleagues, supervisors, site staff, press, and donors aren't specific to historical interpretation, but they transfer directly into it, and they matter as much to whether you're good to work with as any period-accuracy skill does. </span><span class="audio-chunk" data-audio-id="2n7rk6">This is worth naming explicitly rather than assuming it's obvious, because it's exactly the kind of thing a background in professional theater, hospitality, or any other client-facing work teaches automatically, and a purely academic or hobbyist path into this field sometimes doesn't — not because interpreters coming from that path are less capable, but because nobody necessarily told them punctuality and how you treat a colleague on a bad day are part of the job description too, as Pittman is quick to point out.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></span></p>
+<h2 data-number="13.7" id="practice-as-an-ongoing-habit-not-a-one-time-preparation" data-block-id="jpzo4u" data-audio-id="jpzo4u"><span class="header-section-number">13.7</span> Practice as an Ongoing Habit, Not a One-Time Preparation</h2>
+<p data-block-id="085rmu" data-audio-id="085rmu">A persona built once and never revisited tends to go stale — details drift, your voice slowly modernizes without your noticing, and your prepared positions stop reflecting your latest reading. Treat your impression sheet as a living document: revisit it whenever new research changes something, after any guest interaction that revealed a gap, and on a regular schedule even when nothing seems to have changed, since the things you don't notice yourself are exactly the things a periodic deliberate review catches.</p>
+<p data-block-id="cb0chm" data-audio-id="cb0chm">You now have the full toolkit this book set out to build: research, voice, material culture, task, the hardest historical material handled honestly, technique for the unscripted moment, and a way to practice all of it deliberately. The next chapter points you toward the wider community doing this work and the reading that will take you further than any single book can.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Noah Lewis, who has portrayed the documented Continental Army artillerist Ned Hector for nearly three decades, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Nat Lasley, who has portrayed Patrick Henry at Colonial Williamsburg since 2025, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Daniel Shippey, who portrays George Washington at Mount Vernon and nationally, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Viola Spolin's <a href="https://nupress.northwestern.edu/9780810140080/improvisation-for-the-theater/"><em>Improvisation for the Theater</em></a> (Northwestern University Press, 1963) is the foundational text for theatrical improvisation training generally, and its exercises for building spontaneous, in-the-moment response translate directly to first-person interpretation, even though it wasn't written with living history in mind. Donald Schön's <a href="https://www.hachettebookgroup.com/titles/donald-a-schon/the-reflective-practitioner/9780465068784/"><em>The Reflective Practitioner: How Professionals Think in Action</em></a> (Basic Books, 1983) is the standard reference on structured professional reflection more broadly.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Formal peer observation and feedback structures — one interpreter deliberately observing another with a specific focus, then debriefing afterward — are common practice at sites with established training programs; ask your site's training coordinator whether a structured version of this already exists before improvising your own.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"3u0gsn","src":"/audio/interpretation/3u0gsn.mp3"},{"id":"4824t0","src":"/audio/interpretation/4824t0.mp3"},{"id":"52ldq1","src":"/audio/interpretation/52ldq1.mp3"},{"id":"hqg7tf","src":"/audio/interpretation/hqg7tf.mp3"},{"id":"ugj3wl","src":"/audio/interpretation/ugj3wl.mp3"},{"id":"u4yaty","src":"/audio/interpretation/u4yaty.mp3"},{"id":"g495yy","src":"/audio/interpretation/g495yy.mp3"},{"id":"tqtkem","src":"/audio/interpretation/tqtkem.mp3"},{"id":"qr78zx","src":"/audio/interpretation/qr78zx.mp3"},{"id":"8mdfsz","src":"/audio/interpretation/8mdfsz.mp3"},{"id":"iqdo80","src":"/audio/interpretation/iqdo80.mp3"},{"id":"7dsx8q","src":"/audio/interpretation/7dsx8q.mp3"},{"id":"7okm9m","src":"/audio/interpretation/7okm9m.mp3"},{"id":"za6qmx","src":"/audio/interpretation/za6qmx.mp3"},{"id":"dy0fb6","src":"/audio/interpretation/dy0fb6.mp3"},{"id":"h7mlkw","src":"/audio/interpretation/h7mlkw.mp3"},{"id":"xwlpzo","src":"/audio/interpretation/xwlpzo.mp3"},{"id":"vrgvtj","src":"/audio/interpretation/vrgvtj.mp3"},{"id":"3ev5tl","src":"/audio/interpretation/3ev5tl.mp3"},{"id":"x8lr0h","src":"/audio/interpretation/x8lr0h.mp3"},{"id":"q3yrsl","src":"/audio/interpretation/q3yrsl.mp3"},{"id":"2pzues","src":"/audio/interpretation/2pzues.mp3"},{"id":"edtwlj","src":"/audio/interpretation/edtwlj.mp3"},{"id":"n4rbeq","src":"/audio/interpretation/n4rbeq.mp3"},{"id":"3ku3rh","src":"/audio/interpretation/3ku3rh.mp3"},{"id":"7daod9","src":"/audio/interpretation/7daod9.mp3"},{"id":"byi94j","src":"/audio/interpretation/byi94j.mp3"},{"id":"n71dxe","src":"/audio/interpretation/n71dxe.mp3"},{"id":"rfss2p","src":"/audio/interpretation/rfss2p.mp3"},{"id":"p94b5j","src":"/audio/interpretation/p94b5j.mp3"},{"id":"46vn97","src":"/audio/interpretation/46vn97.mp3"},{"id":"xjih2l","src":"/audio/interpretation/xjih2l.mp3"},{"id":"rhi0cs","src":"/audio/interpretation/rhi0cs.mp3"},{"id":"9azuwd","src":"/audio/interpretation/9azuwd.mp3"},{"id":"67vpdl","src":"/audio/interpretation/67vpdl.mp3"},{"id":"iy4ixe","src":"/audio/interpretation/iy4ixe.mp3"},{"id":"tu5zvl","src":"/audio/interpretation/tu5zvl.mp3"},{"id":"e1unk4","src":"/audio/interpretation/e1unk4.mp3"},{"id":"2tdkx7","src":"/audio/interpretation/2tdkx7.mp3"},{"id":"xkow9c","src":"/audio/interpretation/xkow9c.mp3"},{"id":"4wdjlj","src":"/audio/interpretation/4wdjlj.mp3"},{"id":"zmjpc5","src":"/audio/interpretation/zmjpc5.mp3"},{"id":"hze25o","src":"/audio/interpretation/hze25o.mp3"},{"id":"fjh92w","src":"/audio/interpretation/fjh92w.mp3"},{"id":"tjyffq","src":"/audio/interpretation/tjyffq.mp3"},{"id":"d7ziz1","src":"/audio/interpretation/d7ziz1.mp3"},{"id":"iwv3nz","src":"/audio/interpretation/iwv3nz.mp3"},{"id":"2n7rk6","src":"/audio/interpretation/2n7rk6.mp3"},{"id":"jpzo4u","src":"/audio/interpretation/jpzo4u.mp3"},{"id":"085rmu","src":"/audio/interpretation/085rmu.mp3"},{"id":"cb0chm","src":"/audio/interpretation/cb0chm.mp3"}]</script></div>
+</div>
+</body>
+</html>
