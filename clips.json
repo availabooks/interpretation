@@ -442,8 +442,11 @@
   "added": "2026-12-05"
  },
  "56l07b": {
-  "bytes": 161856,
-  "added": "2026-12-05"
+  "bytes": 116255,
+  "ms": 7262,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "580d79": {
   "bytes": 671040,
@@ -534,8 +537,11 @@
   "added": "2026-12-05"
  },
  "6bstj0": {
-  "bytes": 451584,
-  "added": "2026-12-05"
+  "bytes": 422619,
+  "ms": 26410,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "6czzb7": {
   "bytes": 422208,
@@ -1010,8 +1016,11 @@
   "role": "body"
  },
  "bh5nww": {
-  "bytes": 532800,
-  "added": "2026-12-05"
+  "bytes": 506629,
+  "ms": 31660,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "bhi1ni": {
   "bytes": 39769,
@@ -1724,8 +1733,11 @@
   "added": "2026-12-05"
  },
  "jbdt2e": {
-  "bytes": 343872,
-  "added": "2026-12-05"
+  "bytes": 326489,
+  "ms": 20402,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "je37yn": {
   "bytes": 744457,
@@ -1998,8 +2010,11 @@
   "added": "2026-12-05"
  },
  "myuhp5": {
-  "bytes": 94464,
-  "added": "2026-12-05"
+  "bytes": 56905,
+  "ms": 3553,
+  "added": "2026-12-09",
+  "voice": "academic_philosopher_professor",
+  "role": "heading"
  },
  "n0u1xa": {
   "bytes": 261504,
@@ -2018,8 +2033,11 @@
   "added": "2026-12-05"
  },
  "n5v3a6": {
-  "bytes": 370944,
-  "added": "2026-12-05"
+  "bytes": 349058,
+  "ms": 21812,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "n6qi8v": {
   "bytes": 812160,
@@ -2667,8 +2685,11 @@
   "added": "2026-12-05"
  },
  "uerc2v": {
-  "bytes": 428544,
-  "added": "2026-12-05"
+  "bytes": 395034,
+  "ms": 24686,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "ugj3wl": {
   "bytes": 236160,
@@ -2701,8 +2722,11 @@
   "role": "body"
  },
  "unog8r": {
-  "bytes": 518976,
-  "added": "2026-12-05"
+  "bytes": 496180,
+  "ms": 31007,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "up2gmd": {
   "bytes": 278423,
