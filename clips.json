@@ -3815,8 +3815,11 @@
   "role": "heading"
  },
  "olxew1": {
-  "bytes": 331776,
-  "added": "2026-12-05"
+  "bytes": 267556,
+  "ms": 16718,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "omwby9": {
   "bytes": 655422,
@@ -4529,8 +4532,11 @@
   "role": "body"
  },
  "tjvkdv": {
-  "bytes": 233856,
-  "added": "2026-12-05"
+  "bytes": 184800,
+  "ms": 11546,
+  "added": "2026-12-09",
+  "voice": "amiable_coffee_designer",
+  "role": "body"
  },
  "tjyffq": {
   "bytes": 287200,
