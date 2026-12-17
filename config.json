@@ -99,7 +99,7 @@
   "narration": {
     "voices": {
       "heading": "revoicer:en-GB-OliviaNeural",
-      "body": "amiable_coffee_designer"
+      "body": "revoicer:en-GB-OllieMultilingualNeural"
     }
   }
 }
