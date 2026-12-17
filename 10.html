@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>In the Field: Improvisation and the Unscripted Guest</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="g253am" data-audio-id="g253am">Chapter 10: In the Field: Improvisation and the Unscripted Guest</h1><div class="learning" data-block-id="6ns9fx" data-audio-id="6ns9fx">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Apply a structured opening technique for engaging unprepared guests without demanding historical knowledge they don't have.</li>
+<li>Read a guest's engagement level and adjust technique accordingly.</li>
+<li>Handle genuinely anachronistic questions and objects without breaking character or stonewalling the guest.</li>
+<li>Distinguish a persona's plausible in-world ignorance from the interpreter's own knowledge gap, and handle each differently.</li>
+<li>Use a hybrid "in-between" approach when full first person isn't serving a particular moment.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="0du0c2" data-audio-id="0du0c2">Every other chapter in this book happens before guests arrive. This one is about what happens once they do — the unscripted, unpredictable, entirely real moment when a stranger walks up and says something you didn't prepare for. Improvisation is where all the research pays off, or doesn't.</p>
+<h2 data-number="10.1" id="dont-wait-for-the-guest-to-know-the-rules" data-block-id="gq1luo" data-audio-id="gq1luo"><span class="header-section-number">10.1</span> Don't Wait for the Guest to Know the Rules</h2>
+<p data-block-id="xzvr75" data-audio-id="xzvr75">The single most common way a first-person encounter goes wrong isn't a hard question — it's silence. Guests don't know whether they're supposed to play along, ask questions, or just watch, and an interpreter who waits expectantly for the guest to make the first move turns that uncertainty into visible discomfort. The <em>Modern Reenactor</em> blog's discussion of visitor engagement lays out a workable five-step opening for exactly this problem:</p>
+<ol type="1">
+<li data-block-id="81sn4r" data-audio-id="81sn4r"><strong>Identify a human trait the guest can relate to immediately</strong> — pride, curiosity, a sense of fairness, honor — rather than assuming any historical background.</li>
+<li data-block-id="kor726" data-audio-id="kor726"><strong>Greet guests and supply context right away.</strong> Don't wait in silence for them to guess what's happening.</li>
+<li data-block-id="4kw1yg" data-audio-id="4kw1yg"><strong>Ask an opinion-based question that needs no historical knowledge to answer.</strong> Guests can always tell you what <em>they</em> think, even about something they've never studied.</li>
+<li data-block-id="kuqfdl" data-audio-id="kuqfdl"><strong>Layer in more information gradually</strong>, once the guest is engaged, rather than opening with a wall of facts.</li>
+<li data-block-id="90qd5o" data-audio-id="90qd5o"><strong>Follow up with questions shaped by what the guest actually showed interest in</strong>, rather than a fixed script.</li>
+</ol>
+<p data-block-id="ksanic" data-audio-id="ksanic">The blog's own worked example is instructive: a French officer persona opens not with a history lesson but by asking visitors whether they agree that Washington "killed a French ambassador in cold blood" — a claim almost every guest has an instant, opinionated reaction to, with zero prior knowledge required. The historical content follows from the conversation the question starts, rather than preceding it as a lecture.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p data-block-id="anbafe" data-audio-id="anbafe">This technique generalizes well past its original example. A blacksmith might open with, "Tell me true — does a man who won't pay a fair price for good work deserve to have it done at all?" A tavern-keeper might open with, "You've the look of a man who's had worse ale than mine — go on, tell me about it." A midwife might open with, "Every mother thinks she knows best how to raise a child before she's had one — do you find that so?" None of these require the guest to know anything about the eighteenth century; all of them invite an opinion your persona can then build on.</p>
+<p data-block-id="w43tbl" data-audio-id="w43tbl">Nat Lasley uses a version of this opener that works regardless of trade or strong opinion: he simply asks a guest where they're from, then reacts to the answer in character, usually with a small, humanizing joke about the distance or the (mis)match to his own persona's geography. It costs nothing to set up, needs no prepared position on anything, and does exactly the same job as the more elaborate examples above — it gets the guest talking about something they already know, before any history has to enter the conversation at all.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<div class="tip" data-block-id="405204" data-audio-id="405204">
+<blockquote>
+<p>Build one or two of these opening questions specifically for your persona before you ever need them — tied to something your character has a strong, defensible opinion about. Having it ready removes the awkward pause where both you and the guest are waiting for the other to start.</p>
+</blockquote>
+</div>
+<h2 data-number="10.2" id="on-the-spot-audience-casting" data-block-id="kdwb9i" data-audio-id="kdwb9i"><span class="header-section-number">10.2</span> On-the-Spot Audience Casting</h2>
+<p data-block-id="nvnee1" data-audio-id="nvnee1">A more advanced version of the same instinct, described by Noah Lewis, gives a guest an active role in the scene rather than just a question to answer. Mid-presentation, Lewis will turn to an audience member and declare, in character, that they are now General Washington — then immediately ask a question built so the "correct" answer is close to unavoidable: "General Washington, sir, are you aware there's a goodly number of redcoats behind your position? ... What are your orders?" The guest hasn't been asked to invent anything; the question itself carries most of the answer, which is what makes the technique work. Lewis describes this candidly as controlling the guest's response by feeding it to them inside the question, rather than leaving the shape of their reply to chance.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p data-block-id="sf7562" data-audio-id="sf7562">This buys you the engagement value of putting a guest "in role" — they leave feeling like they were part of the scene, not just spoken at — without the real risk of an open-ended question to an unpredictable guest derailing the moment. It isn't foolproof: Lewis is equally candid that a guest can still answer in a direction you didn't expect, and the honest response is to roll with it rather than treat it as a failure of the technique.</p>
+<h2 data-number="10.3" id="reading-the-guest" data-block-id="ta0k31" data-audio-id="ta0k31"><span class="header-section-number">10.3</span> Reading the Guest</h2>
+<p data-block-id="3hwt2s" data-audio-id="3hwt2s">Not every guest wants the same opening, and part of improvisation is reading which one you're dealing with in the first few seconds:</p>
+<ul>
+<li data-block-id="s71e8i" data-audio-id="s71e8i"><strong>The eager engager</strong> makes eye contact, slows down, and often speaks first. Meet this guest with your prepared opening question and let the conversation run — this is the guest the five-step method was built for.</li>
+<li data-block-id="ejvppk" data-audio-id="ejvppk"><strong>The cautious observer</strong> hangs back, watches, may not want direct address at all yet. A lighter touch works better here — a passing comment made to the group in general, or continuing your task audibly ("mind the smoke, it always catches this time of day") rather than direct address, gives this guest room to opt in without being put on the spot.</li>
+<li data-block-id="lzrsms" data-audio-id="lzrsms"><strong>The rushed guest</strong>, often part of a family managing several children or on a tight schedule, doesn't have time for a long exchange. A short, self-contained, memorable line does more good here than an opening you'd need several follow-ups to land.</li>
+<li data-block-id="2c3xhg" data-audio-id="2c3xhg"><strong>The tester</strong>, often a guest who knows some real history and wants to see if you actually do too, responds better to being met on the merits — a direct, confident, specific answer — than to being redirected away from the question.</li>
+</ul>
+<div class="note" data-block-id="tdabuu" data-audio-id="tdabuu">
+<blockquote>
+<p>Reading guests wrong costs you little — worst case, you offer an opening they don't take, and you adjust. The point of this section isn't to get it right every time; it's to notice quickly enough to adjust when your first guess doesn't land.</p>
+</blockquote>
+</div>
+<h2 data-number="10.4" id="consent-matters" data-block-id="old5ie" data-audio-id="old5ie"><span class="header-section-number">10.4</span> Consent Matters</h2>
+<p data-block-id="rp5e09"><span class="audio-chunk" data-audio-id="yjyjlt">A related point, and one the same critics raised in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a> are right about: guests dropped into a first-person exchange with zero warning can feel cornered rather than invited. Where your site's format allows it, signal clearly that an interaction is interactive and first-person before committing guests to it — a posted sign, a verbal framing line, a moment where you make eye contact and let them choose to approach rather than approaching a browsing visitor mid-thought. </span><span class="audio-chunk" data-audio-id="ehip5e">The <em>Modern Reenactor</em> blog's own suggested fix — museums explicitly advertising which encounters are interactive, and using a simple opt-in signal like a sticker a visitor can choose to wear — is a concrete, low-cost model worth adapting even at a smaller site: a sign at the entrance to a first-person area, a docent's brief framing line before guests enter, or simply a consistent, visible posture (facing outward, making eye contact, versus absorbed in a task with your back half-turned) that guests learn to read as "approach me" versus "observe quietly" over the course of a visit.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a> An engaged guest who opted in is a fundamentally better teaching partner than a startled one who feels obligated to "perform back."</span></p>
+<h2 data-number="10.5" id="handling-the-anachronistic-question" data-block-id="e5ungr" data-audio-id="e5ungr"><span class="header-section-number">10.5</span> Handling the Anachronistic Question</h2>
+<p data-block-id="u5fhwo" data-audio-id="u5fhwo">Guests will ask about smartphones, cars, the internet, and a thousand other things that flatly did not exist in your character's world. This is not a threat to your portrayal — it's one of the most reliable, teachable moments available to you, if you have a ready technique for it rather than freezing.</p>
+<p data-block-id="0kfqhu" data-audio-id="0kfqhu">The blogger behind <em>I'm Living History</em> frames this honestly: language and modern reference points genuinely are "a barrier," and there's no single correct answer for every situation — "it completely depends on the circumstance." What experienced interpreters generally converge on is a small set of responses, matched to the moment:</p>
+<ul>
+<li data-block-id="erxrb9" data-audio-id="erxrb9"><strong>Genuine confusion, played straight.</strong> "I confess I do not take your meaning, sir" or "I know not what strange thing you speak of" — the companion volume's <em>Quick-Reference Appendix</em> lists several period-flavored equivalents. This works well for a passing, low-stakes question and keeps the whole exchange inside the frame.</li>
+<li data-block-id="nndign" data-audio-id="nndign"><strong>Redirect through a related period concept.</strong> If a guest asks about your phone, you might genuinely not understand the object, but you can engage with the underlying human need — "I have no such thing, but when I would send word to my sister in Williamsburg, I..." This uses the anachronism as a bridge rather than a dead end.</li>
+<li data-block-id="c9z4mj" data-audio-id="c9z4mj"><strong>A brief, deliberate step outside the frame.</strong> For a question that clearly wants a real historical answer, not an in-character deflection — a parent asking on a child's behalf, a guest with a genuine research question — stepping out briefly, answering plainly, and stepping back in is often the more respectful and more educational choice. <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a> covers exactly when and how to do this well.</li>
+</ul>
+<div class="caution" data-block-id="wvuacp" data-audio-id="wvuacp">
+<blockquote>
+<p>A deflection used every single time, for every anachronistic question, starts to feel evasive rather than charming. Vary your response to the guest's actual apparent intent — genuine curiosity deserves more than a stock line, even delivered in character.</p>
+</blockquote>
+</div>
+<p data-block-id="26enec" data-audio-id="26enec">Anachronistic questions come in more than one flavor, and it helps to tell them apart:</p>
+<ul>
+<li data-block-id="l2lpay" data-audio-id="l2lpay"><strong>Object anachronisms</strong> (a phone, a car, a camera) are usually the easiest — your character genuinely wouldn't recognize the object, and honest confusion or a redirect both work well.</li>
+<li data-block-id="c8a71d"><span class="audio-chunk" data-audio-id="uv8bnv"><strong>Future-knowledge questions</strong> ("do you know the Revolution will succeed?", "what happens to you eventually?") ask your persona to know things that haven't happened yet from his own vantage point. These deserve a firmly in-character answer built on real uncertainty — a persona in 1774 genuinely doesn't know how any of it turns out, and playing that uncertainty straight ("I know not, and any man who tells you he does is a liar or a fool") is both historically honest and often a stronger answer than a deflection. Two more polished versions of the same move are worth having ready. </span><span class="audio-chunk" data-audio-id="tijsyg">Bill Barker, Colonial Williamsburg's longtime Thomas Jefferson interpreter, met a guest's question about a decision his persona hadn't made yet — why he'd appointed Meriwether Lewis governor of Louisiana — by treating the premise as a live, interesting possibility rather than breaking frame: something to the effect of "that is an interesting idea; I shall consider it," delivered so smoothly guests rarely notice the dodge. </span><span class="audio-chunk" data-audio-id="7iojig">Nat Lasley's version leans the other way, turning the gap into an invitation rather than a deflection: "I cannot see the future, but if I could, I believe I would do this, this, and that" — and then simply tells an entertaining, plausible story built on the premise, which guests generally enjoy more than either a flat non-answer or a broken frame.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></span></li>
+<li data-block-id="32haf9" data-audio-id="32haf9"><strong>Meta-questions about the performance itself</strong> ("is this real?", "are you an actor?") are usually better served by a brief, honest break in character than by an in-character answer, since the guest is asking about the frame itself rather than something inside it — see <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>.</li>
+</ul>
+<h2 data-number="10.6" id="your-personas-ignorance-vs.-your-own" data-block-id="xcvhvp" data-audio-id="xcvhvp"><span class="header-section-number">10.6</span> Your Persona's Ignorance vs. Your Own</h2>
+<p data-block-id="mcz7ln"><span class="audio-chunk" data-audio-id="bgrjei">A distinct and easy-to-conflate problem: sometimes a guest asks something your <em>persona</em> would plausibly not know (a laborer asked about high politics, a woman asked about a topic reserved to men's conversation, a rural character asked about city affairs), and sometimes a guest asks something <em>you, the interpreter</em>, simply haven't researched yet. These call for different responses. The first is free, in-character material — your persona's plausible ignorance is itself informative, and a good answer owns it directly: "That's talk for the courthouse crowd, not for the likes of me" tells a guest something true and interesting about eighteenth-century social structure. </span><span class="audio-chunk" data-audio-id="8zetl1">The second is a real gap in your own preparation, and the honest move is a graceful in-character redirect to a plausible authority your persona <em>would</em> defer to — "you'd do better to ask the parson on that, he's the schooling for it" — rather than bluffing an answer that might be wrong. Guests rarely notice or mind a well-executed redirect; they do notice a confidently delivered wrong fact, especially if they happen to know better.</span></p>
+<p data-block-id="ll2idy"><span class="audio-chunk" data-audio-id="ee571r">A specific, useful variant: sometimes the historical record itself shows your persona deflecting a topic, and that documented deflection is fair game to reuse, in character, exactly as recorded. Martha Washington is on record telling a reporter during the Constitutional Convention that she had "no mind for politics" — almost certainly untrue, and almost certainly deliberate. Delivered with a small, knowing pause, that same line closes off a line of questioning as authentically as anything invented for the purpose could, and lets an attentive guest sense there's more behind it than the words admit. </span><span class="audio-chunk" data-audio-id="ahaegu">And when neither your persona's plausible ignorance nor a documented deflection fits, it is simply fine — in character or out of it — to say "I don't know," note the gap for next time, and, if you interpret alongside other personas, point a guest toward whoever's more likely to actually know: a military question toward whoever plays a general, a legal question toward whoever plays a lawyer. Treating your fellow interpreters as a shared resource beats trying to cover every possible question alone — advice Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, gives in exactly these terms.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></span></p>
+<h2 data-number="10.7" id="the-in-between-approach" data-block-id="dyiso0" data-audio-id="dyiso0"><span class="header-section-number">10.7</span> The "In-Between" Approach</h2>
+<p data-block-id="8eic1u" data-audio-id="8eic1u">Strict, unbroken first person is not the only legitimate way to run an encounter, and treating it as an all-or-nothing commitment sets an unnecessarily high bar. <em>I'm Living History</em> describes groups that speak "in accent, in character, but acknowledging a few modern things" as a deliberate middle path — sustaining the voice and posture of first person while allowing brief, controlled acknowledgment of the present when it genuinely serves the moment. The blog cites one such group, the Autumn Tree Armored Combat Company, as a working example of exactly this style. This is a legitimate technique, not a failure of discipline, and many highly regarded interpreters use it constantly without guests ever noticing the seams.<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a></p>
+<p data-block-id="gkdxnj" data-audio-id="gkdxnj">Nat Lasley offers a practical rule for when this softened register earns its keep: mainly one-on-one, not in front of a group. Stepping partway out of character for a single reluctant guest costs little, but doing the same thing with a crowd watching can undercut the experience for everyone else present, who may have been perfectly happy inside the frame. Even one-on-one, his instinct is to "put up a little fight" rather than dropping character too readily — reserve the softened register for guests who genuinely aren't going to engage any other way, rather than reaching for it at the first sign of hesitation.<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a></p>
+<p data-block-id="c5n5zb"><span class="audio-chunk" data-audio-id="yyticy">There's a deeper reason the in-between approach earns its keep beyond any single guest's comfort: total period fidelity, played with no acknowledgment of the gap at all, can misfire on a modern audience in a way full accuracy doesn't excuse. A persona played with your character's actual eighteenth-century reticence, formality, and unfamiliarity with anything past 1774 would, for a lot of guests, simply read as boring, or as flatly strange — a person in old clothes insisting, with total sincerity, that they're someone who died two and a half centuries ago. </span><span class="audio-chunk" data-audio-id="o9uzug">A light, self-aware acknowledgment of that gap — sometimes through a small joke, sometimes just a knowing pause — is a legitimate bridge across it, earning you the room to be more accurate for the rest of the encounter, not a concession that undermines the accuracy of everything else you do, per Pittman.<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a></span></p>
+<div class="note" data-block-id="woxgbm" data-audio-id="woxgbm">
+<blockquote>
+<p>Prejudices your character holds "other than our own" — a phrase <em>I'm Living History</em> uses directly — deserve the same deliberate handling as anachronistic objects. A guest reacting strongly to a period attitude your character expresses in good faith is not a sign you've done something wrong; see <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> and the next chapter for how to navigate exactly this kind of moment without either backing down from the history or letting a scene do real harm.</p>
+</blockquote>
+</div>
+<h2 data-number="10.8" id="practicing-this-under-pressure" data-block-id="gd9gld" data-audio-id="gd9gld"><span class="header-section-number">10.8</span> Practicing This Under Pressure</h2>
+<p data-block-id="3h7sth" data-audio-id="3h7sth">Improvisation skill comes from repetition, not from reading about it once. <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a> includes specific drills — including a version of the sentence-conversion practice from the companion language book — built to put you under exactly this kind of unscripted pressure before you ever face it with a real guest.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><a href="http://modernreenactor.blogspot.com/2016/05/the-role-of-first-person-interpretation.html">The Modern Reenactor, "The Role of First Person Interpretation"</a>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Nat Lasley, who has portrayed Patrick Henry at Colonial Williamsburg since 2025, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Noah Lewis, who has portrayed the documented Continental Army artillerist Ned Hector for nearly three decades, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>John H. Falk and Lynn D. Dierking's <a href="https://en.wikipedia.org/wiki/The_Museum_Experience"><em>The Museum Experience</em></a> (Whalesback Books, 1992) remains a standard reference in museum studies for how visitors actually experience an institution's offerings — including the difference between an experience visitors choose and one imposed on them, which is precisely the distinction this section is drawing for first-person encounters specifically.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Nat Lasley, who has portrayed Patrick Henry at Colonial Williamsburg since 2025, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn7"><p><a href="http://imlivinghistory.blogspot.com/2008/11/portraying-historical-character-1st.html">I'm Living History, "Portraying a Historical Character (1st...)"</a>. Catherine Hughes's <a href="https://www.heinemann.com/products/e00056.aspx"><em>Museum Theatre: Communicating with Visitors through Drama</em></a> (Heinemann, 1998) is a standard reference in the museum-theater field for exactly this kind of deliberate, controlled movement between first-person, third-person, and direct-address modes within a single presentation.<a href="#fnref7" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn8"><p>Nat Lasley, who has portrayed Patrick Henry at Colonial Williamsburg since 2025, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref8" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn9"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref9" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"g253am","src":"/audio/interpretation/g253am.mp3"},{"id":"6ns9fx","src":"/audio/interpretation/6ns9fx.mp3"},{"id":"0du0c2","src":"/audio/interpretation/0du0c2.mp3"},{"id":"gq1luo","src":"/audio/interpretation/gq1luo.mp3"},{"id":"xzvr75","src":"/audio/interpretation/xzvr75.mp3"},{"id":"81sn4r","src":"/audio/interpretation/81sn4r.mp3"},{"id":"kor726","src":"/audio/interpretation/kor726.mp3"},{"id":"4kw1yg","src":"/audio/interpretation/4kw1yg.mp3"},{"id":"kuqfdl","src":"/audio/interpretation/kuqfdl.mp3"},{"id":"90qd5o","src":"/audio/interpretation/90qd5o.mp3"},{"id":"ksanic","src":"/audio/interpretation/ksanic.mp3"},{"id":"anbafe","src":"/audio/interpretation/anbafe.mp3"},{"id":"w43tbl","src":"/audio/interpretation/w43tbl.mp3"},{"id":"405204","src":"/audio/interpretation/405204.mp3"},{"id":"kdwb9i","src":"/audio/interpretation/kdwb9i.mp3"},{"id":"nvnee1","src":"/audio/interpretation/nvnee1.mp3"},{"id":"sf7562","src":"/audio/interpretation/sf7562.mp3"},{"id":"ta0k31","src":"/audio/interpretation/ta0k31.mp3"},{"id":"3hwt2s","src":"/audio/interpretation/3hwt2s.mp3"},{"id":"s71e8i","src":"/audio/interpretation/s71e8i.mp3"},{"id":"ejvppk","src":"/audio/interpretation/ejvppk.mp3"},{"id":"lzrsms","src":"/audio/interpretation/lzrsms.mp3"},{"id":"2c3xhg","src":"/audio/interpretation/2c3xhg.mp3"},{"id":"tdabuu","src":"/audio/interpretation/tdabuu.mp3"},{"id":"old5ie","src":"/audio/interpretation/old5ie.mp3"},{"id":"yjyjlt","src":"/audio/interpretation/yjyjlt.mp3"},{"id":"ehip5e","src":"/audio/interpretation/ehip5e.mp3"},{"id":"e5ungr","src":"/audio/interpretation/e5ungr.mp3"},{"id":"u5fhwo","src":"/audio/interpretation/u5fhwo.mp3"},{"id":"0kfqhu","src":"/audio/interpretation/0kfqhu.mp3"},{"id":"erxrb9","src":"/audio/interpretation/erxrb9.mp3"},{"id":"nndign","src":"/audio/interpretation/nndign.mp3"},{"id":"c9z4mj","src":"/audio/interpretation/c9z4mj.mp3"},{"id":"wvuacp","src":"/audio/interpretation/wvuacp.mp3"},{"id":"26enec","src":"/audio/interpretation/26enec.mp3"},{"id":"l2lpay","src":"/audio/interpretation/l2lpay.mp3"},{"id":"uv8bnv","src":"/audio/interpretation/uv8bnv.mp3"},{"id":"tijsyg","src":"/audio/interpretation/tijsyg.mp3"},{"id":"7iojig","src":"/audio/interpretation/7iojig.mp3"},{"id":"32haf9","src":"/audio/interpretation/32haf9.mp3"},{"id":"xcvhvp","src":"/audio/interpretation/xcvhvp.mp3"},{"id":"bgrjei","src":"/audio/interpretation/bgrjei.mp3"},{"id":"8zetl1","src":"/audio/interpretation/8zetl1.mp3"},{"id":"ee571r","src":"/audio/interpretation/ee571r.mp3"},{"id":"ahaegu","src":"/audio/interpretation/ahaegu.mp3"},{"id":"dyiso0","src":"/audio/interpretation/dyiso0.mp3"},{"id":"8eic1u","src":"/audio/interpretation/8eic1u.mp3"},{"id":"gkdxnj","src":"/audio/interpretation/gkdxnj.mp3"},{"id":"yyticy","src":"/audio/interpretation/yyticy.mp3"},{"id":"o9uzug","src":"/audio/interpretation/o9uzug.mp3"},{"id":"woxgbm","src":"/audio/interpretation/woxgbm.mp3"},{"id":"gd9gld","src":"/audio/interpretation/gd9gld.mp3"},{"id":"3h7sth","src":"/audio/interpretation/3h7sth.mp3"}]</script></div>
+</div>
+</body>
+</html>

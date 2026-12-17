@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Finding Your Character's Voice</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="8jqvu0" data-audio-id="8jqvu0">Chapter 4: Finding Your Character's Voice</h1><div class="learning" data-block-id="k5iwiw" data-audio-id="k5iwiw">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Explain why voice is where a researched persona either becomes convincing or collapses.</li>
+<li>Connect a persona's station, region, and biography to the register choices covered in the companion volume on period English.</li>
+<li>Convert a single modern sentence into distinct, station-appropriate voices for different personas.</li>
+<li>Build a short list of voice decisions specific to one persona, ready to carry into rehearsal.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="ouwlw7" data-audio-id="ouwlw7">You can research a persona for months and still lose a guest's trust in the first ten seconds, the moment you open your mouth. Voice is where the "inner person" and "outer person" you built in the last chapter either fuse into something believable or visibly come apart. This chapter is deliberately shorter than most, because the deep material it depends on already exists: this book's companion volume, <em>18th Century English for History Interpreters</em>, covers period vocabulary, grammar, forms of address, and register in real depth. What belongs here is the bridge between that material and the specific persona you're building.</p>
+<h2 data-number="4.1" id="voice-is-a-persona-decision-not-a-costume-accessory" data-block-id="usgazf" data-audio-id="usgazf"><span class="header-section-number">4.1</span> Voice Is a Persona Decision, Not a Costume Accessory</h2>
+<p data-block-id="khpogt" data-audio-id="khpogt">A common mistake is treating "period voice" as a single setting to switch on — a generic collection of <em>thee</em>s, <em>prithee</em>s, and old-fashioned-sounding words applied uniformly regardless of who your character actually is. The companion volume's central argument cuts directly against this: eighteenth-century speech varied enormously by station, region, age, and circumstance, and a voice that doesn't reflect <em>your specific persona's</em> place in that world reads as costume rather than character.</p>
+<div class="note" data-block-id="xj5sj1" data-audio-id="xj5sj1">
+<blockquote>
+<p>If you haven't yet, read the companion book's introductory chapter, "Finding Your Eighteenth-Century Voice," before continuing here — its central idea, that period speech was <em>elaborate but not usually formal</em>, is the foundation this chapter assumes.</p>
+</blockquote>
+</div>
+<p data-block-id="rlhqvz" data-audio-id="rlhqvz">Concretely, that means every voice decision you make should trace back to a specific fact about your persona from the biography you wrote in <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a>:</p>
+<ul>
+<li data-block-id="ztsewg" data-audio-id="ztsewg"><strong>Station</strong> determines vocabulary range and how much "polite" register your character has access to at all — a tobacco planter's wife and an indentured field hand do not have the same words available to them, and would not want to sound alike even if they did.</li>
+<li data-block-id="jqm5yq" data-audio-id="jqm5yq"><strong>Region</strong> determines regional turns of phrase and, to the extent evidence supports it, some grammatical habits — a persona raised in the Virginia backcountry does not sound like one raised in a Tidewater port town or a Philadelphia counting house.</li>
+<li data-block-id="rzvqof" data-audio-id="rzvqof"><strong>Age</strong> matters more than new interpreters expect: older speakers in any era retain forms that have started to sound old-fashioned even to their own contemporaries, which is a genuine, usable characterization tool.</li>
+<li data-block-id="u7is58" data-audio-id="u7is58"><strong>Trade and daily work</strong> supply the vocabulary your character reaches for without thinking — a blacksmith's stock phrases and comparisons come from the forge; a midwife's come from the birthing room; a sailor's come from the ship.</li>
+<li data-block-id="z5az5j" data-audio-id="z5az5j"><strong>Free or unfree status</strong> shapes not just vocabulary but what a character can safely say to whom, and how directly — a subject this book returns to with the seriousness it deserves in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></li>
+</ul>
+<h2 data-number="4.2" id="a-worked-example-one-sentence-three-voices" data-block-id="s9newh" data-audio-id="s9newh"><span class="header-section-number">4.2</span> A Worked Example: One Sentence, Three Voices</h2>
+<p data-block-id="yi4kav" data-audio-id="yi4kav">The fastest way to see how much station and biography should shape voice is to watch the same underlying content come out three different ways. Take the modern thought: <em>"I don't know what to make of all this talk of independence, and honestly I'd rather not get involved."</em></p>
+<ul>
+<li data-block-id="xr1ski" data-audio-id="xr1ski"><strong>A Tidewater gentry wife</strong>, educated, politically aware but constrained by her lack of formal political standing, might render it: <em>"I confess these matters of independence are much debated in every parlor I visit, and I find myself of no fixed opinion — nor, I think, is it my place to have one."</em> Standard grammar throughout, a slightly formal register, and a self-aware nod to the social limits on her voicing a political opinion at all.</li>
+<li data-block-id="6czzb7" data-audio-id="6czzb7"><strong>A middling tradesman</strong>, literate but plainer, might render it: <em>"I can't rightly say what to make of this independence talk, and I'd as soon stay out of it — a man's got his shop to mind."</em> Shorter, more contractions, a practical justification (the shop) standing in for the gentry wife's social one.</li>
+<li data-block-id="ypxsm5" data-audio-id="ypxsm5"><strong>An elderly, plain-spoken laborer</strong> might render it: <em>"I don't know nothing about no independence, and I don't want to know, neither — that's for them as has the leisure for it."</em> A double negative, a class-conscious jab ("them as has the leisure for it") standing in for both the gentry wife's self-restraint and the tradesman's practical excuse.</li>
+</ul>
+<p data-block-id="n79i8e" data-audio-id="n79i8e">Notice that all three refuse to take a firm political position — a plausible, period-appropriate choice for any of them in an uncertain moment — but the <em>reason</em> each gives, and the grammar each uses to give it, comes directly from their station. That's the whole method of this chapter in miniature: the content of what a persona says is often less telling than the specific words and structure they reach for to say it.</p>
+<h2 data-number="4.3" id="building-a-voice-profile-from-your-biography" data-block-id="ax0yyn" data-audio-id="ax0yyn"><span class="header-section-number">4.3</span> Building a Voice Profile From Your Biography</h2>
+<p data-block-id="77j346" data-audio-id="77j346">Take the one-page biography you wrote for your persona and translate it into voice decisions using the companion book's chapters as your toolbox:</p>
+<ol type="1">
+<li data-block-id="6m2dn0" data-audio-id="6m2dn0"><strong>Forms of address.</strong> Given your character's station and the people she interacts with most, which greetings and titles from <em>Meetings, Partings, and Forms of Address</em> fit? A midwife addresses a laboring woman differently than she addresses that woman's husband, or the attending doctor.</li>
+<li data-block-id="jmseds"><span class="audio-chunk" data-audio-id="fxtrya"><strong>Grammar habits.</strong> Pick one or two recurring features from <em>Pronouns and the Everyday Verbs</em> and <em>Negatives, Contractions, and Questions</em> that suit your character's education and station — a schooled gentry character keeps standard verb forms; a plain-spoken laborer might consistently use "you was" or a double negative. </span><span class="audio-chunk" data-audio-id="e8ylz8">If you're not sure where to start, As Kathleen Hellier, author of <em>18th Century English as a Second Language</em> and a longtime Colonial Williamsburg historian, notes, period forms of the everyday verbs <em>be</em>, <em>have</em>, and <em>do</em> ("thou art," "he hath," "I do assure you") paired with period contractions ("'tis," "an't," "shan't") do more work per line than almost any other single choice — a guest registers "different time, different place" from one of these without you reaching for anything exotic.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></span></li>
+<li data-block-id="8005bc" data-audio-id="8005bc"><strong>Vocabulary texture.</strong> From <em>Adjectives, Adverbs, and Comparisons</em> and <em>Proverbs, Exclamations, and Genteel Profanity</em>, choose an intensifier, a filler word, and one or two proverbs your character would plausibly keep in reserve — ideally ones connected to her trade or region.</li>
+<li data-block-id="q0nrsa" data-audio-id="q0nrsa"><strong>Register range.</strong> Per <em>Speaking by Station</em>, how far does your character's register shift between, say, a casual moment with a friend and a formal encounter with someone of higher rank? A character with no register range at all — always exactly as formal, regardless of audience — reads as flat no matter how accurate the vocabulary is.</li>
+</ol>
+<div class="tip" data-block-id="r3s4b9" data-audio-id="r3s4b9">
+<blockquote>
+<p>This is exactly the "feature sheet" method the companion book teaches in its own final chapters — four or five specific, repeatable habits rather than a memorized script. Building that feature sheet <em>from your written biography</em>, rather than picking features at random, is what keeps your voice consistent with everything else about the persona.</p>
+</blockquote>
+</div>
+<h2 data-number="4.4" id="regional-voice-briefly" data-block-id="6ifrh3" data-audio-id="6ifrh3"><span class="header-section-number">4.4</span> Regional Voice, Briefly</h2>
+<p data-block-id="d6gha1"><span class="audio-chunk" data-audio-id="ytpx20">Region deserves a little more attention than a single bullet point can give it, because new interpreters often collapse "eighteenth-century Virginia" into a single, imagined dialect when the colony (like the whole English-speaking Atlantic world) held real regional variation. </span><span class="audio-chunk" data-audio-id="h5zeo5">A Tidewater port town, with constant traffic to and from Britain and the Caribbean, a Piedmont farming community settled more recently by families moving down from Pennsylvania, and a Blue Ridge backcountry settlement with a heavier concentration of Scots-Irish and German immigrant families, did not sound identical — in vocabulary, in some grammatical habits, and very likely in accent, though as the companion volume is careful to note, the evidence for exact period pronunciation has historically been much thinner than the evidence for vocabulary and usage. </span><span class="audio-chunk" data-audio-id="vo1711">That gap is narrowing rather than fixed: historical phonology of this period has been an active research area in recent years, and interpreters should expect the broad, general claims available here to keep improving even where a confident, persona-specific regional accent remains out of reach. The broader linguistic scholarship on this period, surveyed at a much more technical level than either book attempts, is gathered in Suzanne Romaine's edited <em>Cambridge History of the English Language, Volume IV: 1776–1997</em>, which devotes substantial space to exactly this regional diversification of English as it spread across a growing colonial and early national geography.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></span></p>
+<div class="tip" data-block-id="hvg3t3" data-audio-id="hvg3t3">
+<blockquote>
+<p>If you don't know, or can't find, anything specific about your persona's regional speech habits, it is far better to keep your voice in a plausible, lightly marked "general" eighteenth-century register than to invent a specific regional accent from guesswork. An invented accent that turns out to be wrong is worse than an honest, unmarked one.</p>
+</blockquote>
+</div>
+<h2 data-number="4.5" id="voice-for-non-native-and-second-language-speakers" data-block-id="cvonk9" data-audio-id="cvonk9"><span class="header-section-number">4.5</span> Voice for Non-Native and Second-Language Speakers</h2>
+<p data-block-id="w2dh7q"><span class="audio-chunk" data-audio-id="jbusgr">Not every eighteenth-century Virginian spoke English as a first language, and a persona built around this fact — a recent German or Scots-Irish immigrant, an enslaved person born in West Africa or the Caribbean, an indentured servant from Ireland — needs its own careful, individualized treatment rather than a generic "broken English" performance. A first-generation immigrant's English typically reflects specific, documentable interference patterns from her native language (word order, particular sounds substituted for unfamiliar English ones, literal translation of native idioms) rather than a uniform simplification, and getting this right requires research specific to that first language and community, not improvisation. </span><span class="audio-chunk" data-audio-id="m0fx3h">This is exactly the same caution the companion volume raises about the speech of enslaved and free Black Virginians, and <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> treats that specific case with the depth it deserves.</span></p>
+<h2 data-number="4.6" id="when-voice-and-research-disagree" data-block-id="19oerb" data-audio-id="19oerb"><span class="header-section-number">4.6</span> When Voice and Research Disagree</h2>
+<p data-block-id="xgp7mf" data-audio-id="xgp7mf">Sometimes the language evidence for a specific group or region is thin, contested, or simply doesn't exist in the depth you'd want. This is common, and honesty about it is part of doing this work well. The companion volume's chapter on the speech of enslaved and free Black Virginians models the right posture: acknowledge what the scholarship genuinely knows, acknowledge what's still debated, and ground any specific choice in your character's plausible individual biography rather than a generalized dialect applied uniformly. The same caution applies to any persona for whom the linguistic record is sparse — a recent immigrant, a member of a small regional or religious community, a child. When in doubt, prioritize documented usage over invented flavor, and say less rather than overreach.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></p>
+<p data-block-id="aavnwg" data-audio-id="aavnwg">A practical technique for exactly this situation is what might be called the <strong>empty middle</strong>: when you genuinely don't know how your specific persona would phrase something, default to plain, grammatically unmarked, period-plausible phrasing rather than either a guessed dialect feature or a distractingly modern one. It's a deliberately unglamorous choice, but it's honest, and it keeps a gap in the evidence from turning into a confident-sounding fabrication.</p>
+<div class="caution" data-block-id="2xc9dn" data-audio-id="2xc9dn">
+<blockquote>
+<p>Voice failures are rarely about using too little period language — new interpreters almost always err the other direction, packing every sentence with archaisms until the effect is closer to a costume party than a character. Revisit the companion book's "How Much Is Too Much" section whenever a scene starts to feel like a performance of "old-timey talk" rather than a conversation.</p>
+</blockquote>
+</div>
+<h2 data-number="4.7" id="rehearsing-a-voice-out-loud" data-block-id="cabgwd" data-audio-id="cabgwd"><span class="header-section-number">4.7</span> Rehearsing a Voice Out Loud</h2>
+<p data-block-id="a02dls" data-audio-id="a02dls">Voice decisions made on paper and voice decisions that survive an actual guest interaction are not the same thing, and the gap between them closes fastest with rehearsal, not more reading. A few techniques Hellier recommends repay the time particularly well.<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a></p>
+<p data-block-id="rvrrfm" data-audio-id="rvrrfm">First, find period dialogue — not narration, actual back-and-forth exchange — and read it aloud with a partner rather than silently. Eighteenth-century language-instruction books written to teach English (or another language) to foreigners are an underused source for this: because they exist to teach a spoken language, they include invented but plausible everyday exchanges — a customer and a tailor, a traveler asking directions — that novels rarely bother to write out in full. Reading one side while a partner reads the other gets the rhythm into your mouth in a way solitary reading doesn't.</p>
+<p data-block-id="udpmy3" data-audio-id="udpmy3">Second, if you learn better by ear than by eye, a well-read audiobook of a period novel is worth as much as an afternoon of silent reading. You absorb the cadence passively, the way you'd pick up a regional accent by living somewhere rather than studying it.</p>
+<p data-block-id="2tfq31"><span class="audio-chunk" data-audio-id="0w6ylr">Third, if your specific persona has surviving letters in their own hand, read those aloud too, once the general rehearsal above feels natural — and reach for private letters before public or official ones. A person's real cadence and personality tend to show up in a letter written to a spouse or a close friend in a way careful, self-conscious public writing hides; a person who reads as entirely formal in an official letter can turn out to be sharp, funny, or short-tempered in a private one, and that's the register a guest actually needs to hear. </span><span class="audio-chunk" data-audio-id="u0kocg">Non-standardized period spelling is also a genuine clue worth reading for rather than silently correcting: a name that turns up spelled several different ways across someone's own letters — the Williamsburg builder's surname "Randolph," for instance, which period writers also rendered "Randolph" and "Randuff" — tells you something real about how that specific person said it, not just how it was eventually standardized — a point Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, makes about reading non-standardized spelling this way.<a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a></span></p>
+<p data-block-id="3pi2tv" data-audio-id="3pi2tv">Neither technique replaces the biography-driven feature sheet from the previous section; all three exist to move that feature sheet from something you know to something you can produce without thinking about it, under the mild stress of a guest actually standing in front of you.</p>
+<h2 data-number="4.8" id="where-voice-meets-the-rest-of-the-persona" data-block-id="edendl" data-audio-id="edendl"><span class="header-section-number">4.8</span> Where Voice Meets the Rest of the Persona</h2>
+<p data-block-id="k4kp2b" data-audio-id="k4kp2b">Voice doesn't operate alone. Guests read your persona's voice against everything else they can see and hear — clothing, posture, the tools in your hands, the work you're actually doing. The next two chapters build that surrounding context: <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a> covers the visible, physical world your voice needs to match, and <a href="7.html#daily-rhythms-and-domestic-tradecraft" class="book-link">Chapter 7. Daily Rhythms and Domestic Tradecraft</a> covers the work that gives your character something to be doing, and talking about, while a guest is present.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p><a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a> covers the interpretive stakes of this in full; the companion volume's own chapter on the speech of enslaved and free Black Virginians is the linguistic counterpart.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Kathleen Hellier, author of <em>18th Century English as a Second Language</em> and a longtime Colonial Williamsburg historian, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Suzanne Romaine, ed., <a href="https://www.cambridge.org/core/books/cambridge-history-of-the-english-language/996DAD9C2E1BE52D110D6CCA6E044450"><em>The Cambridge History of the English Language, Volume IV: 1776–1997</em></a> (Cambridge University Press, 1998) is a standard scholarly reference, considerably more technical than the companion volume but useful if you want to go deeper on the linguistics itself, including regional diversification of English across this exact period.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>John R. Rickford's <a href="https://www.wiley.com/en-mx/African+American+Vernacular+English:+Features,+Evolution,+Educational+Implications-p-x000406978"><em>African American Vernacular English: Features, Evolution, Educational Implications</em></a> (Blackwell, 1999) is the standard linguistics reference behind the companion volume's discussion of this material, and a good next step for anyone who wants the fuller scholarly picture — including its extensive treatment of the Anglicist/creolist debate summarized there.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn5"><p>Kathleen Hellier, author of <em>18th Century English as a Second Language</em> and a longtime Colonial Williamsburg historian, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref5" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn6"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref6" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"8jqvu0","src":"/audio/interpretation/8jqvu0.mp3"},{"id":"k5iwiw","src":"/audio/interpretation/k5iwiw.mp3"},{"id":"ouwlw7","src":"/audio/interpretation/ouwlw7.mp3"},{"id":"usgazf","src":"/audio/interpretation/usgazf.mp3"},{"id":"khpogt","src":"/audio/interpretation/khpogt.mp3"},{"id":"xj5sj1","src":"/audio/interpretation/xj5sj1.mp3"},{"id":"rlhqvz","src":"/audio/interpretation/rlhqvz.mp3"},{"id":"ztsewg","src":"/audio/interpretation/ztsewg.mp3"},{"id":"jqm5yq","src":"/audio/interpretation/jqm5yq.mp3"},{"id":"rzvqof","src":"/audio/interpretation/rzvqof.mp3"},{"id":"u7is58","src":"/audio/interpretation/u7is58.mp3"},{"id":"z5az5j","src":"/audio/interpretation/z5az5j.mp3"},{"id":"s9newh","src":"/audio/interpretation/s9newh.mp3"},{"id":"yi4kav","src":"/audio/interpretation/yi4kav.mp3"},{"id":"xr1ski","src":"/audio/interpretation/xr1ski.mp3"},{"id":"6czzb7","src":"/audio/interpretation/6czzb7.mp3"},{"id":"ypxsm5","src":"/audio/interpretation/ypxsm5.mp3"},{"id":"n79i8e","src":"/audio/interpretation/n79i8e.mp3"},{"id":"ax0yyn","src":"/audio/interpretation/ax0yyn.mp3"},{"id":"77j346","src":"/audio/interpretation/77j346.mp3"},{"id":"6m2dn0","src":"/audio/interpretation/6m2dn0.mp3"},{"id":"fxtrya","src":"/audio/interpretation/fxtrya.mp3"},{"id":"e8ylz8","src":"/audio/interpretation/e8ylz8.mp3"},{"id":"8005bc","src":"/audio/interpretation/8005bc.mp3"},{"id":"q0nrsa","src":"/audio/interpretation/q0nrsa.mp3"},{"id":"r3s4b9","src":"/audio/interpretation/r3s4b9.mp3"},{"id":"6ifrh3","src":"/audio/interpretation/6ifrh3.mp3"},{"id":"ytpx20","src":"/audio/interpretation/ytpx20.mp3"},{"id":"h5zeo5","src":"/audio/interpretation/h5zeo5.mp3"},{"id":"vo1711","src":"/audio/interpretation/vo1711.mp3"},{"id":"hvg3t3","src":"/audio/interpretation/hvg3t3.mp3"},{"id":"cvonk9","src":"/audio/interpretation/cvonk9.mp3"},{"id":"jbusgr","src":"/audio/interpretation/jbusgr.mp3"},{"id":"m0fx3h","src":"/audio/interpretation/m0fx3h.mp3"},{"id":"19oerb","src":"/audio/interpretation/19oerb.mp3"},{"id":"xgp7mf","src":"/audio/interpretation/xgp7mf.mp3"},{"id":"aavnwg","src":"/audio/interpretation/aavnwg.mp3"},{"id":"2xc9dn","src":"/audio/interpretation/2xc9dn.mp3"},{"id":"cabgwd","src":"/audio/interpretation/cabgwd.mp3"},{"id":"a02dls","src":"/audio/interpretation/a02dls.mp3"},{"id":"rvrrfm","src":"/audio/interpretation/rvrrfm.mp3"},{"id":"udpmy3","src":"/audio/interpretation/udpmy3.mp3"},{"id":"0w6ylr","src":"/audio/interpretation/0w6ylr.mp3"},{"id":"u0kocg","src":"/audio/interpretation/u0kocg.mp3"},{"id":"3pi2tv","src":"/audio/interpretation/3pi2tv.mp3"},{"id":"edendl","src":"/audio/interpretation/edendl.mp3"},{"id":"k4kp2b","src":"/audio/interpretation/k4kp2b.mp3"}]</script></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>The Business of Living History: Gigs, Marketing, and Getting Paid</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="fgz23n" data-audio-id="fgz23n">Chapter 15: The Business of Living History: Gigs, Marketing, and Getting Paid</h1><div class="learning" data-block-id="85miev" data-audio-id="85miev">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Identify the three tiers of venues paid work actually comes from, and how to develop the second and third beyond the obvious festival circuit.</li>
+<li>Build a basic marketing presence — a web page, period-styled physical materials, and a realistic read on gig platforms — suited to a one-person interpretation practice.</li>
+<li>Set a price using genuine value-perception principles, and hold it rather than negotiating it away by default.</li>
+<li>Weigh the real tradeoffs between operating informally, forming an LLC, and founding a nonprofit before choosing any of them.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="n5rysh" data-audio-id="n5rysh">Everything so far in this book has been about doing the work well. This chapter is about the part almost nobody teaches: turning that work into paid work, on purpose, without pretending the money doesn't matter and without treating it as the point either.</p>
+<h2 data-number="15.1" id="start-with-why" data-block-id="nx50q1" data-audio-id="nx50q1"><span class="header-section-number">15.1</span> Start With Why</h2>
+<p data-block-id="0kvda2" data-audio-id="0kvda2">If the goal is to get rich, this is the wrong field. The interpreters who sustain this for years do it because they love the performance, or love the information enough to want to share it, ideally both — and that has to be the real motivation, because the money, where it comes at all, arrives slowly and compounds only after a long stretch of unpaid or underpaid work. Daniel Shippey, who has portrayed George Washington at Mount Vernon and nationally for close to two decades, is direct about this: it took him years to reach the point where this was his profession, and he could likely still be doing more to promote himself than he does. None of that is a discouraging note — it's a realistic one, and it's worth hearing before the rest of this chapter, which is otherwise entirely about money.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<h2 data-number="15.2" id="where-the-gigs-actually-come-from-three-tiers-of-venues" data-block-id="a7s7p1" data-audio-id="a7s7p1"><span class="header-section-number">15.2</span> Where the Gigs Actually Come From: Three Tiers of Venues</h2>
+<p data-block-id="9dovt2" data-audio-id="9dovt2">Shippey frames paid and volunteer opportunities as falling into three tiers, and the second and third are where most of the real opportunity — and most of the fun — actually lives.</p>
+<p data-block-id="mhl608" data-audio-id="mhl608"><strong>The venues you'd expect.</strong> Festivals, historical societies, homeschool co-ops and outreach programs, Renaissance fairs, historic ship museums, libraries, and living-history events like your own site's — the circuit every new interpreter already has in mind. These are worth pursuing, but they're also the most obvious and the most contested, and they're rarely where a sustainable practice is actually built.</p>
+<p data-block-id="5kbusd" data-audio-id="5kbusd"><strong>The venues you develop.</strong> These take a specific trade or persona and pitch it into a context nobody would think to invite you to on their own. An interpreter demonstrating eighteenth-century chocolate-making can find real opportunities anywhere people gather around food or cooking, well beyond a living-history event specifically. Shippey knows a colleague who portrays an eighteenth-century surgeon and was invited to address a modern American Medical Association convention on the history of surgical technique — an audience that turned out to be fascinated by how many principles (trepanning to relieve cranial pressure, for instance) are still recognizably practiced today, manual saw notwithstanding.</p>
+<p data-block-id="c34nsk" data-audio-id="c34nsk"><strong>The venues you could never have imagined.</strong> Being asked to appear as George Washington at a stranger's funeral. Giving a toast at an embassy. Performing at a conference alongside a musical act you'd never expect to share a stage with. These arrive unpredictably and you'll have to judge each on its own merits — Shippey has turned down requests he felt didn't fit (a bachelorette party) while saying yes to others precisely because they were too strange and interesting to pass up.</p>
+<div class="tip" data-block-id="ch680g" data-audio-id="ch680g">
+<blockquote>
+<p>Tonight or tomorrow morning, actually write down five venues for your own trade or persona that fall in the second tier — the "you'd develop" category — even if none of them seem realistic yet. The exercise itself is what matters: most interpreters have never deliberately searched for this middle tier, and it's where a surprising amount of real opportunity turns out to live.</p>
+</blockquote>
+</div>
+<h2 data-number="15.3" id="building-notoriety" data-block-id="2qf2hm" data-audio-id="2qf2hm"><span class="header-section-number">15.3</span> Building Notoriety</h2>
+<p data-block-id="tvd2yo"><span class="audio-chunk" data-audio-id="1fu6pa">Shippey relays a specific insight from Dean Malissa, his own predecessor as George Washington's interpreter at Mount Vernon: Mount Vernon itself represented the smaller share of Malissa's actual income, even though it was where he worked most of his hours — because being <em>at</em> Mount Vernon gave him the notoriety that generated invitations to everything else. The practical version of this for anyone without a nationally recognized figure to portray: the smaller, sometimes unpaid gigs — a school visit, a library talk, a historical society meeting — aren't a lesser tier of work to outgrow as fast as possible. They're where you develop what is, however strange it feels to put it this way, your product: yourself. </span><span class="audio-chunk" data-audio-id="n01csu">Every one of them is a chance to learn, in front of a real and forgiving audience, exactly where people lean in and where they check out — the same audience-reading skill <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a> argues you can only build through real repetition, not by reading about it. They also compound in a second way: one venue recommending you to another, over years, is how a regional reputation is actually built.</span></p>
+<div class="note" data-block-id="jyw0xy" data-audio-id="jyw0xy">
+<blockquote>
+<p>This is a different stage of the same story <a href="14.html#finding-your-community-and-going-further" class="book-link">Chapter 14. Finding Your Community and Going Further</a>'s "Breaking In" section already tells from Nat Lasley's experience — volunteering at small sites to build a track record. This section assumes you've already done that, and is about what a track record is actually <em>for</em> once you have one: it's the notoriety engine that opens the door to paid work you'd otherwise never be considered for.</p>
+</blockquote>
+</div>
+<h2 data-number="15.4" id="marketing-yourself" data-block-id="mgr9nw" data-audio-id="mgr9nw"><span class="header-section-number">15.4</span> Marketing Yourself</h2>
+<p data-block-id="40d6qo" data-audio-id="40d6qo">Most interpreters find self-promotion genuinely uncomfortable, Shippey included. A few concrete practices make it more tractable:</p>
+<ul>
+<li data-block-id="z6fiqb" data-audio-id="z6fiqb"><strong>A personal web page.</strong> The act of writing one is worth as much as the page itself — deciding what to say about who you are and what you do forces a clarity about your own offering that's easy to avoid otherwise. It also gives you something durable to hand someone in place of an explanation: a card, a link, done.</li>
+<li data-block-id="0ibqlv" data-audio-id="0ibqlv"><strong>Period-styled physical materials.</strong> A calling card styled like an eighteenth-century calling card, a period trade card if your persona had one, or something people are less likely to throw away than a business card — bookmarks, for instance, which tend to get tucked into a book and kept rather than discarded. Noah Lewis, discussed in <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>, hands out his own postcards for exactly this reason.</li>
+<li data-block-id="i9j88i" data-audio-id="i9j88i"><strong>The "impersonator" problem.</strong> Shippey, like most interpreters, dislikes the word "impersonator" and prefers "historical interpreter." But a fellow interpreter made the pragmatic case bluntly: when someone is booking for a corporate event, they search "Ben Franklin impersonator," not "historical interpreter" — the term that actually gets you found is not always the term you'd choose for yourself. The practical lesson is to meet people in the vocabulary they already use rather than starting an interaction by correcting them; you earn the standing to gently reframe the term only after you're already the person they called.</li>
+<li data-block-id="r25l52" data-audio-id="r25l52"><strong>Gig platforms.</strong> Gig Salad tends toward higher-volume, lower-paying bookings and is worth a free listing even knowing most inquiries won't be a fit. The Bash skews toward more selective, higher-paying corporate work. Expect to filter aggressively either way — most inquiries on either platform won't match your persona, your travel radius, or your rate, and that's normal rather than a sign the platform isn't working.</li>
+<li data-block-id="6tr6t1" data-audio-id="6tr6t1"><strong>Value-added instead of discounted.</strong> Rather than lowering your price to win a booking, offer more for the same price: an autograph signing after the program, or bringing a companion persona (Shippey sometimes brings Martha Washington) when it genuinely adds to the event. This protects your rate while still giving a hesitant client a reason to say yes — see "Setting and Holding Your Price," below, for why that distinction matters more than it sounds like it should.</li>
+<li data-block-id="uy0mhp" data-audio-id="uy0mhp"><strong>Other outlets.</strong> A recurring lecture series or a standing monthly program at a library or museum builds a steady, visible presence over time. Guesting on an existing podcast is a far lower-effort way to get your name in front of an audience than starting your own. And a program built to travel directly to a school or organization — Shippey's own "Living Revolution" program brought tents, props, and a full day of rotating stations directly to a school, saving them the cost and logistics of a field trip elsewhere — can be pitched as a service schools will pay for precisely because it removes their biggest obstacle to booking you at all.</li>
+</ul>
+<h2 data-number="15.5" id="setting-and-holding-your-price" data-block-id="i8tw8j" data-audio-id="i8tw8j"><span class="header-section-number">15.5</span> Setting and Holding Your Price</h2>
+<p data-block-id="qj5ssi"><span class="audio-chunk" data-audio-id="rg4sj9">There's a well-known story about a world-class concert violinist who, as an experiment, played anonymously in a subway station during rush hour. Virtually no one stopped. The same performance, the same skill, the same effort — and almost no one recognized its value, because the context told them not to expect it. Shippey uses this story to make a specific point: price and setting are not just how you get <em>paid</em> for value, they're part of how you <em>communicate</em> it in the first place. </span><span class="audio-chunk" data-audio-id="o5tr94">A guest or client who is asked to pay more for the same experience frequently reports a better one — not because anything about the performance changed, but because the price itself changed what they were prepared to receive.</span></p>
+<p data-block-id="hxz4lq"><span class="audio-chunk" data-audio-id="ykwv8y">This plays out concretely in how negotiation actually goes. Shippey inherited a specific anchor price from his mentor and has held it, with deliberate exceptions, ever since. When he has let a price be negotiated down — even for a good reason, like a charity fundraiser — he has more than once found that the client's respect for his time went down along with it: one event that was billed as two hours away turned out to be three and a half, ran late into the night, and ended with an organizer quietly trying to shortchange the agreed fee once circumstances had changed. </span><span class="audio-chunk" data-audio-id="iix5pn">Held firm, the same dynamic runs the other way: clients who don't negotiate the price down are more likely to spontaneously upgrade the hotel, order him room service, or — in one case — pay several times the expected fee because it was set by a grant rather than a negotiation. None of this means never adjusting a price; it means noticing that a price you defend tends to be respected, and a price you concede tends to keep being conceded.</span></p>
+<div class="note" data-block-id="9tle10" data-audio-id="9tle10">
+<blockquote>
+<p>Rough, explicitly venue-dependent benchmarks discussed in the same session: a regional interpreter without a national reputation, traveling no more than a state or two, is rarely worth less than around $500 a day; an interpreter with a national reputation who travels widely, rarely less than around $1,000 a day; a recurring local venue gig often lands around $600–700 a night; corporate events can run dramatically higher — into the thousands for a couple of hours, in the right setting. Treat these as reference points for a gut check, not fixed rules — venue, travel distance, and your own reputation all move the real number substantially.</p>
+</blockquote>
+</div>
+<p data-block-id="u3h81s" data-audio-id="u3h81s">Two further practical habits: always price travel and lodging separately from the performance fee itself when a gig requires either, so you're never quietly eating those costs out of what looks like your rate. And it's fine — even valuable — to carve out deliberate exceptions where you work for free by choice: Shippey does his local Memorial Day parade every year at no charge, as a considered exception rather than a default, which is a meaningfully different thing than simply not having a rate.</p>
+<h2 data-number="15.6" id="choosing-a-business-structure" data-block-id="1a0djy" data-audio-id="1a0djy"><span class="header-section-number">15.6</span> Choosing a Business Structure</h2>
+<p data-block-id="m15ugk"><span class="audio-chunk" data-audio-id="0n6t64">Shippey does not operate as an LLC himself, though he can see why others in this field would. He does have direct experience founding — and, later, dissolving — an educational nonprofit, and his account of it is worth hearing candidly rather than skipped past: setting it up properly with a lawyer from day one was expensive but the right call, and running it well was nonetheless very hard, very expensive, and very time-consuming, to the point that he eventually closed it rather than keep it going. That's not a discouragement from the nonprofit route — it's a realistic account of the actual cost of doing it, from someone who did it. </span><span class="audio-chunk" data-audio-id="geo8xg">He also made a specific, personal choice not to pursue government grant funding for that nonprofit, on the principle that he didn't want to use other taxpayers' money to teach people about their own government — offered as his own considered stance, not a rule every interpreter-run nonprofit needs to follow.</span></p>
+<h2 data-number="15.7" id="fundraising-ideas-for-existing-groups" data-block-id="yg6jss" data-audio-id="yg6jss"><span class="header-section-number">15.7</span> Fundraising Ideas for Existing Groups</h2>
+<p data-block-id="ztd0wl"><span class="audio-chunk" data-audio-id="ukrfw3">For an existing reenacting group or small nonprofit looking to raise money beyond its normal calendar of events, the same "venues you develop" instinct from earlier in this chapter applies at the group level. A period-appropriate caroling group, hired out to sing a few songs by lantern-light outside someone's house before moving on to the next address, is a concrete, low-overhead example — people will pay for a genuinely charming, unusual experience. A dinner, dance, or demonstration people actively want to attend works the same way. </span><span class="audio-chunk" data-audio-id="2fqjdw">And a broker model is worth considering if you have, or can build, a relationship with a larger organization: the organization lines up school visits, the interpreter donates some of that time and is paid a modest fee for the rest by the school, and the arrangement becomes a small, steady, compounding revenue stream for everyone involved rather than a one-off transaction.</span></p>
+<h2 data-number="15.8" id="a-closing-note-on-scale" data-block-id="ltqz5x" data-audio-id="ltqz5x"><span class="header-section-number">15.8</span> A Closing Note on Scale</h2>
+<p data-block-id="yk1kfh" data-audio-id="yk1kfh">None of this happens quickly. Shippey's own path from a first, unpaid appearance in his daughter's kindergarten class to a full-time national touring career took roughly eighteen years, built gig by gig and relationship by relationship rather than through any single break. Expect the same shape for your own path: build venue by venue, hold your price more often than you concede it, and let the value of what you're doing compound over real time rather than expecting it to arrive all at once.</p>
+<hr>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Daniel Shippey, who portrays George Washington at Mount Vernon and nationally, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"fgz23n","src":"/audio/interpretation/fgz23n.mp3"},{"id":"85miev","src":"/audio/interpretation/85miev.mp3"},{"id":"n5rysh","src":"/audio/interpretation/n5rysh.mp3"},{"id":"nx50q1","src":"/audio/interpretation/nx50q1.mp3"},{"id":"0kvda2","src":"/audio/interpretation/0kvda2.mp3"},{"id":"a7s7p1","src":"/audio/interpretation/a7s7p1.mp3"},{"id":"9dovt2","src":"/audio/interpretation/9dovt2.mp3"},{"id":"mhl608","src":"/audio/interpretation/mhl608.mp3"},{"id":"5kbusd","src":"/audio/interpretation/5kbusd.mp3"},{"id":"c34nsk","src":"/audio/interpretation/c34nsk.mp3"},{"id":"ch680g","src":"/audio/interpretation/ch680g.mp3"},{"id":"2qf2hm","src":"/audio/interpretation/2qf2hm.mp3"},{"id":"1fu6pa","src":"/audio/interpretation/1fu6pa.mp3"},{"id":"n01csu","src":"/audio/interpretation/n01csu.mp3"},{"id":"jyw0xy","src":"/audio/interpretation/jyw0xy.mp3"},{"id":"mgr9nw","src":"/audio/interpretation/mgr9nw.mp3"},{"id":"40d6qo","src":"/audio/interpretation/40d6qo.mp3"},{"id":"z6fiqb","src":"/audio/interpretation/z6fiqb.mp3"},{"id":"0ibqlv","src":"/audio/interpretation/0ibqlv.mp3"},{"id":"i9j88i","src":"/audio/interpretation/i9j88i.mp3"},{"id":"r25l52","src":"/audio/interpretation/r25l52.mp3"},{"id":"6tr6t1","src":"/audio/interpretation/6tr6t1.mp3"},{"id":"uy0mhp","src":"/audio/interpretation/uy0mhp.mp3"},{"id":"i8tw8j","src":"/audio/interpretation/i8tw8j.mp3"},{"id":"rg4sj9","src":"/audio/interpretation/rg4sj9.mp3"},{"id":"o5tr94","src":"/audio/interpretation/o5tr94.mp3"},{"id":"ykwv8y","src":"/audio/interpretation/ykwv8y.mp3"},{"id":"iix5pn","src":"/audio/interpretation/iix5pn.mp3"},{"id":"9tle10","src":"/audio/interpretation/9tle10.mp3"},{"id":"u3h81s","src":"/audio/interpretation/u3h81s.mp3"},{"id":"1a0djy","src":"/audio/interpretation/1a0djy.mp3"},{"id":"0n6t64","src":"/audio/interpretation/0n6t64.mp3"},{"id":"geo8xg","src":"/audio/interpretation/geo8xg.mp3"},{"id":"yg6jss","src":"/audio/interpretation/yg6jss.mp3"},{"id":"ukrfw3","src":"/audio/interpretation/ukrfw3.mp3"},{"id":"2fqjdw","src":"/audio/interpretation/2fqjdw.mp3"},{"id":"ltqz5x","src":"/audio/interpretation/ltqz5x.mp3"},{"id":"yk1kfh","src":"/audio/interpretation/yk1kfh.mp3"}]</script></div>
+</div>
+</body>
+</html>

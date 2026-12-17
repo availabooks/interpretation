@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>An Introduction to First-Person History Interpretation</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Finding Your Community and Going Further</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="9i9t96" data-audio-id="9i9t96">Chapter 14: Finding Your Community and Going Further</h1><div class="learning" data-block-id="tomgy3" data-audio-id="tomgy3">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Identify where the living-history community discusses interpretation technique on an ongoing basis.</li>
+<li>Locate training, certification, and conference opportunities for professional development beyond this book.</li>
+<li>Locate further reading that goes deeper than this book on specific topics it introduced.</li>
+<li>Evaluate community sources — blogs, forums, and social media groups — with the same critical eye applied to any historical source.</li>
+</ol>
+</div>
+</div>
+<p data-block-id="yvnru8" data-audio-id="yvnru8">This book is an introduction, not the last word. First-person interpretation is a living practice, refined constantly by people doing the actual work at actual sites, and most of what's genuinely useful to know next lives in that ongoing conversation rather than in any single book — including this one. This chapter is a map to where that conversation happens.</p>
+<h2 data-number="14.1" id="blogs-and-sites-referenced-throughout-this-book" data-block-id="dkw1rl" data-audio-id="dkw1rl"><span class="header-section-number">14.1</span> Blogs and Sites Referenced Throughout This Book</h2>
+<p data-block-id="kq94w5" data-audio-id="kq94w5">Several sources cited in earlier chapters are worth following directly rather than only through this book's summary of them:</p>
+<ul>
+<li data-block-id="yi3iom" data-audio-id="yi3iom"><a href="http://modernreenactor.blogspot.com/2016/05/the-role-of-first-person-interpretation.html"><strong>The Modern Reenactor</strong></a> — the source for this book's opening-technique discussion in <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>; worth reading in full for its broader thinking on visitor engagement mechanics.</li>
+<li data-block-id="1fst9l" data-audio-id="1fst9l"><a href="https://history-preserved.com/dilemma-of-first-person-interpretation/"><strong>History Preserved</strong></a> — a clear-eyed articulation of first person's structural limitations, cited in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; useful to revisit whenever you want to pressure-test your own commitment to the method rather than take it for granted.</li>
+<li data-block-id="g50a53" data-audio-id="g50a53"><a href="http://imlivinghistory.blogspot.com/2008/11/portraying-historical-character-1st.html"><strong>I'm Living History</strong></a> — the source for the "in-between" hybrid approach discussed in <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a> and <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>.</li>
+<li data-block-id="aqchpc" data-audio-id="aqchpc"><a href="https://www.townsends.us/pages/living-history-personas"><strong>Townsends' Living History Personas guide</strong></a> — a practical starting reference for civilian persona-building, foundational to <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a>.</li>
+<li data-block-id="g26knd" data-audio-id="g26knd"><a href="https://www.materialculture18thc.com/"><strong>18th Century Material Culture Resource Center</strong></a> — portraiture, artifact breakdowns, and visual research to ground the material choices covered in <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a>.</li>
+<li data-block-id="58j7kp" data-audio-id="58j7kp"><a href="https://passionforthepast.blogspot.com/"><strong>Passion for the Past</strong></a> — Ken Farrell's long-running documentation of seasonal, task-based living history, central to <a href="7.html#daily-rhythms-and-domestic-tradecraft" class="book-link">Chapter 7. Daily Rhythms and Domestic Tradecraft</a>.</li>
+<li data-block-id="cgih68" data-audio-id="cgih68"><a href="https://www.kwaltersatthesignofthegrayhorse.com/"><strong>K. Walters at the Sign of the Gray Horse</strong></a> — open-hearth cookery and domestic material culture tied to a specific, documented household, also cited in <a href="7.html#daily-rhythms-and-domestic-tradecraft" class="book-link">Chapter 7. Daily Rhythms and Domestic Tradecraft</a>.</li>
+<li data-block-id="0k6fau" data-audio-id="0k6fau"><a href="https://twonerdyhistorygirls.blogspot.com/"><strong>Two Nerdy History Girls</strong></a> — deep, object-and-document-level social history, cited in <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a> and <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a>.</li>
+<li data-block-id="k7pi7p" data-audio-id="k7pi7p"><a href="https://allthingsliberty.com/"><strong>Journal of the American Revolution</strong></a> — a substantial ongoing archive of primary-source-grounded research, including Don N. Hagist's work on common soldiers and working-class life, cited throughout Chapters 2, 3, and 8.</li>
+</ul>
+<div class="caution" data-block-id="igjbzx" data-audio-id="igjbzx">
+<blockquote>
+<p>Treat blogs and community writing the way this book has treated every other source: useful, often excellent, but written by individuals with their own site's context, their own period focus, and their own opinions. A technique that works beautifully at one site's format may need real adaptation for yours. Cross-check anything load-bearing against the more rigorously sourced references below.</p>
+</blockquote>
+</div>
+<h2 data-number="14.2" id="finding-other-interpreters" data-block-id="j2ant3" data-audio-id="j2ant3"><span class="header-section-number">14.2</span> Finding Other Interpreters</h2>
+<p data-block-id="5suwb4" data-audio-id="5suwb4">Living history is easier to learn inside a community than alone. Two kinds of resources are worth seeking out:</p>
+<ul>
+<li data-block-id="cllmzo" data-audio-id="cllmzo"><strong>Directories of active groups</strong>, such as the <a href="https://www.livinghistoryarchive.com/group/18th-century-reenactment-groups">Living History Archive's directory of eighteenth-century reenactment groups</a>, for finding civilian and military units in your region to learn from, volunteer with, or simply observe.</li>
+<li data-block-id="a1euwz" data-audio-id="a1euwz"><strong>Discussion communities</strong>, most active today on Facebook, organized around progressively more specific focuses — from high-fidelity research and primary-source citation, to site operations and event logistics, to civilian personas and domestic social customs specifically. Search current Facebook groups directly for terms like "18th century living history," "progressive reenacting," and "18th century civilian living history" — group membership, activity, and moderation quality shift over time, so a search at the time you're looking will serve you better than any name or link fixed in a book.</li>
+</ul>
+<div class="tip" data-block-id="4qnbev" data-audio-id="4qnbev">
+<blockquote>
+<p>When you join a new community, spend real time reading before posting. Every one of these spaces has its own accumulated norms about sourcing standards, tone, and how much disagreement is welcome — norms that take a while to absorb and are easy to violate by accident.</p>
+</blockquote>
+</div>
+<h2 data-number="14.3" id="breaking-in-from-hobby-to-vocation" data-block-id="p25cdy" data-audio-id="p25cdy"><span class="header-section-number">14.3</span> Breaking In: From Hobby to Vocation</h2>
+<p data-block-id="fmb7k3"><span class="audio-chunk" data-audio-id="3iti20">For anyone hoping to turn this from a hobby into paid work — a real vocation, however small a share of the professional living-history world actually operates that way — Nat Lasley's own path is a useful, concrete model. He started with odd jobs, one of which happened to be at a small local historic house looking to start a modest historical theater program; he volunteered there, built a tight, primary-source-grounded persona and a prepared short presentation, and asked to come back. Each successive site became a credential toward the next, larger one, eventually leading to Colonial Williamsburg. </span><span class="audio-chunk" data-audio-id="05m5p0">His practical advice for anyone starting the same way: find small, under-resourced sites that genuinely need volunteers rather than aiming straight for a flagship institution, offer a short, well-prepared piece rather than an open-ended commitment, and let a track record of reliable, well-researched work accumulate site by site rather than trying to skip straight to the top.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></span></p>
+<h2 data-number="14.4" id="training-certification-and-conferences" data-block-id="r3j6x8" data-audio-id="r3j6x8"><span class="header-section-number">14.4</span> Training, Certification, and Conferences</h2>
+<p data-block-id="glz9lc" data-audio-id="glz9lc">Beyond informal community and reading, a handful of structured professional-development paths are worth knowing about specifically:</p>
+<ul>
+<li data-block-id="8pe03f" data-audio-id="8pe03f"><strong>The National Association for Interpretation (NAI)</strong>, introduced in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>, runs certification programs (Certified Interpretive Guide, Certified Interpretive Trainer, and others) built on Tilden's principles, along with an annual national workshop and regional conferences. Its <a href="https://www.nai-us.org/">certification and training resources</a> are open to interpreters well beyond the parks and natural-history contexts NAI originally grew from.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></li>
+<li data-block-id="9jugnu" data-audio-id="9jugnu"><strong>The International Museum Theatre Alliance (IMTAL)</strong>, founded by Catherine Hughes (whose book is discussed below), is the principal professional network specifically for museum theater and first-person/character-based interpretation practitioners, drawing members from art, science, and history museums, historic sites, and zoos alike. Its <a href="https://imtal.wildapricot.org/about/">membership and events information</a> is a good next stop for anyone whose interpretation leans toward the scripted, performance end of the spectrum discussed in <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>.</li>
+<li data-block-id="ux60i9" data-audio-id="ux60i9"><strong>The American Alliance of Museums (AAM)</strong>, whose broader <a href="https://www.aam-us.org/topic/education-interpretation/">education and interpretation resources</a> were cited in <a href="12.html#working-a-crowd" class="book-link">Chapter 12. Working a Crowd: Groups, Children, and Hard Questions: Working a Crowd</a>, holds an annual conference with a substantial interpretation and living-history track.</li>
+<li data-block-id="r0qpfi" data-audio-id="r0qpfi"><strong>Individual sites' own professional development offerings</strong> — many major living-history museums run their own teacher institutes, interpreter training weeks, and specialist workshops (on topics from open-hearth cooking to African American interpretation specifically) that are open, for a fee, to interpreters from other institutions. These are frequently the single highest-value training opportunity available, precisely because they're taught by people doing the specific work day to day rather than teaching in the abstract.</li>
+</ul>
+<p data-block-id="qqprg0"><span class="audio-chunk" data-audio-id="vuw2ox">If you're building a training pipeline for new interpreters at your own site rather than seeking one out elsewhere, it helps to have a concrete model in mind rather than inventing one from scratch. </span><span class="audio-chunk" data-audio-id="t1y6fz">One established program's approach — as Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, describes hers — offered here as one illustrative shape rather than a required template: every new hire, regardless of eventual role, starts with the same general orientation to the site's history and period before ever being assigned to a specific interpretive unit; from there, a new interpreter shadows an experienced one, then moves to scripted "fourth-wall" scenes — microphone on for the scene itself, off once it ends — before finally working unscripted, first paired with a partner and only later alone. </span><span class="audio-chunk" data-audio-id="dxlx3f">In this program, that progression typically runs six to nine months before an interpreter is trusted to work completely solo, and closer to a year before they've rotated through enough pairings and persona types to have the full range this book has been building toward. Adapt the shape, not the exact timeline, to whatever scale your own site can actually support.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></span></p>
+<p data-block-id="c2ruub"><span class="audio-chunk" data-audio-id="i8y7xi">Professional development is also worth pursuing outside living history entirely. Visiting other museums broadly — not just other living-history sites, but art museums in particular — repays deliberate effort, because every different interpretive medium is a transferable tool even when the subject matter has nothing to do with your own period. How does a gallery docent make a guest feel something specific from a painting on a wall, with no task, no costume, and no first-person voice to lean on at all? </span><span class="audio-chunk" data-audio-id="zomihb">That's a real interpretive technique, developed under real constraints, and it's easy to settle for the first approach you happen to see work at your own site, as Pittman puts it, rather than actively seeking out how a completely different kind of institution solves the same underlying problem.<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a></span></p>
+<h2 data-number="14.5" id="foundational-reading-beyond-this-book" data-block-id="7mohzs" data-audio-id="7mohzs"><span class="header-section-number">14.5</span> Foundational Reading Beyond This Book</h2>
+<p data-block-id="mmh3vt" data-audio-id="mmh3vt">A fuller list of works that go deeper than this book could, organized by the chapter they connect to most closely:</p>
+<p data-block-id="ugy2gd" data-audio-id="ugy2gd"><strong>On the theory and history of interpretation and living history</strong> (see <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>):</p>
+<ul>
+<li data-block-id="tjvkdv" data-audio-id="tjvkdv">Freeman Tilden, <a href="https://uncpress.org/9780807858677/interpreting-our-heritage/"><em>Interpreting Our Heritage</em></a> (University of North Carolina Press, 1957) — the foundational text of interpretive theory generally.</li>
+<li data-block-id="olxew1" data-audio-id="olxew1">Stacy F. Roth, <em>Past into Present: Effective Techniques for First-Person Historical Interpretation</em> (University Press of New England, 1998) — the most sustained academic treatment specifically of first-person technique.</li>
+<li data-block-id="1tcjr0" data-audio-id="1tcjr0">Jay Anderson, <a href="https://scholarworks.iu.edu/journals/index.php/imh/article/view/10680/15071"><em>Time Machines: The World of Living History</em></a> (American Association for State and Local History, 1984) — the field's most-cited early survey.</li>
+<li data-block-id="8zkx9w" data-audio-id="8zkx9w">Scott Magelssen, <a href="https://archive.org/details/livinghistorymus0000mage"><em>Living History Museums: Undoing History Through Performance</em></a> (Scarecrow Press, 2007) — a more academic, performance-studies treatment of what living history claims to do.</li>
+<li data-block-id="bsamt0" data-audio-id="bsamt0">Keith C. Barton and Linda S. Levstik, <a href="https://www.routledge.com/Teaching-History-for-the-Common-Good/Barton-Levstik/p/book/9780805839319"><em>Teaching History for the Common Good</em></a> (Routledge, 2004) — the education-research literature on "historical empathy" underlying first person's central pedagogical claim.</li>
+</ul>
+<p data-block-id="ujle31" data-audio-id="ujle31"><strong>On research method and material culture</strong> (see <a href="2.html#building-a-persona-from-the-ground-up" class="book-link">Chapter 2. Building a Persona from the Ground Up</a> and <a href="5.html#material-culture" class="book-link">Chapter 5. Material Culture: Dressing and Furnishing the Person: Material Culture</a>):</p>
+<ul>
+<li data-block-id="dohlib" data-audio-id="dohlib">Val D. Greenwood, <a href="https://genealogical.com/store/the-researchers-guide-to-american-genealogy/"><em>The Researcher's Guide to American Genealogy</em></a> (Genealogical Publishing Co.) — court, land, and probate records in practical depth.</li>
+<li data-block-id="f2v34m" data-audio-id="f2v34m">Linda Baumgarten and John Watson, <a href="https://archive.org/details/costumecloseupcl0000baum"><em>Costume Close-Up: Clothing Construction and Pattern, 1750–1790</em></a> (Colonial Williamsburg Foundation, 1999) — garment construction at the level of real evidence.</li>
+<li data-block-id="i1rzkl" data-audio-id="i1rzkl">Sandra L. Oliver, <a href="https://archive.org/details/foodincolonialfe0000oliv"><em>Food in Colonial and Federal America</em></a> (Greenwood Press, 2005) — foodways across the social spectrum.</li>
+<li data-block-id="ql7yln" data-audio-id="ql7yln">Don N. Hagist, <a href="https://www.westholmepublishing.com/book/british-soldiers-american-war-don-n-hagist/"><em>British Soldiers, American War: Voices of the American Revolution</em></a> (Westholme Publishing, 2012) — working-class and military lives reconstructed from primary sources.</li>
+</ul>
+<p data-block-id="cokadq" data-audio-id="cokadq"><strong>On voice and language</strong> (see <a href="4.html#finding-your-character's-voice" class="book-link">Chapter 4. Finding Your Character's Voice</a>):</p>
+<ul>
+<li data-block-id="89n7w0" data-audio-id="89n7w0"><em>18th Century English for History Interpreters</em> (this series) — the full linguistic treatment this book only bridges to.</li>
+<li data-block-id="62wh5v" data-audio-id="62wh5v">Suzanne Romaine, ed., <a href="https://www.cambridge.org/core/books/cambridge-history-of-the-english-language/996DAD9C2E1BE52D110D6CCA6E044450"><em>The Cambridge History of the English Language, Volume IV: 1776–1997</em></a> (Cambridge University Press, 1998) — the scholarly linguistics behind the companion volume.</li>
+<li data-block-id="ljqeug" data-audio-id="ljqeug">John R. Rickford, <a href="https://www.wiley.com/en-mx/African+American+Vernacular+English:+Features,+Evolution,+Educational+Implications-p-x000406978"><em>African American Vernacular English: Features, Evolution, Educational Implications</em></a> (Blackwell, 1999).</li>
+</ul>
+<p data-block-id="l187i5" data-audio-id="l187i5"><strong>On station, race, and bondage</strong> (see <a href="8.html#portraying-across-station,-race,-and-bondage" class="book-link">Chapter 8. Portraying Across Station, Race, and Bondage</a>):</p>
+<ul>
+<li data-block-id="d8jt98" data-audio-id="d8jt98">Ira Berlin, <a href="https://www.hup.harvard.edu/books/9780674002111"><em>Many Thousands Gone: The First Two Centuries of Slavery in North America</em></a> (Belknap Press of Harvard University Press, 1998).</li>
+<li data-block-id="3rj8rs" data-audio-id="3rj8rs">James Oliver Horton and Lois E. Horton, eds., <a href="https://uncpress.org/9780807859162/slavery-and-public-history/"><em>Slavery and Public History: The Tough Stuff of American Memory</em></a> (The New Press, 2006).</li>
+<li data-block-id="q5yr8z" data-audio-id="q5yr8z"><a href="https://slaveryandremembrance.org/"><em>Slavery and Remembrance</em></a>, the Colonial Williamsburg Foundation's UNESCO-partnered digital resource on sites and stories of memory connected to slavery worldwide.</li>
+</ul>
+<p data-block-id="st6ex8" data-audio-id="st6ex8"><strong>On improvisation, museum theater, and the emotional demands of the work</strong> (see <a href="10.html#in-the-field" class="book-link">Chapter 10. In the Field: Improvisation and the Unscripted Guest: In the Field</a>, <a href="11.html#breaking-frame-responsibly" class="book-link">Chapter 11. Breaking Frame Responsibly</a>, and <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a>):</p>
+<ul>
+<li data-block-id="5drrbl" data-audio-id="5drrbl">Viola Spolin, <a href="https://nupress.northwestern.edu/9780810140080/improvisation-for-the-theater/"><em>Improvisation for the Theater</em></a> (Northwestern University Press, 1963).</li>
+<li data-block-id="r9qr9s" data-audio-id="r9qr9s">Sanford Meisner and Dennis Longwell, <em>Sanford Meisner on Acting</em> (Vintage Books, 1987) — foundational actor training in discipline and moment-to-moment truthfulness, recommended in <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a> as a starting point outside living history specifically.</li>
+<li data-block-id="guflz8" data-audio-id="guflz8">Jeff Wirth, <em>Interactive Acting: Acting, Improvisation, and Interacting for Audience Participatory Theatre</em> (Fall Creek Press, 1994) — techniques specific to audience-participatory performance, also recommended in <a href="13.html#rehearsal,-feedback,-and-building-your-impression" class="book-link">Chapter 13. Rehearsal, Feedback, and Building Your Impression</a>.</li>
+<li data-block-id="i5fz5s" data-audio-id="i5fz5s">Catherine Hughes, <a href="https://www.heinemann.com/products/e00056.aspx"><em>Museum Theatre: Communicating with Visitors through Drama</em></a> (Heinemann, 1998).</li>
+<li data-block-id="egkwhg" data-audio-id="egkwhg">John H. Falk and Lynn D. Dierking, <a href="https://en.wikipedia.org/wiki/The_Museum_Experience"><em>The Museum Experience</em></a> (Whalesback Books, 1992).</li>
+<li data-block-id="a5ra21" data-audio-id="a5ra21">Arlie Russell Hochschild, <a href="https://en.wikipedia.org/wiki/The_Managed_Heart"><em>The Managed Heart: Commercialization of Human Feeling</em></a> (University of California Press, 1983).</li>
+<li data-block-id="pky7de" data-audio-id="pky7de">Donald Schön, <a href="https://www.hachettebookgroup.com/titles/donald-a-schon/the-reflective-practitioner/9780465068784/"><em>The Reflective Practitioner: How Professionals Think in Action</em></a> (Basic Books, 1983).</li>
+</ul>
+<div class="note" data-block-id="0zerpa" data-audio-id="0zerpa">
+<blockquote>
+<p>Magelssen writes from performance studies rather than history or museum education specifically, so his framing will feel different — more theoretical, more concerned with what a performance of "the past" actually claims to do — than the practitioner-oriented sources elsewhere in this list. Read him after, not instead of, the more hands-on references above.</p>
+</blockquote>
+</div>
+<p data-block-id="da1h1s" data-audio-id="da1h1s">With this map in hand, close out with the <a href="16.html#quick-reference-appendix" class="book-link">Chapter 16. Quick-Reference Appendix</a> — a condensed set of templates and checklists distilled from every chapter, meant to live in your bag or your notebook, not on a shelf.</p>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Nat Lasley, who has portrayed Patrick Henry at Colonial Williamsburg since 2025, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>NAI's certification tracks were developed for a broad range of interpretive settings — parks, nature centers, and cultural sites alike — not exclusively living history, so expect to translate some of its general framework to the first-person-specific concerns this book covers.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn4"><p>Katherine Pittman, who has portrayed Martha Washington at Colonial Williamsburg for over a decade, discussed this as part of the same workshop mentioned in <a href="1.html#why-first-person,-and-why-it's-hard" class="book-link">Chapter 1. Why First Person, and Why It's Hard</a>; see <a href="https://interpreting-history.blogspot.com/"><em>Interpreting History</em></a> for session details.<a href="#fnref4" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+<script type="application/json" id="audio-manifest">[{"id":"9i9t96","src":"/audio/interpretation/9i9t96.mp3"},{"id":"tomgy3","src":"/audio/interpretation/tomgy3.mp3"},{"id":"yvnru8","src":"/audio/interpretation/yvnru8.mp3"},{"id":"dkw1rl","src":"/audio/interpretation/dkw1rl.mp3"},{"id":"kq94w5","src":"/audio/interpretation/kq94w5.mp3"},{"id":"yi3iom","src":"/audio/interpretation/yi3iom.mp3"},{"id":"1fst9l","src":"/audio/interpretation/1fst9l.mp3"},{"id":"g50a53","src":"/audio/interpretation/g50a53.mp3"},{"id":"aqchpc","src":"/audio/interpretation/aqchpc.mp3"},{"id":"g26knd","src":"/audio/interpretation/g26knd.mp3"},{"id":"58j7kp","src":"/audio/interpretation/58j7kp.mp3"},{"id":"cgih68","src":"/audio/interpretation/cgih68.mp3"},{"id":"0k6fau","src":"/audio/interpretation/0k6fau.mp3"},{"id":"k7pi7p","src":"/audio/interpretation/k7pi7p.mp3"},{"id":"igjbzx","src":"/audio/interpretation/igjbzx.mp3"},{"id":"j2ant3","src":"/audio/interpretation/j2ant3.mp3"},{"id":"5suwb4","src":"/audio/interpretation/5suwb4.mp3"},{"id":"cllmzo","src":"/audio/interpretation/cllmzo.mp3"},{"id":"a1euwz","src":"/audio/interpretation/a1euwz.mp3"},{"id":"4qnbev","src":"/audio/interpretation/4qnbev.mp3"},{"id":"p25cdy","src":"/audio/interpretation/p25cdy.mp3"},{"id":"3iti20","src":"/audio/interpretation/3iti20.mp3"},{"id":"05m5p0","src":"/audio/interpretation/05m5p0.mp3"},{"id":"r3j6x8","src":"/audio/interpretation/r3j6x8.mp3"},{"id":"glz9lc","src":"/audio/interpretation/glz9lc.mp3"},{"id":"8pe03f","src":"/audio/interpretation/8pe03f.mp3"},{"id":"9jugnu","src":"/audio/interpretation/9jugnu.mp3"},{"id":"ux60i9","src":"/audio/interpretation/ux60i9.mp3"},{"id":"r0qpfi","src":"/audio/interpretation/r0qpfi.mp3"},{"id":"vuw2ox","src":"/audio/interpretation/vuw2ox.mp3"},{"id":"t1y6fz","src":"/audio/interpretation/t1y6fz.mp3"},{"id":"dxlx3f","src":"/audio/interpretation/dxlx3f.mp3"},{"id":"i8y7xi","src":"/audio/interpretation/i8y7xi.mp3"},{"id":"zomihb","src":"/audio/interpretation/zomihb.mp3"},{"id":"7mohzs","src":"/audio/interpretation/7mohzs.mp3"},{"id":"mmh3vt","src":"/audio/interpretation/mmh3vt.mp3"},{"id":"ugy2gd","src":"/audio/interpretation/ugy2gd.mp3"},{"id":"tjvkdv","src":"/audio/interpretation/tjvkdv.mp3"},{"id":"olxew1","src":"/audio/interpretation/olxew1.mp3"},{"id":"1tcjr0","src":"/audio/interpretation/1tcjr0.mp3"},{"id":"8zkx9w","src":"/audio/interpretation/8zkx9w.mp3"},{"id":"bsamt0","src":"/audio/interpretation/bsamt0.mp3"},{"id":"ujle31","src":"/audio/interpretation/ujle31.mp3"},{"id":"dohlib","src":"/audio/interpretation/dohlib.mp3"},{"id":"f2v34m","src":"/audio/interpretation/f2v34m.mp3"},{"id":"i1rzkl","src":"/audio/interpretation/i1rzkl.mp3"},{"id":"ql7yln","src":"/audio/interpretation/ql7yln.mp3"},{"id":"cokadq","src":"/audio/interpretation/cokadq.mp3"},{"id":"89n7w0","src":"/audio/interpretation/89n7w0.mp3"},{"id":"62wh5v","src":"/audio/interpretation/62wh5v.mp3"},{"id":"ljqeug","src":"/audio/interpretation/ljqeug.mp3"},{"id":"l187i5","src":"/audio/interpretation/l187i5.mp3"},{"id":"d8jt98","src":"/audio/interpretation/d8jt98.mp3"},{"id":"3rj8rs","src":"/audio/interpretation/3rj8rs.mp3"},{"id":"q5yr8z","src":"/audio/interpretation/q5yr8z.mp3"},{"id":"st6ex8","src":"/audio/interpretation/st6ex8.mp3"},{"id":"5drrbl","src":"/audio/interpretation/5drrbl.mp3"},{"id":"r9qr9s","src":"/audio/interpretation/r9qr9s.mp3"},{"id":"guflz8","src":"/audio/interpretation/guflz8.mp3"},{"id":"i5fz5s","src":"/audio/interpretation/i5fz5s.mp3"},{"id":"egkwhg","src":"/audio/interpretation/egkwhg.mp3"},{"id":"a5ra21","src":"/audio/interpretation/a5ra21.mp3"},{"id":"pky7de","src":"/audio/interpretation/pky7de.mp3"},{"id":"0zerpa","src":"/audio/interpretation/0zerpa.mp3"},{"id":"da1h1s","src":"/audio/interpretation/da1h1s.mp3"}]</script></div>
+</div>
+</body>
+</html>
