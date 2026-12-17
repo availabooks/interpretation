@@ -97,6 +97,13 @@
   "voice": "amiable_coffee_designer",
   "role": "body"
  },
+ "0n6t64": {
+  "bytes": 830016,
+  "ms": 34584,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
  "0qdtjn": {
   "bytes": 438912,
   "ms": 18288,
@@ -422,6 +429,13 @@
  "2e1ken": {
   "bytes": 570816,
   "ms": 23784,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
+ "2fqjdw": {
+  "bytes": 464832,
+  "ms": 19368,
   "added": "2026-12-17",
   "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
@@ -2960,6 +2974,13 @@
   "voice": "academic_philosopher_professor",
   "role": "heading"
  },
+ "geo8xg": {
+  "bytes": 386496,
+  "ms": 16104,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
  "gkdxnj": {
   "bytes": 760748,
   "ms": 47543,
@@ -3295,6 +3316,13 @@
   "added": "2026-12-09",
   "voice": "academic_philosopher_professor",
   "role": "heading"
+ },
+ "iix5pn": {
+  "bytes": 597312,
+  "ms": 24888,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
  },
  "ijfnk2": {
   "bytes": 303501,
@@ -4269,6 +4297,13 @@
   "voice": "amiable_coffee_designer",
   "role": "body"
  },
+ "o5tr94": {
+  "bytes": 285120,
+  "ms": 11880,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
  "o65beo": {
   "bytes": 401303,
   "ms": 25078,
@@ -4857,6 +4892,13 @@
   "voice": "amiable_coffee_designer",
   "role": "body"
  },
+ "rg4sj9": {
+  "bytes": 671616,
+  "ms": 27984,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
  "rgod5l": {
   "bytes": 64010,
   "ms": 3997,
@@ -5420,6 +5462,13 @@
  "ukb2uz": {
   "bytes": 987840,
   "ms": 41160,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
+ "ukrfw3": {
+  "bytes": 719424,
+  "ms": 29976,
   "added": "2026-12-17",
   "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
@@ -6183,6 +6232,13 @@
  "ykrdl9": {
   "bytes": 120960,
   "ms": 5040,
+  "added": "2026-12-17",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
+  "role": "body"
+ },
+ "ykwv8y": {
+  "bytes": 743040,
+  "ms": 30960,
   "added": "2026-12-17",
   "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
