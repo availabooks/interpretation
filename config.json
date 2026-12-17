@@ -98,7 +98,7 @@
   "system": "dev",
   "narration": {
     "voices": {
-      "heading": "academic_philosopher_professor",
+      "heading": "revoicer:en-GB-OliviaNeural",
       "body": "amiable_coffee_designer"
     }
   }
