@@ -1,9 +1,9 @@
 {
  "405204": {
-  "bytes": 303501,
-  "ms": 18965,
-  "added": "2026-12-09",
-  "voice": "academic_philosopher_professor",
+  "bytes": 393408,
+  "ms": 16392,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OliviaNeural",
   "role": "heading"
  },
  "003whe": {
@@ -28,10 +28,10 @@
   "role": "body"
  },
  "0du0c2": {
-  "bytes": 348222,
-  "ms": 21760,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 423936,
+  "ms": 17664,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "0ew57v": {
@@ -826,10 +826,10 @@
   "role": "body"
  },
  "4kw1yg": {
-  "bytes": 196085,
-  "ms": 12251,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 230400,
+  "ms": 9600,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "4mlgqi": {
@@ -1400,10 +1400,10 @@
   "role": "body"
  },
  "81sn4r": {
-  "bytes": 176023,
-  "ms": 10998,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 243072,
+  "ms": 10128,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "85miev": {
@@ -1582,10 +1582,10 @@
   "role": "body"
  },
  "90qd5o": {
-  "bytes": 124614,
-  "ms": 7784,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 153216,
+  "ms": 6384,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "914mla": {
@@ -1932,10 +1932,10 @@
   "role": "body"
  },
  "anbafe": {
-  "bytes": 694711,
-  "ms": 43416,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 802368,
+  "ms": 33432,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "andian": {
@@ -3003,10 +3003,10 @@
   "role": "body"
  },
  "gq1luo": {
-  "bytes": 72369,
-  "ms": 4519,
-  "added": "2026-12-09",
-  "voice": "academic_philosopher_professor",
+  "bytes": 114048,
+  "ms": 4752,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OliviaNeural",
   "role": "heading"
  },
  "gq30lk": {
@@ -3619,10 +3619,10 @@
   "role": "body"
  },
  "kdwb9i": {
-  "bytes": 61502,
-  "ms": 3840,
-  "added": "2026-12-09",
-  "voice": "academic_philosopher_professor",
+  "bytes": 105408,
+  "ms": 4392,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OliviaNeural",
   "role": "heading"
  },
  "kfri99": {
@@ -3661,10 +3661,10 @@
   "role": "body"
  },
  "kor726": {
-  "bytes": 119181,
-  "ms": 7445,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 169344,
+  "ms": 7056,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "kq94w5": {
@@ -3682,17 +3682,17 @@
   "role": "body"
  },
  "ksanic": {
-  "bytes": 529617,
-  "ms": 33097,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 549504,
+  "ms": 22896,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "kuqfdl": {
-  "bytes": 122524,
-  "ms": 7654,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 166464,
+  "ms": 6936,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "kx4cdc": {
@@ -5698,10 +5698,10 @@
   "role": "body"
  },
  "w43tbl": {
-  "bytes": 662946,
-  "ms": 41430,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 688896,
+  "ms": 28704,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "w57lgo": {
@@ -6111,10 +6111,10 @@
   "role": "body"
  },
  "xzvr75": {
-  "bytes": 542991,
-  "ms": 33933,
-  "added": "2026-12-09",
-  "voice": "amiable_coffee_designer",
+  "bytes": 585792,
+  "ms": 24408,
+  "added": "2026-12-18",
+  "voice": "revoicer:en-GB-OllieMultilingualNeural",
   "role": "body"
  },
  "y04vzr": {
